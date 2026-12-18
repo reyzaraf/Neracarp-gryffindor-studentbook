@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <!-- Tileable parchment: fine fibre relief, soft mottling and a few faded stains on a warm base. -->
+  <filter id="paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9 0.35" numOctaves="3" seed="4" stitchTiles="stitch" result="grain"/>
+    <feDiffuseLighting in="grain" lighting-color="#fffaf0" surfaceScale="0.6" result="relief">
+      <feDistantLight azimuth="45" elevation="72"/>
+    </feDiffuseLighting>
+    <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.005" numOctaves="4" seed="12" stitchTiles="stitch" result="blot"/>
+    <feColorMatrix in="blot" type="matrix" values="0 0 0 0 0.56  0 0 0 0 0.38  0 0 0 0 0.15  1.6 0 0 0 -0.87" result="stain"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="21" stitchTiles="stitch" result="mottle"/>
+    <feColorMatrix in="mottle" type="matrix" values="0 0 0 0 0.64  0 0 0 0 0.48  0 0 0 0 0.24  0 0.6 0 0 -0.26" result="mottled"/>
+    <feFlood flood-color="#f2e3ba" result="base"/>
+    <feComposite in="mottled" in2="base" operator="over" result="b1"/>
+    <feComposite in="stain" in2="b1" operator="over" result="b2"/>
+    <feBlend in="relief" in2="b2" mode="multiply"/>
+  </filter>
+  <rect width="900" height="900" filter="url(#paper)"/>
+</svg>

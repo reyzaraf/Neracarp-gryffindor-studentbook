@@ -1,0 +1,8 @@
+# Source files kept local only
+/Bank 300 Soal & Jawaban Edisi Gryffindor.pdf
+/Buku Kisi-Kisi Edisi Gryffindor — Hogwarts Legacy RP.pdf
+/Gryffindor_house_badge.webp
+/build-pdf.sh
+/make-music.py
+
+.DS_Store

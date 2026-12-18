@@ -1,0 +1,82 @@
+/* A4 print layout for the downloadable PDFs (rendered by build-pdf.sh with headless Chrome). */
+@page {
+  size: A4;
+  margin: 14mm 13mm 16mm;
+  background: #efe2c2;
+  @top-center { content: "✦   ASRAMA GRYFFINDOR   ✦"; font-family: "Cinzel", serif; font-size: 6.5pt; letter-spacing: .25em; color: #6e500a; }
+  @bottom-left { font-family: "EB Garamond", serif; font-style: italic; font-size: 8pt; color: #4f3c26; }
+  @bottom-right { content: "Halaman " counter(page) " dari " counter(pages); font-family: "EB Garamond", serif; font-style: italic; font-size: 8pt; color: #4f3c26; }
+}
+@page :first {
+  @top-center { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { margin: 0; font: 10.8pt/1.42 var(--serif); color: var(--ink); }
+i, em { font-style: italic; }
+
+/* Full-height frame repeated on every page (fixed elements repeat per page in Chrome print). */
+.page-frame {
+  position: fixed; inset: 0; z-index: -1;
+  border: 1.8pt solid var(--scarlet);
+  outline: 1pt solid var(--gold); outline-offset: -3.8pt; /* not inset box-shadow: that gets rasterized in PDF */
+  background: #f7eed6; /* solid on purpose: Chrome rasterizes gradients here into a page-sized image per page */
+}
+.page-frame::before, .page-frame::after { content: "◆"; position: absolute; left: 50%; transform: translateX(-50%); color: var(--gold); font-size: 9pt; background: #efe2c2; padding: 0 4pt; line-height: 1; }
+.page-frame::before { top: -6pt; }
+.page-frame::after { bottom: -6pt; }
+
+main { padding: 9mm 10mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* Cover block */
+.cover { text-align: center; }
+.cover img { height: 42mm; display: block; margin: 0 auto 4mm; }
+.cover h1 { font-family: var(--display); font-weight: 700; color: var(--scarlet); font-size: 21pt; line-height: 1.15; margin: 0 0 2mm; letter-spacing: .02em; }
+.cover .subtitle { font-style: italic; color: var(--ink-soft); margin: 0 auto 3mm; max-width: 140mm; }
+.cover .motto { font-size: 7.5pt; margin: 0 0 4mm; }
+.cover .ornament { margin: 0 12mm 5mm; }
+
+.note { background: rgba(229, 208, 160, .45); border-left: 3pt solid var(--gold); padding: 3mm 4mm; font-style: italic; margin: 0 0 6mm; }
+.note b { font-style: normal; color: var(--scarlet); }
+
+h2.section { font-family: var(--display); color: var(--scarlet); font-size: 12.5pt; letter-spacing: .04em; margin: 0 0 2mm; padding-bottom: 1.5mm; border-bottom: 1pt solid var(--gold); }
+
+/* Every subject starts on a fresh page */
+.subject { break-before: page; }
+.subject-head { display: flex; align-items: center; gap: 4mm; padding-bottom: 3mm; margin-bottom: 4mm; border-bottom: 3pt double var(--gold); break-after: avoid; }
+.numeral { flex: none; width: 12mm; height: 12mm; border-radius: 50%; background: var(--scarlet); box-shadow: 0 0 0 1.2pt #f4e8cb, 0 0 0 2.2pt var(--gold); color: var(--gold-soft); font: 700 11pt/12mm var(--display); text-align: center; }
+.subject-head h2 { font-family: var(--display); font-weight: 700; color: var(--scarlet); font-size: 15pt; line-height: 1.15; margin: 0; letter-spacing: .02em; }
+.subject-head h2 small { font-size: .62em; color: var(--gold-ink); letter-spacing: .08em; }
+.subject-head p { margin: .6mm 0 0; font-style: italic; color: var(--ink-soft); font-size: 9.6pt; }
+
+/* Keep blocks whole on a page */
+h3.sub { break-after: avoid; }
+.notes li, .qa li, tr, .note, .colophon { break-inside: avoid; }
+.table-wrap { overflow: visible; }
+thead { display: table-header-group; }
+
+/* Bank soal: numbered questions */
+.qa { list-style: none; padding: 0; margin: 0; }
+.qa li { position: relative; padding-left: 9mm; margin: 0 0 2.6mm; }
+.qa .n { position: absolute; left: 0; top: .2mm; width: 6.2mm; height: 6.2mm; border-radius: 50%; border: .8pt solid var(--gold); background: var(--scarlet); color: var(--gold-soft); font: 700 7pt/6.2mm var(--display); text-align: center; }
+.qa .q { font-weight: 600; margin: 0; line-height: 1.3; }
+.qa .a { margin: .5mm 0 0; color: var(--ink-soft); line-height: 1.35; }
+.qa .a b { font-family: var(--display); font-size: 7.6pt; letter-spacing: .06em; color: var(--scarlet); margin-right: 1mm; }
+
+/* Contents list on the bank-soal cover */
+.contents { list-style: none; padding: 0; margin: 2mm 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm; }
+.contents li { display: flex; align-items: center; gap: 3mm; padding: 2.5mm 3mm; border: .8pt solid var(--rule); background: rgba(255, 251, 238, .55); }
+.contents .numeral { width: 8mm; height: 8mm; font-size: 8pt; line-height: 8mm; }
+.contents b { font-family: var(--display); color: var(--scarlet); font-size: 9.2pt; display: block; }
+.contents div span { font-size: 9pt; color: var(--ink-soft); font-style: italic; }
+
+/* Closing block: "Disusun oleh Aslan Gray" */
+.colophon { text-align: center; margin-top: 5mm; }
+.colophon .ornament { margin: 0 20mm 3mm; }
+.colophon .quote { font-style: italic; color: var(--ink-soft); max-width: 135mm; margin: 0 auto 3mm; }
+.colophon .quote b { color: var(--scarlet); }
+.colophon img { height: 16mm; display: block; margin: 0 auto 2mm; }
+.colophon .by { font-family: var(--display); font-size: 8.5pt; letter-spacing: .18em; color: var(--gold-ink); margin: 0; text-transform: uppercase; }
+.colophon .name { font-family: var(--display); font-weight: 700; font-size: 15pt; color: var(--scarlet); margin: 1mm 0 0; letter-spacing: .06em; }

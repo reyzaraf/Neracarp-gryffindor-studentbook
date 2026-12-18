@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Buku Kisi-Kisi & Rangkuman Sihir — Edisi Gryffindor</title>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="print.css">
+<style>
+  @page { @bottom-left { content: "Arsip Asrama Gryffindor • Buku Kisi-Kisi & Rangkuman Sihir"; } }
+  @page :first { @bottom-left { content: none; } }
+  .subject { font-size: 11.4pt; line-height: 1.42; }
+</style>
+</head>
+<body>
+<div class="page-frame"></div>
+<main>
+  <header class="cover">
+    <img src="../assets/gryffindor-badge.webp" alt="Lambang Asrama Gryffindor">
+    <h1>Buku Kisi-Kisi &amp; Rangkuman Sihir</h1>
+    <p class="subtitle">Arsip Catatan Ujian Lengkap Hogwarts Legacy RP — Kurikulum Era 1890-an (6 Mata Pelajaran Utama)</p>
+    <p class="motto">ASRAMA GRYFFINDOR • KEBERANIAN • KETEGUHAN • KEKSATRIAAN</p>
+    <div class="ornament">◆</div>
+  </header>
+
+  <p class="note"><b>Catatan Belajar:</b> Buku kisi-kisi ini disusun layaknya catatan saku di perpustakaan Hogwarts. Seluruh materi dirangkum secara lengkap—mulai dari nama profesor, lokasi kelas, teori dasar, mekanisme tempur, daftar bahan, hingga aturan etika kelas—agar Anda siap menjawab ujian lisan maupun tertulis.</p>
+
+  <h2 class="section">Peta Cepat: Profesor, Lokasi &amp; Toko Hogsmeade</h2>
+  <div id="peta"></div>
+
+  <div id="subjects"></div>
+
+  <footer class="colophon">
+    <div class="ornament">◆</div>
+    <p class="quote">“Draco Dormiens Nunquam Titillandus” — Jangan pernah menggelitik naga yang sedang tidur. Semoga sukses meraih nilai <b>Outstanding (O)</b>!</p>
+    <img src="../assets/gryffindor-badge.webp" alt="">
+    <p class="by">Disusun oleh</p>
+    <p class="name">Aslan Gray</p>
+  </footer>
+</main>
+<script src="../assets/data.js"></script>
+<script src="../assets/render.js"></script>
+<script>
+  document.getElementById('peta').innerHTML = petaHTML(false);
+  document.getElementById('subjects').innerHTML = SUBJECTS.map(s => `
+    <section class="subject">
+      <header class="subject-head">
+        <span class="numeral">${s.no}</span>
+        <div>
+          <h2>${s.name}${s.en ? ` <small>(${s.en})</small>` : ''}</h2>
+          <p>Profesor ${s.prof} — ${s.lokasi}</p>
+        </div>
+      </header>
+      ${kisiHTML(s)}
+    </section>`).join('');
+</script>
+</body>
+</html>
