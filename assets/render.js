@@ -11,7 +11,8 @@ function tableHTML(rows) {
 
 function kisiHTML(s) {
   return s.kisi.map(b =>
-    b.h ? `<h3 class="sub">${b.h}</h3>`
+    b.break ? '<div class="page-break"></div>'   // starts a new page in the PDF; empty on the website
+    : b.h ? `<h3 class="sub">${b.h}</h3>`
     : b.ul ? `<ul class="notes">${b.ul.map(li => `<li>${li}</li>`).join('')}</ul>`
     : tableHTML(b.table)
   ).join('');
@@ -19,7 +20,7 @@ function kisiHTML(s) {
 
 function petaHTML(link) {
   return tableHTML([
-    ['Mata Pelajaran', 'Profesor (Era 1890-an)', 'Lokasi Kelas', 'Toko Terkait di Hogsmeade'],
-    ...SUBJECTS.map(s => [link ? `<b><a href="#${s.id}">${s.name}</a></b>` : `<b>${s.name}</b>`, s.prof, s.lokasi, s.toko]),
+    ['Mata Pelajaran', 'Fokus Materi', 'Lokasi Kelas', 'Toko Terkait di Hogsmeade'],
+    ...SUBJECTS.map(s => [link ? `<b><a href="#${s.id}">${s.name}</a></b>` : `<b>${s.name}</b>`, s.fokus, s.lokasi, s.toko]),
   ]);
 }

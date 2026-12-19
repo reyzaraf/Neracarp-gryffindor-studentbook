@@ -6,1494 +6,3367 @@ window.GUIDE = {
    "no": "I",
    "name": "Herbologi",
    "en": "Herbology",
+   "fokus": "Tanaman sihir, perawatan & bahan ramuan",
+   "lokasi": "Greenhouses (Selatan/Timur)",
+   "toko": "<i>Dogweed & Deathcap</i> & <i>The Magic Neep</i>",
    "kisi": [
     {
-     "h": "A. Tanaman Tempur (Combat Plants)"
+     "h": "A. Dasar Herbologi & Rumah Kaca Hogwarts"
     },
     {
      "ul": [
-      "<b>Mandrake (<i>Mandragora</i>):</b> Akarnya berbentuk bayi manusia. Teriakan Mandrake dewasa membuat pendengarnya pingsan/<i>stun</i> area dan merusak pertahanan lawan. <b>Wajib memakai penutup telinga (<i>earmuffs</i>)</b> sebelum mencabutnya. Juga menjadi bahan utama <i>Mandrake Restorative Draught</i> untuk menyembuhkan pembatuan (<i>Petrification</i>).",
-      "<b>Chinese Chomping Cabbage:</b> Kubis tempur agresif dengan rahang bergigi tajam yang mengejar dan menggigit musuh secara mandiri. Kapasitas bawa standar: <b>12 buah</b>. Dengan talenta <i>Fertiliser</i>, setiap lemparan memunculkan 1 kubis ekstra secara gratis.",
-      "<b>Venomous Tentacula:</b> Bersifat stasioner (diam di tempat) namun menembakkan proyektil racun asam jarak jauh; mampu menembus <i>Shield Charm</i> (<i>Protego</i>) setelah peningkatan talenta. Sulurnya dapat mencengkeram, mencekik, dan melukai kulit telanjang."
+      "<b>Pengertian:</b> <i>Herbology</i> adalah ilmu tanaman dan jamur sihir: cara <b>menanam, merawat, memanen</b>, dan memakainya sebagai <b>bahan ramuan</b>, <b>obat penyembuh</b>, dan <b>alat pertahanan diri</b>. Pelajaran wajib sejak <b>tahun pertama</b>.",
+      "<b>Rumah kaca:</b> Kelas berlangsung di <i>Greenhouses</i> di sisi selatan/timur kastil. Murid tahun pertama belajar di <b>rumah kaca nomor satu</b>; tanaman yang lebih menarik dan <b>lebih berbahaya</b> disimpan di <b>rumah kaca nomor tiga</b>.",
+      "<b>Bagian & waktu panen:</b> Banyak bahan segar kelas Ramuan berasal dari rumah kaca. Khasiatnya bergantung pada <b>bagian yang dipakai</b> (akar, daun, batang, buah, getah) dan <b>waktu panen</b>, misalnya <i>Fluxweed</i> untuk <i>Polyjuice Potion</i> dipetik saat <b>bulan purnama</b>.",
+      "<b>Toko di Hogsmeade:</b> <i>Dogweed & Deathcap</i> menjual tanaman sihir dan bibitnya, termasuk tanaman pertahanan diri; <i>The Magic Neep</i> adalah toko sayur-mayur yang juga menjual bahan nabati."
      ]
     },
     {
-     "h": "B. Ukuran Pot & Tanaman Ramuan"
+     "h": "B. Mandrake (<i>Mandragora</i>)"
+    },
+    {
+     "ul": [
+      "<b>Wujud:</b> Di atas tanah tampak sebagai rumpun daun berjumbai <b>ungu kehijauan</b>. Akarnya berbentuk <b>bayi kecil</b> yang jelek dan berlumpur, berkulit <b>hijau pucat berbintik</b>, dengan daun tumbuh dari kepalanya.",
+      "<b>Tangisan:</b> Tangisan Mandrake <b>dewasa berakibat fatal</b> bagi pendengarnya; tangisan <b>bibit</b> membuat orang <b>pingsan beberapa jam</b>. Dalam duel, Mandrake muda yang dicabut di dekat lawan membuat lawan di sekitarnya <b>tertegun</b> (<i>stun</i>).",
+      "<b>Pertumbuhan:</b> bibit, lalu remaja (sempat <b>berjerawat</b>, kemudian <b>murung dan tertutup</b>), lalu dewasa, ditandai saat Mandrake mulai <b>mencoba pindah ke pot satu sama lain</b>. Setelah dewasa, akarnya dipanen lalu <b>dipotong dan direbus</b>.",
+      "<b>Khasiat:</b> Restoratif sangat kuat: mengembalikan orang yang <b>ditransfigurasi atau dikutuk</b> ke keadaan semula dan menjadi bagian penting <b>sebagian besar penawar</b>. Diolah menjadi <i>Mandrake Restorative Draught</i> untuk korban <b>pembatuan</b> (<i>Petrification</i>).",
+      "<b>Memindahkan pot:</b> Pasang <i>earmuffs</i> sampai telinga <b>tertutup rapat</b>, tunggu isyarat guru, genggam rumpun daun kuat-kuat dan <b>cabut sekali tarik</b>, lalu benamkan ke pot baru dan timbun <b>kompos gelap yang lembap</b>. Lepas <i>earmuffs</i> setelah ada tanda aman."
+     ]
+    },
+    {
+     "h": "C. Tanaman Pertahanan Diri & Tanaman Berbahaya"
+    },
+    {
+     "ul": [
+      "<b><i>Chinese Chomping Cabbage</i>:</b> Kubis sihir agresif dengan <b>rahang bergigi tajam</b>; pegang dengan sarung tangan pelindung. Bila dilempar ke arah lawan, kubis ini <b>mengejar dan menggigit</b> lawan berulang kali.",
+      "<b><i>Venomous Tentacula</i>:</b> Tanaman dengan <b>sulur panjang</b> yang mencoba meraih apa pun di dekatnya; gigitannya <b>berbisa</b>. Ia <b>tidak berpindah tempat</b>: dalam duel diletakkan di dekat lawan dan menyerang siapa pun dalam jangkauan sulurnya.",
+      "<b><i>Devil's Snare</i>:</b> Tanaman merambat bersulur <b>seperti ular</b> yang melilit korban; makin korban meronta, makin <b>cepat dan erat</b> lilitannya. Suka tempat <b>gelap dan lembap</b>, maka <b>takut cahaya dan api</b>: tetap tenang, lalu pakai <i>Lumos</i> atau <i>Incendio</i>.",
+      "<b>Tanaman lain:</b> <i>Fanged Geranium</i>, bunga <b>bertaring</b> yang bisa menggigit jari. <i>Bubotuber</i> mirip <b>siput hitam raksasa</b> yang mencuat tegak dari tanah; bengkak mengilapnya berisi <b>nanah kuning kehijauan</b> berbau <b>bensin</b>. Nanah dipencet ke botol; bila <b>diencerkan</b> menjadi obat <b>jerawat membandel</b>, tetapi nanah murni membuat kulit <b>melepuh dan berbisul</b>."
+     ]
+    },
+    {
+     "h": "D. Tanaman Bahan Ramuan & Penyembuhan"
     },
     {
      "table": [
       [
-       "<b>Ukuran Pot</b>",
-       "<b>Daftar Tanaman</b>",
-       "<b>Kegunaan Utama & Catatan Panen</b>"
+       "<b>Tanaman</b>",
+       "<b>Bagian</b>",
+       "<b>Kegunaan</b>"
       ],
       [
-       "<b>Kecil (Small)</b>",
-       "Dittany, Mallowsweet, Knotgrass",
-       "<i>Dittany</i> (Wiggenweld & obat luka langsung); <i>Mallowsweet</i> (aktifkan Merlin Trials); <i>Knotgrass</i> (Invisibility Potion)."
+       "<i>Dittany</i>",
+       "Daun; sari (<i>essence</i>)",
+       "<i>Wiggenweld Potion</i> (dengan <i>Horklump Juice</i>); sarinya menumbuhkan kulit baru di luka segar"
       ],
       [
-       "<b>Sedang (Medium)</b>",
-       "Shrivelfig, Fluxweed",
-       "<i>Shrivelfig</i> (buah mengerut ungu untuk Thunderbrew & Shrinking Solution); <i>Fluxweed</i> (Focus & Polyjuice Potion; dipanen saat <b>bulan purnama</b>)."
+       "<i>Fluxweed</i>",
+       "Batang",
+       "<i>Polyjuice Potion</i>; <i>Focus Potion</i> (mempertajam konsentrasi)"
       ],
       [
-       "<b>Besar (Large)</b>",
-       "Mandrake, Venomous Tentacula, Chinese Chomping Cabbage",
-       "Seluruh tanaman tempur utama karena sistem akar dan ukuran fisiknya besar (dapat merusak pot kecil)."
+       "<i>Knotgrass</i>",
+       "Tangkai",
+       "<i>Polyjuice Potion</i>; <i>Invisibility Potion</i> (tak terlihat sementara)"
+      ],
+      [
+       "<i>Shrivelfig</i>",
+       "Buah, dikupas",
+       "<i>Shrinking Solution</i>; <i>Thunderbrew Potion</i> (awan badai penyambar lawan)"
+      ],
+      [
+       "<i>Daisy</i>",
+       "Akar, dipotong-potong",
+       "<i>Shrinking Solution</i>"
+      ],
+      [
+       "<i>Asphodel</i>",
+       "Akar, dibubukkan",
+       "<i>Draught of Living Death</i>, ramuan tidur sangat kuat (dengan infus <i>wormwood</i>)"
+      ],
+      [
+       "<i>Mallowsweet</i>",
+       "Daun, dibakar dengan sage",
+       "Asap untuk meramal (tradisi centaur)"
       ]
      ]
     },
     {
      "ul": [
-      "<b>Tanaman & Bahan Liar Lain:</b> <i>Horklump</i> (jamur parasit gua penghasil <i>Horklump Juice</i>), <i>Leaping Toadstool</i> (jamur pelompat, tudungnya untuk Invisibility Potion), <i>Fanged Geranium</i> (kelopak bertaring yang bisa menggigit jari), <i>Devil's Snare</i> (menyukai tempat gelap & lembap; melilit makin kuat jika meronta; kalah oleh <i>Lumos</i> atau <i>Incendio</i>).",
-      "<b>Perawatan, Alat & Etika:</b> <i>Potting Table</i> (meja pot) dan <i>Composter</i> penghasil pupuk <i>Fertilizer</i> (<i>Dragon Dung Compost</i>) untuk menggandakan hasil panen. Satu bibit di <i>Room of Requirement</i> berlaku permanen. Wajib memakai <i>Dragon-hide gloves</i> untuk tanaman beracun/berduri dan mengecek ulang penutup telinga rekan sebelum mencabut Mandrake."
+      "<b><i>Polyjuice Potion</i>:</b> Ramuan untuk <b>meniru wujud orang lain</b>; bahan lainnya <i>lacewing flies</i>, lintah, tanduk <i>Bicorn</i>, dan kulit <i>Boomslang</i>."
+     ]
+    },
+    {
+     "h": "E. Keselamatan, Perawatan & Etika"
+    },
+    {
+     "ul": [
+      "<b>Perlengkapan wajib:</b> <b>Sarung tangan pelindung kulit naga</b> (<i>dragon hide</i>) atau sejenisnya termasuk perlengkapan murid tahun pertama, untuk tanaman yang <b>berduri, bergigi, atau bergetah berbahaya</b>.",
+      "<b>Perawatan:</b> Sesuaikan <b>cahaya dan kelembapan</b> dengan jenis tanaman; pindahkan ke <b>pot lebih besar</b> saat tanaman tumbuh dan tutup akarnya dengan kompos; <b>pangkas</b> tanaman seperti <i>Shrivelfig</i> secara berkala.",
+      "<b>Etika rumah kaca:</b> Jangan menyentuh tanaman yang belum dikenal <b>tanpa izin guru</b>; <b>saling memeriksa</b> <i>earmuffs</i> sebelum Mandrake dicabut; jaga jarak dari sulur <i>Venomous Tentacula</i> dan <i>Devil's Snare</i>; masuk rumah kaca berbahaya hanya <b>dengan pengawasan</b>.",
+      "<b>Pertolongan pertama:</b> Korban tangisan Mandrake dijauhkan dari tanaman dan dibawa ke <i>Hospital Wing</i>; gigitan dan goresan dirawat dengan <i>Dittany</i>; kulit yang terkena nanah <i>Bubotuber</i> murni segera <b>dibersihkan</b>."
      ]
     }
    ],
    "soal": [
     [
-     "Apa saja tiga tanaman tempur (<i>combat plants</i>) utama di Hogwarts Legacy?",
-     "Mandrake, Chinese Chomping Cabbage, dan Venomous Tentacula."
+     "Apa yang dipelajari dalam pelajaran Herbologi (<i>Herbology</i>)?",
+     "Ilmu tanaman dan jamur sihir: cara menanam, merawat, memanen, dan memakainya."
     ],
     [
-     "Apa efek utama dari suara teriakan Mandrake dewasa saat dicabut dari potnya?",
-     "Membuat siapa pun yang mendengarnya pingsan (efek <i>stun</i> dan kerusakan area)."
+     "Sebutkan tiga kegunaan tanaman sihir yang dipelajari dalam Herbologi!",
+     "Sebagai bahan ramuan, sebagai obat penyembuh, dan sebagai alat pertahanan diri."
     ],
     [
-     "Perlengkapan keselamatan apa yang wajib dipakai saat berinteraksi atau memanen Mandrake?",
-     "Penutup telinga (<i>earmuffs</i>) yang rapat."
+     "Selain tanaman, apa lagi yang dipelajari dalam Herbologi?",
+     "Jamur sihir, yang juga ditanam, dirawat, dipanen, dan dimanfaatkan."
     ],
     [
-     "Bagaimana cara kerja Chinese Chomping Cabbage saat dilemparkan ke pertempuran?",
-     "Kubis ini mengejar dan menggigit musuh secara mandiri dengan rahang bergigi tajam."
+     "Apakah Herbologi termasuk pelajaran wajib di Hogwarts, dan sejak tahun ke berapa?",
+     "Ya, Herbologi adalah pelajaran wajib sejak tahun pertama."
     ],
     [
-     "Tanaman tempur mana yang bersifat stasioner namun dapat menembakkan proyektil racun/asam?",
-     "Venomous Tentacula."
+     "Di mana kelas Herbologi di Hogwarts berlangsung?",
+     "Di rumah kaca (<i>Greenhouses</i>) yang terletak di sisi selatan/timur kastil."
     ],
     [
-     "Mengapa penyihir harus berhati-hati mendekati Venomous Tentacula tanpa sarung tangan atau jarak aman?",
-     "Sulurnya dapat mencengkeram, mencekik, atau menyemburkan racun asam yang melukai kulit."
+     "Di rumah kaca nomor berapa murid tahun pertama belajar Herbologi?",
+     "Di rumah kaca nomor satu; tanaman yang lebih berbahaya baru ditemui di rumah kaca nomor tiga."
     ],
     [
-     "Siapakah nama profesor Herbologi di Hogwarts pada era <i>Hogwarts Legacy</i> (akhir abad ke-19)?",
-     "Profesor Mirabel Garlick."
+     "Tanaman seperti apa yang disimpan di rumah kaca nomor tiga?",
+     "Tanaman yang lebih menarik dan lebih berbahaya daripada di rumah kaca nomor satu."
     ],
     [
-     "Di mana lokasi utama ruang kelas dan rumah kaca (<i>greenhouse</i>) Herbologi berada?",
-     "Di halaman selatan/timur kastil Hogwarts, tepat di samping kompleks rumah kaca besar."
+     "Mengapa Herbologi erat kaitannya dengan kelas Ramuan?",
+     "Karena banyak bahan segar untuk kelas Ramuan berasal dari rumah kaca."
     ],
     [
-     "Tanaman tempur mana yang mampu menembus perisai sihir (<i>Shield Charm / Protego</i>) musuh?",
-     "Venomous Tentacula (setelah ditingkatkan dengan talenta Herbology) atau kombinasi Mandrake."
+     "Dua hal apa yang menentukan khasiat sebuah bahan tanaman?",
+     "Bagian tanaman yang dipakai dan waktu panennya."
     ],
     [
-     "Apa fungsi <i>Potting Table</i> (Meja Pot) dalam praktik dasar Herbologi?",
-     "Tempat menanam benih (<i>seeds</i>), merawat, memupuk, dan memanen tanaman sihir sesuai ukuran potnya."
+     "Sebutkan lima bagian tanaman yang dapat dipanen sebagai bahan!",
+     "Akar, daun, batang, buah, dan getah; khasiatnya berbeda menurut bagian yang dipakai."
     ],
     [
-     "Tanaman apa yang menjadi bahan utama pembuatan ramuan penyembuh <i>Wiggenweld Potion</i>?",
-     "Dittany Leaves (daun Dittany) bersama Horklump Juice."
+     "Kapan <i>Fluxweed</i> untuk <i>Polyjuice Potion</i> harus dipetik?",
+     "Saat bulan purnama, karena waktu panen ikut menentukan khasiat bahan."
     ],
     [
-     "Selain untuk ramuan, apa fungsi langsung daun Dittany dalam pertolongan pertama?",
-     "Menghentikan pendarahan ringan dan mempercepat penutupan luka sayat atau gores."
+     "Sebutkan tiga tanaman yang dipakai penyihir terlatih untuk pertahanan diri dalam duel!",
+     "Mandrake, <i>Chinese Chomping Cabbage</i>, dan <i>Venomous Tentacula</i>."
     ],
     [
-     "Bahan tanaman utama apa yang digunakan untuk membuat <i>Invisibility Potion</i>?",
-     "Knotgrass Sprig."
+     "Toko di Hogsmeade yang menjual tanaman sihir dan bibitnya, termasuk tanaman pertahanan diri, bernama apa?",
+     "<i>Dogweed & Deathcap</i>."
     ],
     [
-     "Tanaman merambat apa yang berbau busuk namun sangat dibutuhkan untuk <i>Focus Potion</i> dan <i>Polyjuice Potion</i>?",
-     "Fluxweed Stem."
+     "Toko apa di Hogsmeade yang berupa toko sayur-mayur dan juga menjual bahan nabati?",
+     "<i>The Magic Neep</i>, sedangkan bibit tanaman sihir dijual di <i>Dogweed & Deathcap</i>."
     ],
     [
-     "Kapan waktu terbaik menurut tradisi sihir untuk memanen Fluxweed agar khasiatnya maksimal?",
-     "Saat bulan purnama (<i>full moon</i>)."
+     "Apa nama lain Mandrake, tanaman restoratif yang akarnya berbentuk bayi?",
+     "<i>Mandragora</i>, tanaman yang tangisannya berbahaya bagi pendengarnya."
     ],
     [
-     "Apa kegunaan utama tanaman Mallowsweet Leaves di Highlands?",
-     "Mengaktifkan <i>Merlin Trials</i> (Ujian Merlin)."
+     "Seperti apa Mandrake terlihat di atas tanah sebelum dicabut?",
+     "Berupa rumpun daun berjumbai berwarna ungu kehijauan."
     ],
     [
-     "Mengapa <i>Shrivelfig</i> penting bagi seorang penyihir ahli ramuan?",
-     "Buahnya digunakan sebagai bahan dasar <i>Thunderbrew Potion</i> (dan <i>Shrinking Solution</i>)."
+     "Berbentuk apa akar Mandrake ketika dicabut dari tanah?",
+     "Berbentuk bayi kecil yang jelek dan berlumpur."
     ],
     [
-     "Dari mana asal <i>Horklump</i> yang biasanya dipanen di gua lembap atau area berbatu?",
-     "Jamur parasit berdaging yang menghasilkan cairan (<i>Horklump Juice</i>) untuk ramuan penyembuh."
+     "Bagaimana warna dan corak kulit akar Mandrake?",
+     "Kulitnya hijau pucat dan berbintik, dengan tubuh kecil yang berlumpur."
     ],
     [
-     "Apa perbedaan <i>Leaping Toadstool</i> dengan jamur biasa?",
-     "Dapat melompat menghindari pemanennya; tudungnya (<i>caps</i>) dipakai sebagai bahan ramuan."
+     "Dari bagian mana daun Mandrake tumbuh pada akarnya yang berbentuk bayi?",
+     "Langsung dari kepalanya, berupa rumpun daun berjumbai ungu kehijauan."
     ],
     [
-     "Ukuran pot (<i>Potting Table</i>) apa saja yang ada dalam standar kelas Herbologi?",
-     "Kecil (<i>Small</i>), Sedang (<i>Medium</i>), dan Besar (<i>Large</i>)."
+     "Apa akibatnya bila seseorang mendengar tangisan Mandrake dewasa?",
+     "Berakibat fatal bagi siapa pun yang mendengarnya."
     ],
     [
-     "Sebutkan dua tanaman yang dapat ditanam di dalam pot ukuran Kecil (<i>Small Pot</i>)!",
-     "Dittany, Mallowsweet, dan Knotgrass."
+     "Apa akibat mendengar tangisan bibit Mandrake?",
+     "Belum mematikan, tetapi membuat pendengarnya pingsan selama beberapa jam."
     ],
     [
-     "Tanaman apa saja yang membutuhkan pot ukuran Sedang (<i>Medium Pot</i>)?",
-     "Shrivelfig dan Fluxweed."
+     "Apa efek Mandrake muda yang dicabut di dekat lawan dalam duel?",
+     "Lawan di sekitarnya menjadi tertegun (<i>stun</i>)."
     ],
     [
-     "Mengapa Venomous Tentacula dan Mandrake wajib ditanam di pot ukuran Besar (<i>Large Pot</i>)?",
-     "Karena sistem akar dan ukuran fisiknya besar sehingga dapat merusak pot kecil."
+     "Sebutkan urutan tahap pertumbuhan Mandrake!",
+     "Bibit, kemudian remaja (berjerawat lalu murung), lalu dewasa dan siap dipanen."
     ],
     [
-     "Apa nama pupuk khusus untuk menggandakan hasil panen tanaman sihir?",
-     "Fertilizer (<i>Dragon Dung Compost</i>)."
+     "Apa ciri Mandrake yang sedang memasuki masa remaja?",
+     "Sempat berjerawat, kemudian menjadi murung dan tertutup."
     ],
     [
-     "Langkah pertama apa yang wajib dilakukan sebelum memegang tanaman berduri atau beracun?",
-     "Memakai sarung tangan kulit naga (<i>Dragon-hide gloves</i>)."
+     "Tingkah laku apa yang menandakan Mandrake sudah dewasa?",
+     "Mandrake mulai mencoba pindah ke pot satu sama lain."
     ],
     [
-     "Apa fungsi <i>Composter</i> dalam ekosistem rumah kaca atau <i>Room of Requirement</i>?",
-     "Menghasilkan pupuk (<i>Fertilizer</i>) secara berkala untuk meningkatkan hasil panen."
+     "Kapan akar Mandrake baru boleh dipanen?",
+     "Setelah Mandrake mencapai tahap dewasa, yaitu saat mulai mencoba pindah ke pot lain."
     ],
     [
-     "Jika teman pingsan akibat teriakan Mandrake saat praktik, apa tindakan pertolongan pertama yang benar?",
-     "Jauhkan dari Mandrake, pasang penutup telinga, berikan <i>Wiggenweld Potion</i> atau bawa ke Hospital Wing."
+     "Diapakan akar Mandrake setelah dipanen?",
+     "Akarnya dipotong dan direbus, misalnya untuk <i>Mandrake Restorative Draught</i>."
     ],
     [
-     "Di dua toko mana di Hogsmeade murid dapat membeli bibit (<i>seeds</i>) tanaman tempur dan ramuan?",
-     "<i>Dogweed and Deathcap</i> (tanaman tempur) dan <i>The Magic Neep</i> (tanaman ramuan standar)."
+     "Mengapa Mandrake disebut restoratif yang sangat kuat?",
+     "Karena dapat mengembalikan orang yang ditransfigurasi atau dikutuk ke keadaan semula."
     ],
     [
-     "Apa bahaya utama <i>Devil's Snare</i> dan bagaimana cara menaklukkannya?",
-     "Melilit dan mencekik makin kuat jika korban meronta; ditaklukkan dengan cahaya/api (<i>Lumos</i> atau <i>Incendio</i>)."
+     "Mandrake menjadi bagian penting dari golongan ramuan apa?",
+     "Sebagian besar penawar (antidot), karena Mandrake adalah restoratif yang sangat kuat."
     ],
     [
-     "Apa prinsip etika utama seorang ahli Herbologi menurut Profesor Garlick?",
-     "Memperlakukan tanaman sihir dengan penuh rasa hormat dan kesabaran agar mereka membalas budi."
+     "Ramuan apa yang dibuat dari Mandrake untuk korban pembatuan?",
+     "<i>Mandrake Restorative Draught</i>, yang dibuat dari akar Mandrake dewasa."
     ],
     [
-     "Apa yang membedakan <i>Fanged Geranium</i> dari tanaman hias Muggle biasa?",
-     "Kelopaknya memiliki taring tajam yang dapat menggigit jari jika tidak ditangani dengan hati-hati."
+     "Kondisi apa yang dipulihkan oleh <i>Mandrake Restorative Draught</i>?",
+     "Pembatuan (<i>Petrification</i>); korbannya kembali ke keadaan semula."
     ],
     [
-     "Bagian mana dari <i>Shrivelfig</i> yang paling sering dipanen untuk bahan ramuan?",
-     "Buahnya yang mengerut berwarna ungu kemerahan (<i>Shrivelfig Fruit</i>)."
+     "Bagaimana <i>earmuffs</i> harus dipasang sebelum memindahkan Mandrake?",
+     "Sampai kedua telinga tertutup rapat, karena tangisan bibit pun bisa membuat pingsan."
     ],
     [
-     "Mengapa tanah di sekitar akar Mandrake harus benar-benar kering sebelum dicabut dalam beberapa prosedur?",
-     "Untuk mempermudah pencabutan akar dan mencegah tanah basah licin membuat tanaman terlepas atau jatuh."
+     "Setelah <i>earmuffs</i> terpasang, apa yang harus ditunggu sebelum mencabut Mandrake?",
+     "Isyarat dari guru; baru setelah itu Mandrake dicabut dengan sekali tarikan."
     ],
     [
-     "Apa manfaat meningkatkan talenta <i>Fertiliser</i> dalam praktik Herbologi tempur?",
-     "Setiap kali melempar Chinese Chomping Cabbage, satu kubis tambahan akan ikut muncul tanpa biaya ekstra."
+     "Bagaimana cara yang benar mencabut Mandrake dari potnya?",
+     "Genggam rumpun daunnya kuat-kuat, lalu cabut dengan sekali tarikan."
     ],
     [
-     "Apa warna bunga atau daun khas dari tanaman <i>Mallowsweet</i>?",
-     "Daun hijau dengan aroma manis khas dan bunga kecil berwarna kuning/putih."
+     "Apa yang dilakukan pada Mandrake segera setelah dicabut saat pindah pot?",
+     "Dibenamkan ke pot baru, lalu ditimbun kompos gelap yang lembap."
     ],
     [
-     "Mengapa siswa baru dilarang berkeliaran di <i>Greenhouse</i> pada malam hari tanpa izin profesor?",
-     "Banyak tanaman nokturnal atau berbahaya (seperti Tentacula dan Devil's Snare) yang lebih aktif dan berisiko melukai."
+     "Kapan <i>earmuffs</i> boleh dilepas setelah memindahkan Mandrake?",
+     "Setelah guru memberi tanda bahwa keadaan sudah aman."
     ],
     [
-     "Apa nama buah/tumbuhan yang menjadi ciri khas tanaman <i>Fluxweed</i>?",
-     "Batangnya (<i>Fluxweed Stem</i>) yang lentur dan tumbuh subur di tanah lembap."
+     "Apa ciri khas <i>Chinese Chomping Cabbage</i>?",
+     "Kubis sihir yang agresif dengan rahang bergigi tajam, dipakai sebagai tanaman pertahanan diri."
     ],
     [
-     "Bagaimana cara menghentikan gigitan <i>Chinese Chomping Cabbage</i> jika tidak sengaja menempel di pakaian?",
-     "Gunakan mantra penarik/dorong lembut, alihkan dengan makanan/target lain, atau minta bantuan profesor dengan mantra kontrol."
+     "Apa yang dilakukan <i>Chinese Chomping Cabbage</i> setelah dilempar ke arah lawan?",
+     "Kubis itu mengejar dan menggigit lawan berulang kali."
     ],
     [
-     "Apa hubungan antara <i>Dragon-hide gloves</i> dengan penanganan <i>Venomous Tentacula</i>?",
-     "Kulit naga tebal dan tahan terhadap racun asam maupun cengkeraman duri sulur."
+     "Bagaimana cara aman memegang <i>Chinese Chomping Cabbage</i>?",
+     "Dengan memakai sarung tangan pelindung, karena rahangnya bergigi tajam."
     ],
     [
-     "Di <i>Room of Requirement</i>, apakah bibit (<i>seeds</i>) yang sudah dibeli akan habis setelah ditanam?",
-     "Tidak; satu resep bibit dapat ditanam berulang kali secara permanen di meja pot yang sesuai."
+     "Bagian apa dari <i>Venomous Tentacula</i> yang mencoba meraih apa pun di dekatnya?",
+     "Sulurnya yang panjang, sehingga murid harus menjaga jarak darinya."
     ],
     [
-     "Berapa jumlah maksimal Chinese Chomping Cabbage yang boleh dibawa secara standar dalam tas tempur siswa?",
-     "12 buah (sesuai kapasitas inventaris standar <i>Hogwarts Legacy</i>)."
+     "Mengapa gigitan <i>Venomous Tentacula</i> berbahaya?",
+     "Karena gigitannya berbisa, sesuai namanya (<i>venomous</i> berarti berbisa)."
     ],
     [
-     "Apakah <i>Mandrake</i> termasuk kategori tanaman atau makhluk setengah manusia?",
-     "Tanaman sihir (<i>Mandragora</i>) yang akarnya menyerupai wujud bayi manusia."
+     "Tanaman apa yang tidak berpindah tempat, tetapi menyerang siapa pun dalam jangkauan sulurnya?",
+     "<i>Venomous Tentacula</i>."
     ],
     [
-     "Apa kegunaan ramuan <i>Mandrake Restorative Draught</i> dalam dunia sihir?",
-     "Menyembuhkan korban yang mengalami pembatuan (<i>Petrification</i>)."
+     "Bagaimana <i>Venomous Tentacula</i> dipakai dalam duel?",
+     "Diletakkan di dekat lawan, lalu menyerang siapa pun dalam jangkauan sulurnya."
     ],
     [
-     "Apa nama pemilik toko <i>Dogweed and Deathcap</i> di Hogsmeade?",
-     "Beatrice Green."
+     "Dengan apa <i>Devil's Snare</i> menyerang korbannya?",
+     "Dengan sulurnya yang seperti ular, yang melilit tubuh korban."
     ],
     [
-     "Apa nama pemilik toko <i>The Magic Neep</i> di Hogsmeade?",
-     "Timothy Teasdale."
+     "Apa yang terjadi bila korban <i>Devil's Snare</i> terus meronta?",
+     "Lilitannya menjadi makin cepat dan makin erat."
     ],
     [
-     "Mengapa <i>Dittany</i> tidak cocok ditanam di pot besar jika efisiensi ruang diperlukan?",
-     "Dittany hanya membutuhkan pot kecil sehingga memakainya di pot besar membuang kapasitas ruang meja."
+     "Tempat seperti apa yang disukai <i>Devil's Snare</i>?",
+     "Tempat yang gelap dan lembap."
     ],
     [
-     "Apakah <i>Devil's Snare</i> menyukai tempat yang terang dan hangat atau gelap dan lembap?",
-     "Gelap dan lembap."
+     "Apa dua kelemahan <i>Devil's Snare</i>, dan mengapa?",
+     "Cahaya dan api, karena tanaman ini menyukai tempat yang gelap dan lembap."
     ],
     [
-     "Apa fungsi utama <i>Herbology</i> dalam mendukung kelas <i>Potions</i>?",
-     "Menyediakan sebagian besar bahan baku nabati segar (seperti Dittany, Knotgrass, Fluxweed, Shrivelfig)."
+     "Sebutkan dua mantra yang dapat dipakai untuk melawan <i>Devil's Snare</i>!",
+     "<i>Lumos</i> (cahaya) atau <i>Incendio</i> (api)."
     ],
     [
-     "Sebutkan satu contoh tanaman sihir berbahaya di luar 3 tanaman tempur utama!",
-     "<i>Devil's Snare</i>, <i>Fanged Geranium</i>, atau <i>Whomping Willow</i>."
+     "Apa sikap pertama yang benar ketika terjerat <i>Devil's Snare</i>?",
+     "Tetap tenang dan tidak meronta, lalu memakai cahaya atau api."
     ],
     [
-     "Mengapa setiap ahli Herbologi wajib mengecek ulang penutup telinga teman sekelasnya sebelum mencabut Mandrake?",
-     "Untuk memastikan keselamatan bersama karena celah kecil pun bisa membuat suara Mandrake melumpuhkan pendengarnya."
+     "Apa bahaya dari <i>Fanged Geranium</i>?",
+     "Bunga ini bertaring dan bisa menggigit jari, jadi harus ditangani dengan sarung tangan."
+    ],
+    [
+     "Seperti apa wujud <i>Bubotuber</i>?",
+     "Mirip siput hitam raksasa yang mencuat tegak dari tanah, penuh bengkak yang mengilap."
+    ],
+    [
+     "Apa isi bengkak mengilap pada <i>Bubotuber</i>?",
+     "Nanah berwarna kuning kehijauan yang baunya seperti bensin."
+    ],
+    [
+     "Seperti apa bau nanah <i>Bubotuber</i> saat bengkaknya dipencet?",
+     "Baunya tajam seperti bensin."
+    ],
+    [
+     "Bagaimana cara mengumpulkan nanah <i>Bubotuber</i>?",
+     "Bengkaknya dipencet dan nanahnya ditampung ke dalam botol."
+    ],
+    [
+     "Untuk apa nanah <i>Bubotuber</i> dipakai sebagai obat?",
+     "Setelah diencerkan, nanahnya menjadi obat jerawat membandel."
+    ],
+    [
+     "Apa akibat nanah <i>Bubotuber</i> murni mengenai kulit?",
+     "Kulit menjadi melepuh dan berbisul, sehingga nanahnya harus diencerkan dulu."
+    ],
+    [
+     "Bagian apa saja dari <i>Dittany</i> yang dipakai?",
+     "Daunnya (untuk <i>Wiggenweld Potion</i>) dan sarinya (<i>essence</i>) untuk luka."
+    ],
+    [
+     "Apa efek sari <i>Dittany</i> pada luka segar?",
+     "Sari <i>Dittany</i> menumbuhkan kulit baru di atas luka segar sehingga luka tertutup."
+    ],
+    [
+     "Ramuan penyembuh apa yang memakai daun <i>Dittany</i>?",
+     "<i>Wiggenweld Potion</i>, yang juga memakai <i>Horklump Juice</i>."
+    ],
+    [
+     "Bahan apa yang dipadukan dengan <i>Dittany</i> dalam <i>Wiggenweld Potion</i>?",
+     "<i>Horklump Juice</i>, dipadukan dengan daun <i>Dittany</i>."
+    ],
+    [
+     "Bagian apa dari <i>Fluxweed</i> yang dipakai sebagai bahan ramuan?",
+     "Batangnya, yang untuk <i>Polyjuice Potion</i> dipetik saat bulan purnama."
+    ],
+    [
+     "Sebutkan dua ramuan yang memakai <i>Fluxweed</i>!",
+     "<i>Polyjuice Potion</i> (meniru wujud) dan <i>Focus Potion</i> (mempertajam konsentrasi)."
+    ],
+    [
+     "Apa kegunaan <i>Focus Potion</i>, ramuan yang memakai batang <i>Fluxweed</i>?",
+     "Mempertajam konsentrasi peminumnya."
+    ],
+    [
+     "Bagian apa dari <i>Knotgrass</i> yang dipakai sebagai bahan ramuan?",
+     "Tangkainya, yang dipakai dalam <i>Polyjuice Potion</i> dan <i>Invisibility Potion</i>."
+    ],
+    [
+     "Sebutkan dua ramuan yang memakai <i>Knotgrass</i>!",
+     "<i>Polyjuice Potion</i> (meniru wujud) dan <i>Invisibility Potion</i> (tak terlihat)."
+    ],
+    [
+     "Apa efek <i>Invisibility Potion</i>?",
+     "Membuat peminumnya tak terlihat untuk sementara; salah satu bahannya <i>Knotgrass</i>."
+    ],
+    [
+     "Apa fungsi <i>Polyjuice Potion</i>?",
+     "Membuat peminumnya meniru wujud orang lain; bahan nabatinya <i>Fluxweed</i> dan <i>Knotgrass</i>."
+    ],
+    [
+     "Selain <i>Fluxweed</i> dan <i>Knotgrass</i>, sebutkan bahan lain <i>Polyjuice Potion</i>!",
+     "<i>Lacewing flies</i>, lintah, tanduk <i>Bicorn</i>, dan kulit <i>Boomslang</i>."
+    ],
+    [
+     "Bagaimana buah <i>Shrivelfig</i> disiapkan sebelum dipakai?",
+     "Buahnya dikupas terlebih dahulu, misalnya sebelum masuk <i>Shrinking Solution</i>."
+    ],
+    [
+     "Sebutkan dua ramuan yang memakai buah <i>Shrivelfig</i>!",
+     "<i>Shrinking Solution</i> dan <i>Thunderbrew Potion</i>; buahnya dikupas sebelum dipakai."
+    ],
+    [
+     "Apa efek <i>Thunderbrew Potion</i>?",
+     "Memunculkan awan badai yang menyambar lawan; salah satu bahannya buah <i>Shrivelfig</i>."
+    ],
+    [
+     "Bagian apa dari tanaman <i>daisy</i> yang dipakai dalam <i>Shrinking Solution</i>, dan bagaimana disiapkan?",
+     "Akarnya, yang dipotong-potong."
+    ],
+    [
+     "Bagaimana akar <i>asphodel</i> disiapkan sebagai bahan ramuan?",
+     "Akarnya dibubukkan, lalu dicampur infus <i>wormwood</i> untuk <i>Draught of Living Death</i>."
+    ],
+    [
+     "Bubuk akar <i>asphodel</i> dicampur dengan infus tanaman apa untuk membuat <i>Draught of Living Death</i>?",
+     "Infus <i>wormwood</i>."
+    ],
+    [
+     "Ramuan seperti apakah <i>Draught of Living Death</i>?",
+     "Ramuan tidur yang sangat kuat, dibuat dari bubuk akar <i>asphodel</i> dan infus <i>wormwood</i>."
+    ],
+    [
+     "Untuk apa asap dari daun <i>Mallowsweet</i> yang dibakar?",
+     "Untuk meramal; daunnya dibakar bersama sage lalu asapnya dibaca."
+    ],
+    [
+     "Bersama herba apa daun <i>Mallowsweet</i> dibakar?",
+     "Bersama sage, lalu asapnya dibaca untuk meramal."
+    ],
+    [
+     "Tradisi meramal dengan asap <i>Mallowsweet</i> dikenal di kalangan makhluk apa?",
+     "Di kalangan centaur, yang membakar <i>Mallowsweet</i> bersama sage."
+    ],
+    [
+     "Sarung tangan dari bahan apa yang termasuk perlengkapan murid tahun pertama?",
+     "Sarung tangan pelindung dari kulit naga (<i>dragon hide</i>) atau bahan sejenisnya."
+    ],
+    [
+     "Untuk tanaman jenis apa sarung tangan pelindung kulit naga dipakai?",
+     "Untuk tanaman yang berduri, bergigi, atau bergetah berbahaya."
+    ],
+    [
+     "Dua hal apa yang harus disesuaikan dengan jenis tanaman saat merawatnya?",
+     "Cahaya dan kelembapan, misalnya <i>Devil's Snare</i> menyukai tempat gelap dan lembap."
+    ],
+    [
+     "Kapan tanaman perlu dipindahkan ke pot yang lebih besar?",
+     "Saat tanaman tumbuh; akarnya lalu ditutup dengan kompos."
+    ],
+    [
+     "Perawatan berkala apa yang dilakukan pada tanaman seperti <i>Shrivelfig</i>?",
+     "Dipangkas secara berkala sebagai bagian dari perawatan di rumah kaca."
+    ],
+    [
+     "Apa yang tidak boleh dilakukan terhadap tanaman yang belum dikenal di rumah kaca?",
+     "Menyentuhnya tanpa izin guru."
+    ],
+    [
+     "Kebiasaan apa yang dilakukan sesama murid sebelum Mandrake dicabut?",
+     "Saling memeriksa <i>earmuffs</i> agar telinga setiap murid tertutup rapat."
+    ],
+    [
+     "Dari sulur dua tanaman apa murid wajib menjaga jarak di rumah kaca?",
+     "<i>Venomous Tentacula</i> dan <i>Devil's Snare</i>."
+    ],
+    [
+     "Dengan syarat apa murid boleh masuk ke rumah kaca yang berbahaya?",
+     "Hanya dengan pengawasan, karena tanaman di sana lebih berbahaya."
+    ],
+    [
+     "Apa pertolongan pertama bagi teman yang pingsan karena tangisan Mandrake?",
+     "Jauhkan dari tanaman, lalu bawa ke <i>Hospital Wing</i>."
+    ],
+    [
+     "Dengan tanaman apa luka gigitan atau goresan tanaman dirawat?",
+     "Dengan <i>Dittany</i>, yang sarinya menumbuhkan kulit baru di atas luka."
+    ],
+    [
+     "Apa yang harus dilakukan bila kulit terkena nanah <i>Bubotuber</i> murni?",
+     "Kulit itu harus segera dibersihkan."
     ]
-   ],
-   "prof": "Mirabel Garlick",
-   "lokasi": "Greenhouses (Selatan/Timur)",
-   "toko": "<i>Dogweed & Deathcap</i> (Beatrice Green) & <i>The Magic Neep</i> (Timothy Teasdale)"
+   ]
   },
   {
    "id": "transfigurasi",
    "no": "II",
    "name": "Transfigurasi",
    "en": "Transfiguration",
+   "fokus": "Teori perubahan wujud, cabang & hukum Transfigurasi",
+   "lokasi": "Astronomy Wing / Transfiguration Courtyard",
+   "toko": "<i>Tomes and Scrolls</i> (buku mantra dan teori sihir)",
    "kisi": [
     {
+     "h": "A. Dasar Teori Transfigurasi"
+    },
+    {
      "ul": [
-      "<b>4 Cabang Utama:</b> <i>Transformation</i> (mengubah wujud objek/makhluk), <i>Vanishment</i> (<i>Evanesco</i> — menghilangkan ke dalam \"ketiadaan\" / <i>non-being</i>), <i>Conjuration</i> (memunculkan objek baru dengan katalis <i>Moonstone</i>), dan <i>Untransfiguration</i> (<i>Reparifarge</i> — mengembalikan objek/makhluk ke bentuk aslinya).",
-      "<b>Perbedaan dengan Charms & Switching Spell:</b> <i>Charms</i> menambahkan sifat/efek baru tanpa mengubah hakikat benda (contoh: <i>Alohomora</i>); <i>Transfiguration</i> mengubah struktur fisik benda tersebut. <i>Switching Spell</i> menukar dua objek atau atribut secara bersamaan (berbeda dari <i>Transformation</i> yang mengubah satu objek jadi objek lain).",
-      "<b>Hukum Gamp (<i>Gamp's Law of Elemental Transfiguration</i>):</b> Membatasi apa yang bisa diciptakan lewat Konjurasi. Pengecualian utama adalah <b>makanan</b> (tidak dapat diciptakan dari udara kosong, hanya bisa dipanggil atau diperbanyak). Emas/<i>Galleon</i> juga dilarang digandakan secara sihir.",
-      "<b>Animagus vs Metamorphmagus:</b> <i>Animagus</i> dipelajari bertahun-tahun, hanya memiliki 1 wujud hewan sesuai kepribadian batin, dan wajib didaftarkan ke <i>Animagus Registry</i> Kementerian Sihir. <i>Metamorphmagus</i> adalah bakat bawaan lahir untuk mengubah penampilan fisik sesuka hati tanpa tongkat.",
-      "<b>Mantra & Etika Kunci:</b> <i>Transformation</i> (kategori <i>Control</i>/Kuning; mengubah musuh jadi tong/ayam; talenta <i>Mastery</i> = tong peledak yang bisa dilempar dengan <i>Ancient Magic Throw</i>), <i>Vera Verto</i> (3 ketukan lembut, mengubah hewan menjadi piala air), <i>Reparo</i> (memperbaiki benda rusak). Hindari <i>partial transfiguration</i> (gagal sebagian seperti piala berbulu/berekor). Dilarang keras mempraktikkan pada sesama siswa tanpa pengawasan profesor."
+      "<b>Definisi:</b> cabang sihir yang mengubah <b>wujud, bentuk, atau hakikat</b> benda atau makhluk menjadi sesuatu yang lain. Pelajaran inti yang diuji di tingkat <b>O.W.L.</b> dan <b>N.E.W.T.</b>; termasuk sihir <b>paling rumit dan berbahaya</b> di Hogwarts.",
+      "<b>Beda dengan Charms:</b> <i>Charm</i> menambah sifat atau efek tanpa mengubah hakikat benda (<i>Alohomora</i> membuka kunci, <i>Reparo</i> memperbaiki, <i>Wingardium Leviosa</i> melayangkan). <i>Transfiguration</i> mengubah benda itu sendiri: cangkir yang ditransfigurasi bukan lagi cangkir.",
+      "<b>Empat unsur perapalan:</b> <b>gerakan tongkat</b> yang tepat, <b>inkantasi</b> yang benar, <b>konsentrasi</b> penuh, dan <b>visualisasi</b> jelas atas bentuk akhir. Satu unsur lemah membuat hasil cacat atau gagal; tongkat retak atau patah membuat hasil kacau, jadi <b>hentikan latihan</b> bila tongkat rusak.",
+      "<b>Faktor kesulitan:</b> makin <b>besar</b> dan <b>rumit</b> subjeknya, makin banyak tenaga dan ketelitian yang dibutuhkan. <b>Makhluk hidup</b> jauh lebih rumit daripada benda mati; hewan bertulang belakang, terutama <b>mamalia</b>, lebih sulit daripada yang tak bertulang belakang.",
+      "<b>Transfigurasi parsial:</b> hasil yang hanya berubah sebagian, misalnya piala yang masih berbulu dan berekor, atau kura-kura yang masih bermotif dan bercerat seperti teko. Biasanya akibat konsentrasi atau visualisasi yang kurang; diperbaiki lewat <i>Untransfiguration</i>."
+     ]
+    },
+    {
+     "h": "B. Cabang-Cabang Transfigurasi"
+    },
+    {
+     "ul": [
+      "<b>Cabang utama:</b> <i>Transformation</i>, <i>Vanishment</i>, <i>Conjuration</i>, dan <i>Untransfiguration</i>; <i>Switching Spell</i> dan <i>Human Transfiguration</i> adalah bentuk khusus untuk tahun atas.",
+      "<b>Transformation:</b> cabang paling luas; bentuk akhirnya ditentukan visualisasi penyihir. Mencakup benda ke benda (korek api menjadi jarum), benda ke hewan (teko menjadi kura-kura), hewan ke benda (kumbang menjadi kancing; hewan kecil menjadi <b>piala air</b> dengan <i>Vera Verto</i>, subjek diketuk <b>tiga kali</b> dengan tongkat), dan hewan ke hewan (ayam mutiara menjadi marmut).",
+      "<b>Untransfiguration:</b> mengembalikan subjek ke wujud asli, terutama setelah gagal atau parsial, dengan <i>Reparifarge</i>. Prinsip kelas: <b>jangan mengubah sesuatu yang tak sanggup kamu kembalikan</b>.",
+      "<b>Switching Spell:</b> menukar <b>dua</b> benda atau ciri sekaligus, sedangkan <i>Transformation</i> hanya mengubah satu subjek; dipelajari di <b>tahun keempat</b>. Kecelakaan terkenal: telinga seorang siswa berpindah ke kaktus.",
+      "<b>Human Transfiguration:</b> mengubah tubuh manusia, materi <b>N.E.W.T.</b> tahun keenam, dimulai dari <b>mengubah warna alis sendiri</b>. Konsentrasi yang putus dapat membuat tubuh cacat atau hanya berubah sebagian, maka siswa dilarang mentransfigurasi sesama siswa tanpa pengawasan."
+     ]
+    },
+    {
+     "h": "C. Vanishing, Konjurasi & Hukum Gamp"
+    },
+    {
+     "ul": [
+      "<b>Vanishing (<i>Evanesco</i>):</b> melenyapkan benda atau makhluk; termasuk sihir <b>tersulit yang diuji di O.W.L.</b> (tahun kelima). Yang dilenyapkan masuk <b>\"ke ketiadaan, yang berarti ke segalanya\"</b>.",
+      "<b>Urutan latihan:</b> <b>siput</b> (tak bertulang belakang) paling mudah, lalu <b>tikus</b> (bertulang belakang), lalu <b>anak kucing</b> (mamalia). Ujian praktik O.W.L. bisa berupa melenyapkan <b>iguana</b>.",
+      "<b>Conjuration:</b> memunculkan sesuatu dari ketiadaan; <b>lebih sulit daripada Vanishing</b> dan biasanya baru dicoba di tingkat <b>N.E.W.T.</b> Contoh: <i>Serpensortia</i> (ular), burung, atau perabot; hasilnya bisa dilenyapkan dengan <i>Evanesco</i>.",
+      "<b>Hukum Gamp (<i>Gamp's Law of Elemental Transfiguration</i>):</b> menetapkan apa yang tidak bisa diciptakan dari ketiadaan, dengan <b>lima Pengecualian Utama</b> (<i>Principal Exceptions</i>).",
+      "<b>Makanan:</b> pengecualian <b>pertama</b>, jadi <b>tidak bisa dikonjurasi</b>. Makanan hanya bisa <b>dipanggil</b> (<i>Summon</i>) bila tahu letaknya, <b>ditransfigurasi</b>, atau <b>diperbanyak</b> bila sudah ada sedikit."
+     ]
+    },
+    {
+     "h": "D. Animagus & Metamorphmagus"
+    },
+    {
+     "table": [
+      [
+       "<b>Aspek</b>",
+       "<b>Animagus</b>",
+       "<b>Metamorphmagus</b>"
+      ],
+      [
+       "Asal",
+       "Dipelajari, proses panjang",
+       "Bakat lahir, sangat langka"
+      ],
+      [
+       "Wujud",
+       "Satu jenis hewan tetap",
+       "Rupa sendiri (rambut, wajah)"
+      ],
+      [
+       "Memilih wujud?",
+       "Tidak; cermin watak batin",
+       "Ya, sesuka hati"
+      ],
+      [
+       "Tongkat",
+       "Tak perlu setelah dikuasai",
+       "Tanpa tongkat maupun ramuan"
+      ]
+     ]
+    },
+    {
+     "ul": [
+      "<b>Animagus:</b> berubah menjadi hewan secara sadar dan kembali kapan saja, tetap <b>berpikir sebagai manusia</b>. Jarang ada karena prosesnya panjang, sulit, dan berbahaya.",
+      "<b>Proses Animagus:</b> antara lain menyimpan daun <i>Mandrake</i> di mulut <b>sebulan penuh</b> (purnama ke purnama), lalu meracik ramuan khusus. Kesalahan bisa menimbulkan <b>mutasi mengerikan</b>.",
+      "<b>Metamorphmagus:</b> bakat lahir yang tak bisa dipelajari, jadi bukan materi kelas Transfigurasi."
+     ]
+    },
+    {
+     "h": "E. Mantra, Latihan Kelas & Duel"
+    },
+    {
+     "ul": [
+      "<b>Pelajaran pertama & ujian:</b> siswa mencatat teori yang rumit dulu, lalu diberi korek api untuk diubah menjadi jarum. Pada ujian tikus menjadi kotak tembakau, nilai ditambah untuk <b>keindahan</b> dan dikurangi bila kotaknya <b>masih berkumis</b>.",
+      "<b><i>Transformation</i> dalam duel:</b> mantra <b>Control</b> (kode warna <b>kuning</b>) seperti <i>Levioso</i>, <i>Glacius</i>, dan <i>Arresto Momentum</i>, karena gunanya menahan lawan, bukan melukai: lawan diubah <b>sementara</b> menjadi benda tak berbahaya.",
+      "<b>Kelas & buku:</b> kelas di <i>Astronomy Wing</i> dekat <i>Transfiguration Courtyard</i>; buku mantra dan teori sihir di <i>Tomes and Scrolls</i>, Hogsmeade."
      ]
     }
    ],
    "soal": [
     [
-     "Siapakah nama profesor sekaligus Wakil Kepala Sekolah yang mengajar Transfigurasi di era <i>Hogwarts Legacy</i>?",
-     "Profesor Matilda Weasley."
+     "Apa yang dimaksud dengan <i>Transfiguration</i>?",
+     "Cabang sihir yang mengubah wujud, bentuk, atau hakikat suatu benda atau makhluk menjadi sesuatu yang lain."
     ],
     [
-     "Di sayap mana ruang kelas Transfigurasi berada?",
-     "Di <i>Astronomy Wing</i>, dekat <i>Transfiguration Courtyard</i>."
+     "Di tingkat ujian apa saja Transfigurasi diuji di Hogwarts?",
+     "Di tingkat <b>O.W.L.</b> dan <b>N.E.W.T.</b>, karena Transfigurasi adalah pelajaran inti."
     ],
     [
-     "Apa definisi dasar ilmu sihir Transfigurasi?",
-     "Cabang sihir yang berfokus pada perubahan bentuk, wujud, atau sifat fisik objek maupun makhluk hidup secara presisi."
+     "Mengapa Transfigurasi harus dipelajari dengan sangat hati-hati?",
+     "Karena termasuk sihir paling rumit dan berbahaya yang dipelajari di Hogwarts."
     ],
     [
-     "Mengapa Transfigurasi dianggap salah satu pelajaran paling sulit dan berbahaya?",
-     "Membutuhkan fokus tinggi dan gerakan tongkat akurat; kesalahan kecil dapat menyebabkan mutasi cacat atau mencelakai subjek."
+     "Apa perbedaan mendasar antara <i>Charm</i> dan <i>Transfiguration</i>?",
+     "<i>Charm</i> menambah sifat atau efek tanpa mengubah hakikat benda; <i>Transfiguration</i> mengubah benda itu sendiri menjadi sesuatu yang lain."
     ],
     [
-     "Mantra Transfigurasi utama apa yang diajarkan Profesor Weasley untuk bertarung di <i>Hogwarts Legacy</i>?",
-     "<i>Transformation</i> (mengubah musuh menjadi objek tak berbahaya seperti tong atau ayam)."
+     "Apakah <i>Alohomora</i> termasuk mantra Transfigurasi?",
+     "Bukan; <i>Alohomora</i> adalah <i>Charm</i> untuk membuka kunci."
     ],
     [
-     "Apa efek lanjutan dari talenta <i>Transformation Mastery</i>?",
-     "Mengubah musuh menjadi tong peledak (<i>explosive barrel</i>) yang dapat dilemparkan dengan <i>Ancient Magic Throw</i>."
+     "<i>Reparo</i> termasuk cabang sihir apa?",
+     "<i>Charms</i>; <i>Reparo</i> memperbaiki benda rusak tanpa mengubah hakikatnya."
     ],
     [
-     "Apa nama mantra Transfigurasi untuk menghilangkan benda (<i>Vanishing Spell</i>)?",
-     "<i>Evanesco</i>."
+     "<i>Wingardium Leviosa</i> termasuk <i>Charm</i> atau Transfigurasi?",
+     "<i>Charm</i>, karena hanya membuat benda melayang tanpa mengubah wujudnya."
     ],
     [
-     "Kebalikan dari <i>Vanishing Spell</i> (memunculkan benda dari ketiadaan) disebut apa?",
-     "<i>Conjuration</i> (Sihir Konjurasi)."
+     "Jika sebuah cangkir berhasil ditransfigurasi, apakah benda itu masih cangkir?",
+     "Tidak; transfigurasi mengubah benda itu sendiri, jadi ia bukan lagi cangkir."
     ],
     [
-     "Apa nama mantra untuk memperbaiki benda yang rusak atau hancur?",
-     "<i>Reparo</i> (<i>Mending Charm</i>)."
+     "Sebutkan empat unsur perapalan mantra Transfigurasi!",
+     "Gerakan tongkat yang tepat, inkantasi yang benar, konsentrasi penuh, dan visualisasi bentuk akhir."
     ],
     [
-     "Apa fungsi <i>Field Guide</i> yang diberikan Profesor Weasley kepada siswa baru?",
-     "Mendokumentasikan rahasia kastil, pengetahuan sihir, dan perkembangan belajar siswa."
+     "Unsur perapalan apa yang berarti membayangkan bentuk akhir dengan jelas?",
+     "<b>Visualisasi</b>, salah satu dari empat unsur perapalan Transfigurasi."
     ],
     [
-     "Sebutkan empat cabang utama ilmu Transfigurasi!",
+     "Apa akibatnya bila salah satu unsur perapalan, misalnya konsentrasi, lemah?",
+     "Hasilnya bisa cacat, hanya berubah sebagian, atau tidak terjadi apa-apa."
+    ],
+    [
+     "Apa pengaruh tongkat yang retak atau patah terhadap mantra Transfigurasi?",
+     "Tongkat yang rusak bisa membuat hasil transfigurasi kacau."
+    ],
+    [
+     "Bagaimana ukuran subjek memengaruhi kesulitan Transfigurasi?",
+     "Makin besar ukurannya, makin banyak tenaga dan ketelitian yang dibutuhkan."
+    ],
+    [
+     "Bagaimana kerumitan struktur subjek memengaruhi Transfigurasi?",
+     "Makin rumit strukturnya, makin sulit diubah dan makin tinggi ketelitian yang diperlukan."
+    ],
+    [
+     "Mana yang lebih sulit ditransfigurasi, benda mati atau makhluk hidup? Mengapa?",
+     "Makhluk hidup, karena strukturnya jauh lebih rumit daripada benda mati."
+    ],
+    [
+     "Di antara hewan, golongan mana yang paling sulit ditransfigurasi?",
+     "Hewan bertulang belakang, terutama mamalia."
+    ],
+    [
+     "Apa yang dimaksud dengan transfigurasi parsial?",
+     "Hasil yang hanya berubah sebagian, sehingga sifat atau bentuk aslinya masih tersisa."
+    ],
+    [
+     "Berikan satu contoh transfigurasi parsial!",
+     "Piala yang masih berbulu dan berekor, atau kura-kura yang masih bermotif dan bercerat seperti teko."
+    ],
+    [
+     "Apa penyebab umum transfigurasi parsial?",
+     "Konsentrasi atau visualisasi yang kurang saat merapal mantra."
+    ],
+    [
+     "Bagaimana cara memperbaiki hasil transfigurasi parsial?",
+     "Membaliknya lewat <i>Untransfiguration</i>, yaitu dengan mantra <i>Reparifarge</i>."
+    ],
+    [
+     "Sebutkan empat cabang utama Transfigurasi!",
      "<i>Transformation</i>, <i>Vanishment</i>, <i>Conjuration</i>, dan <i>Untransfiguration</i>."
     ],
     [
-     "Hukum apa yang membatasi apa yang bisa dan tidak bisa diciptakan lewat Konjurasi?",
-     "<i>Gamp's Law of Elemental Transfiguration</i>."
+     "Cabang Transfigurasi apa yang mengubah suatu subjek menjadi bentuk lain?",
+     "<i>Transformation</i>, cabang Transfigurasi yang paling luas."
     ],
     [
-     "Sebutkan satu pengecualian paling terkenal dari Hukum Gamp!",
-     "Makanan (tidak bisa diciptakan dari ketiadaan)."
+     "Apa fungsi cabang <i>Untransfiguration</i>?",
+     "Mengembalikan subjek ke wujud aslinya, terutama setelah transfigurasi gagal atau parsial."
     ],
     [
-     "Apa perbedaan antara <i>Switching Spell</i> dengan <i>Transformation</i>?",
-     "<i>Transformation</i> mengubah satu objek menjadi objek lain; <i>Switching Spell</i> menukar dua objek atau atribut secara bersamaan."
+     "Sebutkan empat arah perubahan yang tercakup dalam <i>Transformation</i>!",
+     "Benda ke benda, benda ke hewan, hewan ke benda, dan hewan ke hewan."
     ],
     [
-     "Mengapa <i>Human Transfiguration</i> hanya diajarkan pada tingkat lanjut (N.E.W.T.)?",
-     "Karena risiko cacat permanen pada tubuh manusia sangat tinggi bila kehilangan konsentrasi."
+     "Mengubah korek api menjadi jarum termasuk arah perubahan apa?",
+     "Benda ke benda, dalam cabang <i>Transformation</i>."
     ],
     [
-     "Apa sebutan untuk penyihir yang mampu mengubah dirinya menjadi hewan tertentu secara sadar?",
-     "<i>Animagus</i>."
+     "Mengubah kumbang menjadi kancing termasuk arah perubahan apa?",
+     "Hewan ke benda, dalam cabang <i>Transformation</i>."
     ],
     [
-     "Apakah kemampuan <i>Animagus</i> merupakan bakat bawaan lahir?",
-     "Tidak; itu dipelajari melalui latihan ekstrem bertahun-tahun dan wajib didaftarkan ke Kementerian Sihir."
+     "Mengubah teko menjadi kura-kura termasuk arah perubahan apa?",
+     "Benda ke hewan, dalam cabang <i>Transformation</i>."
     ],
     [
-     "Apa perbedaan utama antara <i>Animagus</i> dengan <i>Metamorphmagus</i>?",
-     "<i>Animagus</i> dipelajari untuk berubah jadi satu hewan; <i>Metamorphmagus</i> adalah bakat lahir mengubah penampilan fisik sesuka hati."
+     "Mengubah ayam mutiara menjadi marmut termasuk arah perubahan apa?",
+     "Hewan ke hewan, dalam cabang <i>Transformation</i>."
     ],
     [
-     "Apa nama mantra <i>Untransfiguration</i> untuk mengembalikan objek ke wujud aslinya?",
-     "<i>Reparifarge</i>."
+     "Apa yang menentukan bentuk akhir dalam <i>Transformation</i>?",
+     "Visualisasi penyihir atas bentuk yang ingin dicapai."
     ],
     [
-     "Dalam teori sihir dasar, apa yang terjadi pada massa objek saat diubah menjadi jauh lebih kecil?",
-     "Kepadatan/massanya tetap mengikuti kesetimbangan kecuali disertai modifikasi berat tambahan."
+     "Prinsip kelas apa yang berkaitan dengan <i>Untransfiguration</i>?",
+     "Jangan mengubah sesuatu yang tidak sanggup kamu kembalikan."
     ],
     [
-     "Apa wujud latihan klasik di kelas atau halaman Transfigurasi?",
-     "Mengubah cangkir teh menjadi tikus atau korek api menjadi jarum."
+     "Apa yang dilakukan <i>Switching Spell</i>?",
+     "Menukar dua benda atau dua bagian/ciri sekaligus."
     ],
     [
-     "Mengapa siswa dilarang mempraktikkan <i>Transformation</i> pada sesama siswa tanpa pengawasan?",
-     "Dapat menyebabkan cedera, pingsan, atau terjebak dalam wujud objek/hewan."
+     "Apa beda <i>Switching Spell</i> dengan <i>Transformation</i>?",
+     "<i>Switching Spell</i> menukar dua hal sekaligus; <i>Transformation</i> hanya mengubah satu subjek."
     ],
     [
-     "Berapa ketukan tongkat yang dibutuhkan dalam mantra <i>Vera Verto</i> menurut teori klasik?",
-     "Tiga ketukan lembut yang tegas ke arah subjek."
+     "Di tahun ke berapa <i>Switching Spell</i> biasanya dipelajari?",
+     "Di <b>tahun keempat</b>."
     ],
     [
-     "Apa yang dimaksud dengan <i>partial transfiguration</i> (gagal sebagian)?",
-     "Saat sebagian sifat atau bentuk aslinya masih tersisa (misalnya piala yang masih berbulu/berekor)."
+     "Kecelakaan terkenal apa yang pernah terjadi saat latihan <i>Switching Spell</i>?",
+     "Telinga seorang siswa berpindah ke sebuah kaktus."
     ],
     [
-     "Di <i>Room of Requirement</i>, cabang Transfigurasi apa yang dipakai untuk membuat meja ramuan dan dekorasi?",
-     "<i>Conjuration</i> menggunakan <i>Conjuring Spell</i>."
+     "Apa yang dimaksud dengan <i>Human Transfiguration</i>?",
+     "Transfigurasi yang mengubah tubuh manusia; termasuk materi tingkat N.E.W.T."
     ],
     [
-     "Bahan baku sihir apa yang diperlukan sebagai katalis untuk <i>Conjuring Spell</i>?",
-     "<i>Moonstone</i>."
+     "Pada tahun ke berapa <i>Human Transfiguration</i> mulai diajarkan?",
+     "Tahun keenam, di kelas tingkat <b>N.E.W.T.</b>"
     ],
     [
-     "Bagaimana cara melepaskan diri dari mantra <i>Transformation</i> dalam skenario duel RP?",
-     "Menghindar (<i>dodge</i>), menangkis dengan <i>Protego</i>, atau meminta rekan merapal <i>Reparifarge</i>."
+     "Latihan awal apa yang biasa dipakai dalam <i>Human Transfiguration</i>?",
+     "Perubahan kecil, seperti mengubah warna alis sendiri."
     ],
     [
-     "Apakah mantra <i>Transformation</i> menembus perisai sihir (<i>Protego</i>) secara otomatis?",
-     "Tidak; perisai yang tepat dapat memblokirnya kecuali dipecahkan dengan mantra <i>Control</i> (kuning)."
+     "Apa risiko utama <i>Human Transfiguration</i>?",
+     "Konsentrasi yang putus dapat membuat tubuh cacat atau hanya berubah sebagian."
     ],
     [
-     "Etika utama apa yang selalu ditekankan Profesor Matilda Weasley?",
-     "Disiplin, ketelitian, dan tanggung jawab untuk mampu mengembalikan setiap perubahan yang diciptakan."
+     "<i>Switching Spell</i> dan <i>Human Transfiguration</i> digolongkan sebagai apa?",
+     "Bentuk khusus Transfigurasi yang dipelajari di tahun-tahun atas."
     ],
     [
-     "Apa risiko terbesar memaksa melakukan <i>Vanishment</i> pada makhluk hidup di luar kemampuan?",
-     "Makhluk dapat menghilang sebagian secara menyakitkan atau lenyap ke ketiadaan (melanggar etika Kementerian)."
+     "Apa inkantasi <i>Vanishing Spell</i>?",
+     "<i>Evanesco</i>."
     ],
     [
-     "Apa yang terjadi pada benda yang telah dihilangkan oleh <i>Evanesco</i>?",
-     "Benda tersebut masuk ke dalam \"ketiadaan\" (<i>into non-being</i>), yang berarti segalanya."
+     "Cabang Transfigurasi apa yang tujuannya melenyapkan benda atau makhluk?",
+     "<i>Vanishment</i> (Vanishing)."
     ],
     [
-     "Apa warna kategori mantra <i>Transformation</i> dalam sistem duel <i>Hogwarts Legacy</i>?",
-     "Kuning (<i>Control Spell</i>)."
+     "Mengapa Vanishing dianggap materi berat bagi siswa tahun kelima?",
+     "Karena termasuk sihir paling sulit yang diuji di tingkat O.W.L."
     ],
     [
-     "Apa nama mantra Transfigurasi yang digunakan untuk mengubah hewan menjadi piala air?",
-     "<i>Vera Verto</i>."
+     "Ke mana perginya benda yang dilenyapkan dengan <i>Evanesco</i>?",
+     "Ke ketiadaan, \"yang berarti ke segalanya\"."
     ],
     [
-     "Mengapa benda hasil <i>Conjuration</i> cenderung tidak bertahan selamanya dibandingkan objek asli?",
-     "Karena sifat sihir Konjurasi terikat pada energi dan konsentrasi penyihir pembuatnya."
+     "Urutkan latihan Vanishing klasik dari yang paling mudah!",
+     "Siput, lalu tikus, lalu anak kucing."
     ],
     [
-     "Apa nama peri rumah setia yang membantu siswa di <i>Room of Requirement</i>?",
-     "Deek."
+     "Mengapa siput dipakai sebagai latihan Vanishing pertama?",
+     "Karena siput hewan tak bertulang belakang, paling mudah dilenyapkan."
     ],
     [
-     "Apakah uang atau emas sihir (<i>Galleon</i>) bisa digandakan tanpa batas dengan Konjurasi?",
-     "Tidak; hukum sihir dan Kementerian melarangnya, serta emas hasil sihir mudah dikenali dan cepat menghilang."
+     "Mengapa anak kucing paling sulit dilenyapkan di antara siput, tikus, dan anak kucing?",
+     "Karena anak kucing mamalia, makhluk yang paling rumit di antara ketiganya."
     ],
     [
-     "Mantra <i>Transfiguration</i> apa yang sering disandingkan dengan <i>Ancient Magic Throw</i> untuk kerusakan area tinggi?",
-     "<i>Transformation</i> (mengubah musuh jadi tong peledak lalu melemparnya)."
+     "Hewan apa yang dapat diminta untuk dilenyapkan dalam ujian praktik O.W.L.?",
+     "Misalnya <b>iguana</b>."
     ],
     [
-     "Siapa nama siswa Hogwarts abad ke-19 yang merupakan keponakan dari Profesor Matilda Weasley?",
-     "Garreth Weasley (dari asrama Gryffindor)."
+     "Apa yang dimaksud dengan <i>Conjuration</i>?",
+     "Memunculkan benda atau makhluk dari ketiadaan."
     ],
     [
-     "Mengapa seorang penyihir wajib memiliki visualisasi mental yang jelas sebelum merapal mantra Transfigurasi?",
-     "Karena bentuk akhir objek ditentukan oleh presisi imajinasi dan niat penyihir saat mengayunkan tongkat."
+     "Mana yang lebih sulit, Vanishing atau Conjuration?",
+     "<i>Conjuration</i>; biasanya baru dicoba di tingkat N.E.W.T., sedangkan Vanishing diuji di tingkat O.W.L."
     ],
     [
-     "Apakah mantra <i>Alohomora</i> termasuk cabang ilmu Transfigurasi?",
-     "Tidak; <i>Alohomora</i> termasuk cabang <i>Charms</i> (Mantra Pengunci/Pembuka)."
+     "Apa yang dimunculkan oleh mantra <i>Serpensortia</i>?",
+     "Seekor ular; mantra ini termasuk cabang <i>Conjuration</i>."
     ],
     [
-     "Apa perbedaan mendasar antara <i>Charms</i> dan <i>Transfiguration</i>?",
-     "<i>Charms</i> menambahkan sifat/efek baru pada benda tanpa mengubah hakikatnya; <i>Transfiguration</i> mengubah wujud/struktur asli benda tersebut."
+     "Selain ular, apa saja yang bisa dihadirkan penyihir terlatih lewat Konjurasi?",
+     "Burung atau perabot."
     ],
     [
-     "Mantra apa yang digunakan untuk membatalkan/menghapus objek hasil Konjurasi di <i>Room of Requirement</i>?",
-     "<i>Evanesco</i> (yang juga mengembalikan 100% bahan <i>Moonstone</i>)."
+     "Bagaimana cara menghilangkan benda hasil Konjurasi?",
+     "Melenyapkannya dengan <i>Evanesco</i>."
     ],
     [
-     "Apakah objek mati yang diubah menjadi hewan tetap memiliki kesadaran hewan asli?",
-     "Hanya berupa insting sederhana yang dikendalikan sihir, bukan jiwa atau kesadaran penuh seperti makhluk hidup asli."
+     "Apa nama lengkap hukum yang membatasi apa yang bisa diciptakan dari ketiadaan?",
+     "<i>Gamp's Law of Elemental Transfiguration</i> (Hukum Gamp)."
     ],
     [
-     "Sebutkan satu syarat wajib agar seseorang bisa mendaftar sebagai <i>Animagus</i> resmi!",
-     "Melaporkan wujud hewan dan ciri fisiknya ke <i>Animagus Registry</i> Kementerian Sihir."
+     "Berapa jumlah Pengecualian Utama dalam Hukum Gamp?",
+     "Lima <i>Principal Exceptions</i>."
     ],
     [
-     "Apakah <i>Animagus</i> dapat memilih sendiri wujud hewan mereka?",
-     "Tidak; wujud hewan mencerminkan sifat dan kepribadian batin penyihir tersebut."
+     "Apa pengecualian pertama Hukum Gamp?",
+     "Makanan."
     ],
     [
-     "Apa dampak buruk jika mantra <i>Untransfiguration</i> diucapkan setengah hati?",
-     "Subjek bisa terjebak dalam bentuk campuran (hibrida) yang menyakitkan dan sulit diperbaiki."
+     "Seorang siswa yang kelaparan mencoba memunculkan roti dari udara kosong. Mengapa ia gagal?",
+     "Makanan tidak bisa dikonjurasi karena termasuk pengecualian Hukum Gamp."
     ],
     [
-     "Mengapa <i>Transfiguration</i> sering disebut sebagai \"sihir yang paling ilmiah\"?",
-     "Karena menuntut ketepatan matematis, pemahaman struktur materi, berat, dan volume yang ketat."
+     "Sebutkan tiga cara mendapatkan makanan dengan sihir yang tidak melanggar Hukum Gamp!",
+     "Memanggilnya bila tahu letaknya, mentransfigurasinya, atau memperbanyaknya bila sudah ada sedikit."
     ],
     [
-     "Apakah Profesor Weasley pernah menjadi <i>Curse-Breaker</i> sebelum mengajar di Hogwarts?",
-     "Ya, beliau pernah bertugas sebagai pemecah kutukan sebelum menjadi profesor dan Wakil Kepala Sekolah."
+     "Kapan makanan bisa dipanggil dengan sihir (<i>Summon</i>)?",
+     "Bila penyihir tahu di mana letak makanan itu."
     ],
     [
-     "Apa yang harus dilakukan jika tongkat sihir patah saat pelajaran Transfigurasi?",
-     "Hentikan praktik segera, jangan memaksa merapal mantra, dan lapor kepada Profesor Weasley."
+     "Syarat apa yang harus dipenuhi untuk memperbanyak makanan dengan sihir?",
+     "Harus sudah ada sedikit makanan yang akan diperbanyak."
     ],
     [
-     "Mengapa <i>Transformation</i> sangat efektif melawan musuh manusia seperti <i>Ashwinders</i>?",
-     "Karena langsung menghentikan pergerakan mereka dan mengeliminasi ancaman sementara secara instan."
+     "Apa yang dimaksud dengan <i>Animagus</i>?",
+     "Penyihir yang dapat berubah menjadi hewan secara sadar dan kembali menjadi manusia kapan saja."
+    ],
+    [
+     "Apakah kemampuan Animagus merupakan bakat bawaan lahir?",
+     "Tidak; kemampuan itu dipelajari lewat proses yang panjang dan sulit."
+    ],
+    [
+     "Berapa jenis wujud hewan yang dimiliki seorang Animagus?",
+     "Hanya satu jenis hewan yang tetap."
+    ],
+    [
+     "Bisakah seorang Animagus memilih sendiri wujud hewannya?",
+     "Tidak; hewan itu mencerminkan watak batin penyihir tersebut."
+    ],
+    [
+     "Apakah Animagus memerlukan tongkat untuk berubah wujud?",
+     "Tidak, setelah kemampuannya dikuasai."
+    ],
+    [
+     "Bagaimana pikiran seorang Animagus saat berada dalam wujud hewan?",
+     "Ia tetap berpikir sebagai manusia."
+    ],
+    [
+     "Mengapa Animagus jarang ditemukan?",
+     "Karena proses menjadi Animagus panjang, sulit, dan berbahaya."
+    ],
+    [
+     "Daun tanaman apa yang harus disimpan di mulut dalam proses menjadi Animagus?",
+     "Daun <i>Mandrake</i>."
+    ],
+    [
+     "Berapa lama daun itu harus disimpan di mulut calon Animagus?",
+     "Sebulan penuh, dari bulan purnama ke purnama berikutnya."
+    ],
+    [
+     "Apa bahayanya bila proses menjadi Animagus dilakukan dengan salah?",
+     "Bisa menimbulkan mutasi yang mengerikan."
+    ],
+    [
+     "Setelah daun Mandrake disimpan sebulan penuh, apa langkah berikutnya dalam proses menjadi Animagus?",
+     "Meracik ramuan khusus untuk menyelesaikan proses perubahan."
+    ],
+    [
+     "Apa yang dimaksud dengan <i>Metamorphmagus</i>?",
+     "Penyihir yang lahir dengan kemampuan mengubah penampilannya sendiri, seperti rambut dan wajah, sesuka hati."
+    ],
+    [
+     "Mengapa kemampuan Metamorphmagus tidak diajarkan di kelas Transfigurasi?",
+     "Karena itu bakat bawaan lahir yang tidak bisa dipelajari."
+    ],
+    [
+     "Apakah Metamorphmagus memerlukan tongkat atau ramuan untuk mengubah rupa?",
+     "Tidak; perubahannya terjadi tanpa tongkat maupun ramuan."
+    ],
+    [
+     "Seberapa umum kemampuan Metamorphmagus?",
+     "Sangat langka."
+    ],
+    [
+     "Sebutkan perbedaan utama Animagus dan Metamorphmagus!",
+     "Animagus dipelajari dan berubah menjadi satu jenis hewan; Metamorphmagus bakat lahir untuk mengubah penampilan diri sendiri."
+    ],
+    [
+     "Mengapa siswa dilarang mentransfigurasi sesama siswa tanpa pengawasan pengajar?",
+     "Karena mengubah tubuh manusia sangat berisiko: tubuh bisa cacat atau hanya berubah sebagian."
+    ],
+    [
+     "Apa yang harus dilakukan bila tongkat rusak di tengah latihan Transfigurasi?",
+     "Hentikan latihan, karena tongkat yang rusak bisa membuat hasil kacau."
+    ],
+    [
+     "Apa fungsi mantra <i>Vera Verto</i>?",
+     "Mengubah hewan kecil menjadi piala air."
+    ],
+    [
+     "Berapa kali subjek diketuk dengan tongkat saat merapal <i>Vera Verto</i>?",
+     "<b>Tiga kali</b> dengan tongkat."
+    ],
+    [
+     "Latihan apa yang diberikan pada pelajaran Transfigurasi pertama?",
+     "Mengubah sebatang korek api menjadi jarum."
+    ],
+    [
+     "Apa yang dilakukan siswa sebelum mulai praktik pada pelajaran Transfigurasi pertama?",
+     "Mencatat teori yang rumit lebih dulu, baru kemudian diberi korek api."
+    ],
+    [
+     "Mengapa korek api cocok untuk latihan pertama Transfigurasi?",
+     "Karena benda mati yang kecil dan sederhana lebih mudah diubah daripada benda besar atau makhluk hidup."
+    ],
+    [
+     "Dalam ujian mengubah tikus menjadi kotak tembakau, kapan nilai dikurangi?",
+     "Bila kotak tembakau hasilnya masih berkumis."
+    ],
+    [
+     "Dalam ujian yang sama, apa yang membuat nilai ditambah?",
+     "Keindahan kotak tembakau hasil transfigurasi."
+    ],
+    [
+     "Bagaimana mantra <i>Transformation</i> digolongkan dalam pelajaran duel?",
+     "Sebagai mantra <b>Control</b> dengan kode warna kuning."
+    ],
+    [
+     "Sebutkan mantra lain yang segolongan dengan <i>Transformation</i> dalam duel!",
+     "<i>Levioso</i>, <i>Glacius</i>, dan <i>Arresto Momentum</i>."
+    ],
+    [
+     "Apa efek mantra <i>Transformation</i> terhadap lawan duel?",
+     "Mengubah lawan untuk sementara menjadi benda tak berbahaya sehingga ia tertahan."
+    ],
+    [
+     "Mengapa <i>Transformation</i> digolongkan mantra Control, bukan mantra serangan?",
+     "Karena fungsinya menahan dan mengendalikan lawan, bukan melukainya."
+    ],
+    [
+     "Di mana letak ruang kelas Transfigurasi?",
+     "Di <i>Astronomy Wing</i>, dekat <i>Transfiguration Courtyard</i>."
+    ],
+    [
+     "Toko di Hogsmeade mana yang cocok untuk mencari buku mantra dan teori sihir?",
+     "<i>Tomes and Scrolls</i>."
     ]
-   ],
-   "prof": "Matilda Weasley (Wakil Kepsek & ex-Curse-Breaker)",
-   "lokasi": "Astronomy Wing / Transfiguration Courtyard",
-   "toko": "<i>Tomes and Scrolls</i> (resep Konjurasi)"
+   ]
   },
   {
    "id": "beasts",
    "no": "III",
    "name": "Care of Magical Creatures",
    "en": "Beasts",
+   "fokus": "Satwa gaib: ciri, perawatan, hasil & penyelamatan",
+   "lokasi": "Beasts Classroom (dekat Hutan Terlarang)",
+   "toko": "<i>Brood and Peck</i>",
    "kisi": [
     {
+     "h": "A. Prinsip Perawatan & Etika Satwa"
+    },
+    {
      "ul": [
-      "<b>Perlengkapan & Habitat:</b> <i>Nab-Sack</i> (karung penangkap dari peri rumah Deek untuk menyelamatkan satwa dari pemburu gelap/<i>Poachers</i>), <i>Beast Brush</i> (sikat), <i>Beast Feed</i> (pakan), <i>Vivarium</i> (habitat alami di Room of Requirement), <i>Breeding Pen</i> (tempat mengembangbiakkan bayi satwa/<i>offspring</i>), <i>Beast Feeder</i> (pemberi makan otomatis), dan <i>Enchanted Loom</i> (<i>upgrade</i> pakaian memakai material satwa).",
-      "<b>Etika Interaksi Hippogriff:</b> Menjaga kontak mata tanpa berkedip dan <b>membungkuk hormat</b> hingga ia membalas membungkuk. Jika bersikap kasar, ia tersinggung dan menyerang dengan cakar serta paruhnya.",
-      "<b>Skala Bahaya Kementerian: XX</b> = jinak/dapat dijadikan peliharaan (seperti Puffskein); <b>XXXXX</b> = mematikan/pembunuh penyihir & tidak bisa dilatih (seperti Naga & Acromantula). Arena naga ilegal seperti <i>Horntail Hall</i> dilarang keras."
+      "<b>Tujuan kelas:</b> mengenali ciri, perilaku, makanan dan habitat satwa gaib. Kuncinya <b>kesabaran, ketenangan dan hormat</b> pada insting satwa, bukan kekerasan. Kelas di <i>Beasts Classroom</i> dekat Hutan Terlarang.",
+      "<b>Cara mendekat:</b> bergerak perlahan tanpa gerakan tiba-tiba atau suara keras. Satwa yang takut akan kabur, menghilang (<i>Diricawl</i>, <i>Demiguise</i>) atau menyerang.",
+      "<b>Perawatan harian:</b> beri <i>Beast Feed</i>, sikat dengan <i>Beast Brush</i> (dijual di <i>Brood and Peck</i>, Hogsmeade), sediakan <i>vivarium</i>: habitat tertutup bertuah yang meniru alam asli satwa. Bulu rontok satwa terawat boleh dikumpulkan <b>tanpa melukainya</b>."
      ]
     },
     {
      "table": [
       [
-       "<b>Nama Satwa</b>",
-       "<b>Ciri Khas / Perilaku & Waktu Aktif</b>",
-       "<b>Material (Byproduct)</b>"
+       "<b>Satwa</b>",
+       "<b>Hasil</b>",
+       "<b>Kegunaan</b>"
       ],
       [
-       "<b>Niffler</b>",
-       "Sangat menyukai benda berkilau (koin, perhiasan).",
-       "<i>Niffler Fur</i>"
+       "Demiguise",
+       "rambut keperakan",
+       "ditenun jadi <i>Invisibility Cloak</i>"
       ],
       [
-       "<b>Demiguise</b>",
-       "Bisa menghilang & melihat masa depan singkat (aktif malam).",
-       "<i>Demiguise Hair</i>"
+       "Unicorn",
+       "rambut",
+       "inti tongkat sihir"
       ],
       [
-       "<b>Kneazle</b>",
-       "Kucing besar cerdas, setia, mampu mendeteksi orang mencurigakan.",
-       "<i>Kneazle Fur</i>"
+       "Phoenix",
+       "bulu ekor; air mata",
+       "inti tongkat; menyembuhkan luka"
       ],
       [
-       "<b>Puffskein</b>",
-       "Bulat, berbulu lembut, tidak bisa terbang, suka bergulingan (skala XX).",
-       "<i>Puffskein Fur</i>"
+       "Naga",
+       "<i>heartstring</i> (urat jantung)",
+       "inti tongkat sihir"
       ],
       [
-       "<b>Mooncalf</b>",
-       "Berkaki panjang, mata besar, menari saat purnama (hanya keluar malam hari).",
-       "<i>Mooncalf Fur</i>"
+       "Jobberknoll",
+       "bulu",
+       "<i>Truth Serum</i>, <i>Memory Potion</i>"
       ],
       [
-       "<b>Thestral</b>",
-       "Hanya terlihat oleh penyihir yang pernah menyaksikan kematian; dapat ditunggangi.",
-       "<i>Thestral Hair</i>"
+       "Fwooper",
+       "bulu",
+       "pena bulu hias"
       ],
       [
-       "<b>Unicorn</b>",
-       "Bertanduk satu (bayi: emas, remaja: perak, dewasa: putih); darahnya terkutuk jika diminum kejam.",
-       "<i>Unicorn Hair</i>"
+       "Graphorn",
+       "tanduk",
+       "bubuk ramuan (mahal, sulit didapat)"
       ],
       [
-       "<b>Hippogriff / Graphorn</b>",
-       "<i>Highwing</i> (setengah elang-kuda); <i>Graphorn</i> (<i>Lord of the Shore</i>, sangat agresif).",
-       "<i>Hippogriff Feather / Graphorn Horn</i>"
-      ],
-      [
-       "<b>Diricawl / Augurey</b>",
-       "<i>Diricawl</i> bisa teleportasi/<i>Disapparate</i> (Dodo); tangisan <i>Augurey</i> pertanda hujan.",
-       "<i>Diricawl / Augurey Feather</i>"
-      ],
-      [
-       "<b>Fwooper / Jobberknoll</b>",
-       "<i>Fwooper</i> (suara memicu kegilaan); <i>Jobberknoll</i> (burung biru yang hanya bersuara saat mati).",
-       "<i>Fwooper / Jobberknoll Feather</i>"
-      ],
-      [
-       "<b>Giant Purple Toad / Dugbog</b>",
-       "Katak raksasa ungu; <i>Dugbog</i> makhluk rawa mirip kayu mati (kalahkan dgn <i>Levioso + Diffindo</i>).",
-       "<i>Toad Warts / Dugbog Tongue</i>"
+       "Mooncalf",
+       "kotoran",
+       "pupuk tanaman sihir (pungut sebelum fajar)"
       ]
+     ]
+    },
+    {
+     "h": "B. Satwa Kecil & Peliharaan"
+    },
+    {
+     "ul": [
+      "<b>Niffler:</b> penggali asli Britania, berbulu hitam halus, bermoncong panjang, <b>tergila-gila pada benda berkilau</b>. Jinak tetapi merusak barang, jadi jangan dipelihara di rumah; goblin memakainya menggali harta.",
+      "<b>Kneazle:</b> mirip kucing kecil, bulu bertotol, telinga sangat besar, ekor seperti singa; cerdas, mandiri, kadang galak. Bila menyukai pemiliknya ia <b>mengenali orang mencurigakan</b> dan menuntunnya pulang saat tersesat.",
+      "<b>Puffskein:</b> bulat, berbulu lembut kuning krem, sangat jinak (tak keberatan dipeluk atau dilempar), <b>bersenandung saat senang</b>. Lidah panjangnya menyantap sisa makanan, laba-laba, bahkan upil penyihir yang tidur.",
+      "<b>Mooncalf:</b> pemalu, abu-abu pucat, mata bulat menonjol di puncak kepala, kaki kurus bertelapak lebar. <b>Hanya keluar saat purnama</b>, menari dengan kaki belakang (diduga ritual kawin) dan meninggalkan pola geometris di ladang gandum.",
+      "<b>Demiguise:</b> herbivora damai asal Timur Jauh, mirip kera, berambut panjang keperakan. Bisa <b>menjadi tak terlihat</b> dan melihat kemungkinan masa depan terdekat, jadi hanya penyihir terlatih yang mampu menangkapnya."
+     ]
+    },
+    {
+     "h": "C. Burung Gaib"
+    },
+    {
+     "ul": [
+      "<b>Phoenix:</b> merah keemasan seukuran angsa. Saat tua ia <b>terbakar lalu lahir kembali dari abunya</b>; bisa menghilang dan muncul sesuka hati; nyanyiannya menambah keberanian orang berhati murni.",
+      "<b>Diricawl:</b> burung gemuk tak bisa terbang asal Mauritius; saat terancam <b>lenyap dalam kepulan bulu</b> dan muncul di tempat lain. Muggle menyebutnya <b>dodo</b> dan mengira sudah punah.",
+      "<b>Fwooper:</b> burung Afrika berbulu jingga, merah muda, hijau limau atau kuning. Nyanyiannya lama-lama <b>membuat pendengar gila</b>, maka ia dijual dengan <i>Silencing Charm</i> yang diperbarui <b>tiap bulan</b>.",
+      "<b>Jobberknoll:</b> burung kecil biru berbintik pemakan serangga. Ia <b>diam seumur hidup</b>; saat mati ia memekik panjang berisi semua suara yang pernah didengarnya, diputar terbalik."
+     ]
+    },
+    {
+     "h": "D. Satwa Besar & Tunggangan"
+    },
+    {
+     "ul": [
+      "<b>Hippogriff:</b> separuh depan elang raksasa, separuh belakang kuda, <b>sangat angkuh</b>; makan serangga, burung dan mamalia kecil. Satu telur rapuh di sarang di tanah menetas dalam <b>24 jam</b>; anaknya terbang dalam seminggu.",
+      "<b>Etika Hippogriff:</b> tatap matanya, jarang berkedip, <b>membungkuk hormat</b> dan tunggu ia membalas; baru setelah itu boleh mengelus atau menunggang. Jika tak membalas, mundur perlahan; jika dihina, ia menyerang dengan cakar dan paruh.",
+      "<b>Thestral:</b> kuda bersayap hitam kurus seperti kerangka, sayap kulit mirip kelelawar, mata putih tanpa pupil; <b>hanya terlihat oleh yang pernah menyaksikan kematian</b>. Karnivor yang tertarik bau darah.",
+      "<b>Unicorn:</b> kuda putih bertanduk satu dari hutan Eropa Utara, lebih mau didekati penyihir perempuan. Anaknya <b>emas</b>, perak ±2 tahun, bertanduk ±4 tahun, putih bersih saat dewasa (±7 tahun). Meminum darahnya menyambung nyawa tetapi <b>terkutuk</b>.",
+      "<b>Graphorn:</b> besar, berpunuk, ungu keabuan, dua tanduk panjang tajam; hidup di pegunungan Eropa, <b>sangat agresif</b>. Kulitnya lebih liat dari kulit naga dan menolak sebagian besar mantra; troll gunung kadang menungganginya."
+     ]
+    },
+    {
+     "h": "E. Makhluk Berbahaya & Penyelamatan"
+    },
+    {
+     "ul": [
+      "<b>Pemburu gelap (<i>poachers</i>):</b> mengurung satwa untuk dijual atau diambil bulu, tanduk dan telurnya, bahkan mengadunya di arena ilegal. Penyihir yang peduli membebaskannya ke habitat aman.",
+      "<b><i>Nab-Sack</i>:</b> karung bertuah untuk membawa satwa yang diselamatkan ke vivarium; satwa yang lari bisa diperlambat dulu dengan <i>Arresto Momentum</i>.",
+      "<b>Naga:</b> pengembangbiakannya dilarang <i>Warlocks' Convention</i> <b>1709</b>. Naga asli Britania: <i>Hebridean Black</i> (Kepulauan Hebrides, Skotlandia) dan <i>Common Welsh Green</i> (Wales).",
+      "<b>Makhluk liar berbahaya:</b> <i>Acromantula</i>, laba-laba raksasa bermata delapan asal Borneo, berbisa, bisa berbicara, capitnya berbunyi klik saat marah. Troll: <b>gunung</b> (terbesar, botak), <b>hutan</b> (hijau pucat), <b>sungai</b> (bertanduk pendek, mengintai di bawah jembatan). <i>Dugbog</i> di rawa mirip <b>kayu mati</b>, bergigi tajam, melukai pergelangan kaki, paling suka <i>Mandrake</i>."
      ]
     }
    ],
    "soal": [
     [
-     "Siapakah nama profesor yang mengajar <i>Care of Magical Creatures</i> di era <i>Hogwarts Legacy</i>?",
-     "Profesor Bai Howin."
+     "Apa kunci utama dalam merawat dan mendekati satwa gaib?",
+     "Kesabaran, ketenangan, dan hormat pada insting alami satwa, bukan paksaan atau kekerasan."
     ],
     [
-     "Di mana lokasi utama ruang kelas <i>Beasts</i> berada?",
-     "Di luar kastil (<i>Beasts Classroom</i>), berdekatan dengan tepi Hutan Terlarang."
+     "Di mana kelas <i>Care of Magical Creatures</i> diadakan?",
+     "Di <i>Beasts Classroom</i>, ruang kelas yang letaknya dekat Hutan Terlarang."
     ],
     [
-     "Alat sihir apa yang diberikan Deek untuk menangkap dan menyelamatkan satwa gaib?",
-     "<i>Nab-Sack</i> (Karung Penangkap)."
+     "Empat hal apa tentang satwa gaib yang dipelajari di kelas ini?",
+     "Ciri, perilaku, makanan, dan habitat satwa gaib, sebagai dasar untuk merawatnya."
     ],
     [
-     "Sebutkan dua alat perawatan dasar satwa gaib di dalam <i>Vivarium</i>!",
-     "<i>Beast Brush</i> (sikat) dan <i>Beast Feed</i> (makanan)."
+     "Bagaimana cara yang benar mendekati satwa gaib?",
+     "Bergerak perlahan, tanpa gerakan tiba-tiba atau suara keras yang bisa membuatnya takut."
     ],
     [
-     "Apa syarat agar satwa gaib mau menghasilkan material sihir (<i>byproduct</i>)?",
-     "Diberi makan dan disisir secara rutin hingga kondisinya bahagia."
+     "Sebutkan tiga reaksi umum satwa gaib yang ketakutan!",
+     "Satwa yang ketakutan biasanya kabur, menghilang, atau menyerang."
     ],
     [
-     "Apa nama habitat alami di <i>Room of Requirement</i> untuk memelihara satwa gaib?",
-     "<i>Vivarium</i>."
+     "Sebutkan dua satwa yang cenderung menghilang saat ketakutan!",
+     "<i>Diricawl</i> dan <i>Demiguise</i>; keduanya bisa lenyap dari pandangan saat merasa terancam."
     ],
     [
-     "Alat apa yang digunakan untuk mengembangbiakkan dua satwa gaib spesies sama?",
-     "<i>Breeding Pen</i> (Kandang Pengembangbiakan)."
+     "Apa nama pakan dan alat sikat untuk perawatan harian satwa?",
+     "<i>Beast Feed</i> untuk pakan dan <i>Beast Brush</i> untuk menyikat bulunya."
     ],
     [
-     "Apa alasan etis penyelamatan satwa menggunakan <i>Nab-Sack</i>?",
-     "Melindungi mereka dari pemburu gelap (<i>Poachers</i>)."
+     "Di toko mana <i>Beast Feed</i> dan <i>Beast Brush</i> bisa dibeli?",
+     "Di <i>Brood and Peck</i>, toko di Hogsmeade yang menjual perlengkapan perawatan satwa."
     ],
     [
-     "Siapa siswa Hufflepuff yang sangat peduli pada perlindungan satwa gaib dan naga?",
-     "Poppy Sweeting."
+     "Apa yang dimaksud dengan <i>vivarium</i>?",
+     "Habitat tertutup bertuah yang dibuat meniru alam asli satwa yang tinggal di dalamnya."
     ],
     [
-     "Di toko mana satwa gaib dan materialnya diperjualbelikan secara resmi di Hogsmeade?",
-     "<i>Brood and Peck</i> (milik Ellie Peck)."
+     "Bagaimana cara etis mengumpulkan bulu satwa gaib?",
+     "Hanya mengumpulkan bulu yang rontok dari satwa yang terawat, tanpa melukai satwanya."
     ],
     [
-     "Satwa gaib apa yang sangat menyukai benda berkilau seperti koin dan perhiasan?",
-     "Niffler."
+     "Satwa apa yang rambut keperakannya ditenun menjadi <i>Invisibility Cloak</i>?",
+     "<i>Demiguise</i>, satwa mirip kera yang bisa menjadi tak terlihat."
     ],
     [
-     "Material sihir apa yang dihasilkan seekor Niffler?",
-     "<i>Niffler Fur</i> (Bulu Niffler)."
+     "Sebutkan tiga bahan satwa yang dipakai sebagai inti tongkat sihir!",
+     "Rambut <i>unicorn</i>, bulu ekor <i>phoenix</i>, dan <i>heartstring</i> (urat jantung) naga."
     ],
     [
-     "Satwa berbulu keperakan yang bisa menghilang dan melihat masa depan jangka pendek disebut?",
-     "Demiguise."
+     "Bulu burung apa yang dipakai dalam <i>Truth Serum</i> dan <i>Memory Potion</i>?",
+     "Bulu <i>Jobberknoll</i>, burung kecil biru berbintik yang diam seumur hidupnya."
     ],
     [
-     "Satwa mirip kucing besar berjanggut dan bersurai lebat yang cerdas dan setia disebut?",
-     "Kneazle."
+     "Apa kegunaan bulu <i>Fwooper</i> bagi penyihir?",
+     "Bulunya yang berwarna mencolok dipakai untuk membuat pena bulu hias."
     ],
     [
-     "Satwa bulat berbulu lembut yang tidak bisa terbang dan sering bergulingan disebut?",
-     "Puffskein."
+     "Apa kegunaan kotoran <i>Mooncalf</i> dan kapan harus dipungut?",
+     "Menjadi pupuk tanaman sihir, asalkan dipungut sebelum fajar."
     ],
     [
-     "Satwa berkaki panjang bermata besar yang menari di bawah bulan purnama disebut?",
-     "Mooncalf."
+     "Mengapa bubuk tanduk <i>Graphorn</i> untuk ramuan sangat mahal?",
+     "Karena tanduknya sangat sulit didapat dari satwa yang begitu agresif."
     ],
     [
-     "Mengapa <i>Thestral</i> hanya bisa dilihat oleh penyihir tertentu?",
-     "Hanya tampak oleh mereka yang pernah menyaksikan kematian secara langsung dan memahaminya."
+     "Apa khasiat air mata <i>phoenix</i> bagi orang yang terluka?",
+     "Air mata <i>phoenix</i> dapat menyembuhkan luka."
     ],
     [
-     "Material berharga apa yang dihasilkan seekor <i>Thestral</i>?",
-     "<i>Thestral Hair</i> (Rambut Thestral)."
+     "Satwa penggali bermoncong panjang yang tergila-gila pada benda berkilau disebut?",
+     "<i>Niffler</i>, satwa jinak berbulu hitam halus."
     ],
     [
-     "Satwa setengah elang setengah kuda yang sangat menjunjung tinggi rasa hormat disebut?",
-     "Hippogriff."
+     "Dari mana asal <i>Niffler</i>, si penggali bermoncong panjang?",
+     "<i>Niffler</i> adalah satwa penggali asli Britania."
     ],
     [
-     "Material apa yang paling berharga dari seekor <i>Phoenix</i>?",
-     "<i>Phoenix Feather</i> (Bulu Phoenix)."
+     "Mengapa <i>Niffler</i> sebaiknya tidak dipelihara di dalam rumah?",
+     "Walau jinak, <i>Niffler</i> suka merusak barang-barang di sekitarnya."
     ],
     [
-     "Langkah pertama apa yang wajib dilakukan sebelum mendekati seekor Hippogriff?",
-     "Menjaga kontak mata tanpa berkedip dan membungkuk hormat hingga ia membalasnya."
+     "Untuk apa goblin memelihara <i>Niffler</i>?",
+     "Untuk menggali harta, memanfaatkan kegemarannya pada benda berkilau."
     ],
     [
-     "Apa akibatnya jika seseorang bersikap kasar atau menghina Hippogriff?",
+     "Satwa mirip kucing kecil bertelinga sangat besar dan berekor seperti singa disebut?",
+     "<i>Kneazle</i>."
+    ],
+    [
+     "Bagaimana corak bulu seekor <i>Kneazle</i>, satwa mirip kucing kecil itu?",
+     "Bulu <i>Kneazle</i> bertotol, bukan polos."
+    ],
+    [
+     "Kemampuan apa yang membuat <i>Kneazle</i> menjadi peliharaan hebat?",
+     "Ia mengenali orang mencurigakan dan bisa menuntun pemiliknya pulang saat tersesat."
+    ],
+    [
+     "Bagaimana watak seekor <i>Kneazle</i>?",
+     "Cerdas, mandiri, dan kadang galak, tetapi sangat membantu bila sudah menyukai pemiliknya."
+    ],
+    [
+     "Satwa bulat berbulu lembut kuning krem yang sangat jinak disebut?",
+     "<i>Puffskein</i>."
+    ],
+    [
+     "Mengapa <i>Puffskein</i> termasuk satwa yang mudah dipelihara?",
+     "Karena sangat jinak dan tidak keberatan dipeluk atau bahkan dilempar."
+    ],
+    [
+     "Apa tanda seekor <i>Puffskein</i> sedang senang?",
+     "Ia bersenandung, tanda bahwa ia merasa nyaman."
+    ],
+    [
+     "Apa saja makanan <i>Puffskein</i>?",
+     "Sisa makanan, laba-laba, bahkan upil penyihir yang tidur, disantap dengan lidahnya yang panjang."
+    ],
+    [
+     "Kapan <i>Mooncalf</i> yang pemalu keluar dari liangnya?",
+     "Hanya saat bulan purnama; di luar itu ia bersembunyi di liangnya."
+    ],
+    [
+     "Di mana letak mata seekor <i>Mooncalf</i>?",
+     "Di puncak kepalanya; matanya bulat dan menonjol."
+    ],
+    [
+     "Apa yang dilakukan <i>Mooncalf</i> di bawah sinar bulan purnama?",
+     "Menari dengan kaki belakangnya, yang diduga merupakan ritual kawin."
+    ],
+    [
+     "Jejak apa yang ditinggalkan tarian <i>Mooncalf</i>?",
+     "Pola geometris di ladang gandum, bekas tariannya di bawah purnama."
+    ],
+    [
+     "Bagaimana warna tubuh dan bentuk kaki <i>Mooncalf</i>?",
+     "Tubuhnya abu-abu pucat, dengan kaki kurus bertelapak lebar."
+    ],
+    [
+     "Satwa mirip kera berambut panjang keperakan yang bisa tak terlihat disebut?",
+     "<i>Demiguise</i>, herbivora damai."
+    ],
+    [
+     "Mengapa <i>Demiguise</i> sangat sulit ditangkap?",
+     "Ia bisa menjadi tak terlihat dan melihat kemungkinan masa depan terdekat."
+    ],
+    [
+     "Siapa yang mampu menangkap seekor <i>Demiguise</i>?",
+     "Hanya penyihir terlatih, karena satwa ini bisa menghilang dan membaca masa depan dekat."
+    ],
+    [
+     "Dari wilayah mana <i>Demiguise</i> berasal?",
+     "<i>Demiguise</i> berasal dari Timur Jauh."
+    ],
+    [
+     "Apa yang terjadi pada <i>phoenix</i> ketika sudah tua?",
+     "Tubuhnya terbakar, lalu ia lahir kembali dari abunya sendiri."
+    ],
+    [
+     "Apa pengaruh nyanyian <i>phoenix</i>?",
+     "Nyanyiannya menambah keberanian orang yang berhati murni."
+    ],
+    [
+     "Bagaimana warna dan ukuran seekor <i>phoenix</i>?",
+     "Bulunya merah keemasan dan tubuhnya kira-kira seukuran angsa."
+    ],
+    [
+     "Kemampuan berpindah apa yang dimiliki <i>phoenix</i>?",
+     "Ia bisa menghilang dan muncul kembali sesuka hati."
+    ],
+    [
+     "Burung gemuk yang tidak bisa terbang dan berasal dari Mauritius disebut?",
+     "<i>Diricawl</i>."
+    ],
+    [
+     "Apa yang dilakukan <i>Diricawl</i> saat terancam?",
+     "Ia lenyap dalam kepulan bulu, lalu muncul di tempat lain."
+    ],
+    [
+     "Dengan nama apa Muggle mengenal <i>Diricawl</i>, dan apa anggapan mereka?",
+     "Dodo; Muggle mengira burung itu sudah punah."
+    ],
+    [
+     "Burung asal Afrika berbulu jingga, merah muda, hijau limau, atau kuning disebut?",
+     "<i>Fwooper</i>, burung yang nyanyiannya berbahaya."
+    ],
+    [
+     "Apa bahaya nyanyian <i>Fwooper</i>?",
+     "Jika didengar terus, lama-lama nyanyiannya membuat pendengarnya gila."
+    ],
+    [
+     "Mantra apa yang dipasang pada <i>Fwooper</i> saat dijual, dan seberapa sering diperbarui?",
+     "<i>Silencing Charm</i>, yang harus diperbarui setiap bulan."
+    ],
+    [
+     "Burung kecil biru berbintik yang diam seumur hidupnya disebut?",
+     "<i>Jobberknoll</i>, burung yang baru bersuara saat mati."
+    ],
+    [
+     "Apa yang terjadi saat seekor <i>Jobberknoll</i> mati?",
+     "Ia memekik panjang berisi semua suara yang pernah didengarnya, diputar terbalik."
+    ],
+    [
+     "Apa makanan <i>Jobberknoll</i>?",
+     "Serangga; <i>Jobberknoll</i> adalah burung kecil pemakan serangga."
+    ],
+    [
+     "Bagaimana bentuk tubuh seekor <i>Hippogriff</i>?",
+     "Separuh depan berupa elang raksasa dan separuh belakang berupa kuda."
+    ],
+    [
+     "Sifat apa yang paling menonjol dari <i>Hippogriff</i>?",
+     "Sangat angkuh, sehingga ia harus selalu didekati dengan hormat."
+    ],
+    [
+     "Apa langkah pertama saat mendekati <i>Hippogriff</i>?",
+     "Menatap matanya sambil jarang berkedip, lalu membungkuk hormat."
+    ],
+    [
+     "Kapan seseorang boleh mengelus atau menunggangi <i>Hippogriff</i>?",
+     "Setelah <i>Hippogriff</i> membalas membungkuk, tanda ia menerima orang itu."
+    ],
+    [
+     "Apa yang harus dilakukan jika <i>Hippogriff</i> tidak membalas bungkukan?",
+     "Mundur perlahan dan jangan memaksa mendekat."
+    ],
+    [
+     "Apa akibatnya jika seseorang menghina <i>Hippogriff</i>?",
      "Ia akan tersinggung dan menyerang dengan cakar serta paruhnya."
     ],
     [
-     "Satwa raksasa yang menghasilkan <i>Graphorn Horn</i> dan berjuluk <i>Lord of the Shore</i> adalah?",
-     "Graphorn."
+     "Apa saja makanan <i>Hippogriff</i> yang perlu disiapkan perawatnya?",
+     "Serangga, burung, dan mamalia kecil."
     ],
     [
-     "Satwa burung bertubuh kurus yang tangisannya sering disalahartikan sebagai pertanda kematian?",
-     "Augurey (yang sebenarnya menandakan hujan akan turun)."
+     "Berapa telur <i>Hippogriff</i> dalam satu sarang dan berapa lama menetas?",
+     "Satu butir telur rapuh di sarang di tanah, yang menetas dalam 24 jam."
     ],
     [
-     "Apa kemampuan khusus <i>Diricawl</i> yang membuatnya dikira punah (sebagai Dodo) oleh Muggle?",
-     "Dapat menghilang dan berteleportasi instan (<i>Disapparate</i>) saat merasa terancam."
+     "Kapan anak <i>Hippogriff</i> sudah bisa terbang?",
+     "Dalam waktu sekitar seminggu setelah menetas."
     ],
     [
-     "Katak raksasa berwarna ungu/merah penghasil <i>Toad Warts</i> disebut?",
-     "Giant Purple Toad."
+     "Siapa yang bisa melihat <i>Thestral</i>?",
+     "Hanya orang yang pernah menyaksikan kematian; orang lain tidak bisa melihatnya."
     ],
     [
-     "Untuk apa material satwa gaib digunakan di <i>Room of Requirement</i>?",
-     "Untuk meningkatkan status dan menambahkan efek sihir pada pakaian lewat <i>Enchanted Loom</i>."
+     "Bagaimana ciri fisik <i>Thestral</i>?",
+     "Kuda bersayap hitam kurus seperti kerangka, bersayap kulit mirip kelelawar, dan bermata putih tanpa pupil."
     ],
     [
-     "Mantra apa yang ampuh memperlambat satwa liar agar mudah ditangkap dengan <i>Nab-Sack</i>?",
-     "<i>Arresto Momentum</i>, <i>Glacius</i>, atau <i>Levioso</i>."
+     "Apa yang menarik perhatian <i>Thestral</i>?",
+     "Bau darah, karena <i>Thestral</i> adalah satwa karnivor."
     ],
     [
-     "Mengapa pemburu gelap (<i>Poachers</i>) menjadi ancaman besar bagi satwa di Highlands?",
-     "Mereka menangkap satwa secara kejam untuk dijual bagian tubuhnya dan memaksa mereka bertarung secara ilegal."
+     "Apa warna anak <i>unicorn</i> dan kapan berubah menjadi perak?",
+     "Anak <i>unicorn</i> berwarna emas, lalu menjadi perak sekitar umur 2 tahun."
     ],
     [
-     "Apa perbedaan fokus skala bahaya Kementerian (X–XXXXX) dengan etika Profesor Howin?",
-     "Kementerian menilai ancaman terhadap manusia; Profesor Howin menekankan empati dan pemahaman terhadap perilaku alami satwa."
+     "Pada umur berapa <i>unicorn</i> bertanduk dan menjadi putih bersih?",
+     "Bertanduk sekitar umur 4 tahun dan putih bersih saat dewasa, sekitar 7 tahun."
     ],
     [
-     "Siapa nama Hippogriff milik Poppy Sweeting yang ikonik di <i>Hogwarts Legacy</i>?",
-     "Highwing."
+     "<i>Unicorn</i> lebih mau didekati oleh siapa?",
+     "Oleh penyihir perempuan dibanding penyihir laki-laki."
     ],
     [
-     "Satwa bertanduk satu berbulu putih keperakan yang darahnya memiliki kutukan jika diminum secara kejam?",
-     "Unicorn (menghasilkan <i>Unicorn Hair</i>)."
+     "Apa akibat meminum darah <i>unicorn</i>?",
+     "Nyawa peminumnya tersambung, tetapi hidupnya menjadi terkutuk."
     ],
     [
-     "Burung magis penghasil bulu berwarna hijau kebiruan yang suaranya dapat menghibur atau memicu kegilaan?",
-     "Fwooper."
+     "Di mana habitat alami <i>unicorn</i>, kuda putih bertanduk satu itu?",
+     "<i>Unicorn</i> hidup di hutan-hutan Eropa Utara."
     ],
     [
-     "Makhluk air buas seperti buaya bertubuh seperti kayu mati yang bersembunyi di rawa disebut?",
-     "Dugbog."
+     "Satwa berpunuk berkulit ungu keabuan dengan dua tanduk panjang tajam disebut?",
+     "<i>Graphorn</i>, satwa yang sangat agresif."
     ],
     [
-     "Apa bahan ramuan yang dihasilkan dari makhluk rawa <i>Dugbog</i>?",
-     "<i>Dugbog Tongue</i> (Lidah Dugbog)."
+     "Apa keistimewaan kulit <i>Graphorn</i>?",
+     "Kulitnya lebih liat dari kulit naga dan menolak sebagian besar mantra."
     ],
     [
-     "Berapa tingkat klasifikasi Kementerian Sihir (X) untuk satwa yang \"membosankan\" dan jinak seperti Puffskein?",
-     "XX (tidak berbahaya / bisa dijadikan peliharaan)."
+     "Makhluk apa yang kadang terlihat menunggangi <i>Graphorn</i>?",
+     "Troll gunung kadang terlihat menunggangi <i>Graphorn</i>."
     ],
     [
-     "Berapa tingkat klasifikasi Kementerian untuk satwa mematikan seperti naga atau Acromantula?",
-     "XXXXX (dikenal sebagai pembunuh penyihir / tidak bisa dilatih)."
+     "Di wilayah mana <i>Graphorn</i> hidup di alam liar?",
+     "Di pegunungan Eropa."
     ],
     [
-     "Apakah <i>Acromantula</i> (laba-laba raksasa) termasuk satwa yang dipelihara di <i>Vivarium</i>?",
-     "Tidak; mereka sangat agresif, beracun, dan termasuk makhluk XXXXX yang berbahaya."
+     "Apa yang dilakukan pemburu gelap (<i>poachers</i>) terhadap satwa gaib?",
+     "Mengurungnya untuk dijual atau diambil bulu, tanduk, dan telurnya."
     ],
     [
-     "Kuda terbang besar berbulu seperti milik <i>Highwing</i> dan <i>Thestral</i> dapat ditunggangi sebagai?",
-     "Tunggangan udara (<i>Flying Mount</i>)."
+     "Selain menjual, bagaimana pemburu gelap mengeksploitasi satwa?",
+     "Mereka mengadu satwa di arena ilegal."
     ],
     [
-     "Apa makanan yang biasa diberikan menggunakan <i>Beast Feed</i> di dalam <i>Vivarium</i>?",
-     "Pelet atau pakan sihir terstandar yang disukai berbagai spesies satwa."
+     "Apa yang dilakukan penyihir yang peduli saat menemukan satwa kurungan pemburu?",
+     "Membebaskan satwa itu dan memindahkannya ke habitat yang aman."
     ],
     [
-     "Material apa yang dihasilkan dari seekor <i>Jobberknoll</i>?",
-     "<i>Jobberknoll Feather</i> (burung biru berbintik yang hanya bersuara saat mati)."
+     "Apa fungsi <i>Nab-Sack</i>?",
+     "Karung bertuah untuk membawa satwa yang diselamatkan ke <i>vivarium</i>."
     ],
     [
-     "Apakah satwa gaib yang baru dikembangbiakkan di <i>Breeding Pen</i> langsung dewasa?",
-     "Tidak; mereka lahir sebagai <i>offspring</i> (bayi satwa) namun tetap bisa dirawat dan diberi makan."
+     "Mantra apa untuk memperlambat satwa yang lari sebelum dimasukkan ke <i>Nab-Sack</i>?",
+     "<i>Arresto Momentum</i>, yang memperlambat gerak satwa itu."
     ],
     [
-     "Apa fungsi <i>Feeder</i> otomatis (<i>Beast Feeder</i>) di dalam <i>Vivarium</i>?",
-     "Memberi makan seluruh satwa di dalam Vivarium tersebut secara otomatis agar selalu bahagia."
+     "Sejak kapan pengembangbiakan naga dilarang?",
+     "Sejak <i>Warlocks' Convention</i> tahun 1709."
     ],
     [
-     "Siapa nama burung Phoenix yang diselamatkan siswa dalam petualangan bersama Deek?",
-     "Phoenix (satu-satunya Phoenix yang dapat diselamatkan di <i>Hogwarts Legacy</i>)."
+     "Sebutkan dua jenis naga asli Britania!",
+     "<i>Hebridean Black</i> dan <i>Common Welsh Green</i>."
     ],
     [
-     "Apakah <i>Kneazle</i> dapat mendeteksi orang yang mencurigakan atau tidak dapat dipercaya?",
-     "Ya; ini adalah kemampuan alami <i>Kneazle</i> yang membuatnya jadi peliharaan penjaga yang hebat."
+     "Dari mana asal naga <i>Hebridean Black</i>?",
+     "Dari Kepulauan Hebrides, Skotlandia; ia salah satu naga asli Britania."
     ],
     [
-     "Kapan waktu paling tepat untuk mencari dan menangkap <i>Mooncalf</i> di alam liar?",
-     "Pada malam hari (mereka hanya keluar dari sarangnya setelah matahari terbenam)."
+     "Dari mana asal naga <i>Common Welsh Green</i>?",
+     "Dari Wales; ia salah satu dari dua naga asli Britania."
     ],
     [
-     "Apakah <i>Demiguise</i> juga hanya bisa ditangkap/ditemukan dengan patung bulannya di malam hari?",
-     "Ya; baik satwa Demiguise maupun patung <i>Demiguise Moon</i> hanya aktif saat malam hari."
+     "Bagaimana ciri <i>Acromantula</i>?",
+     "Laba-laba raksasa bermata delapan yang berbisa dan bisa berbicara."
     ],
     [
-     "Apa warna khas bulu dari seekor <i>Unicorn</i> bayi dibandingkan yang dewasa?",
-     "Emas murni (berubah jadi perak saat remaja dan putih bersih saat dewasa)."
+     "Dari mana asal <i>Acromantula</i> dan apa tanda ia marah?",
+     "Dari Borneo; capitnya berbunyi klik saat ia marah."
     ],
     [
-     "Mengapa arena pertarungan naga <i>Horntail Hall</i> dilarang keras oleh Kementerian?",
-     "Karena mengeksploitasi dan menyiksa satwa gaib langka demi perjudian dan hiburan kejam."
+     "Sebutkan tiga jenis troll yang dikenal dunia sihir!",
+     "Troll gunung, troll hutan, dan troll sungai."
     ],
     [
-     "Apa sifat utama yang harus dimiliki seorang <i>Magizoologist</i>?",
-     "Kesabaran, rasa hormat, ketenangan, dan keberanian memahami insting satwa tanpa kekerasan."
+     "Troll jenis apa yang terbesar, dan bagaimana kepalanya?",
+     "Troll gunung adalah yang terbesar, dan kepalanya botak."
+    ],
+    [
+     "Troll jenis apa yang suka mengintai di bawah jembatan?",
+     "Troll sungai, yang bisa dikenali dari tanduknya yang pendek."
+    ],
+    [
+     "Apa warna kulit troll hutan, yang membedakannya dari troll lain?",
+     "Troll hutan berkulit hijau pucat."
+    ],
+    [
+     "Makhluk rawa yang saat diam mirip sepotong kayu mati disebut?",
+     "<i>Dugbog</i>, penghuni rawa yang bergigi tajam."
+    ],
+    [
+     "Tanaman sihir apa yang menjadi makanan kesukaan <i>Dugbog</i>?",
+     "<i>Mandrake</i>; tanaman ini adalah makanan kesukaan <i>Dugbog</i>."
+    ],
+    [
+     "Apa bahaya <i>Dugbog</i> bagi pejalan di rawa?",
+     "Ia bisa melukai pergelangan kaki dengan giginya yang tajam."
     ]
-   ],
-   "prof": "Bai Howin",
-   "lokasi": "Beasts Classroom (dekat Hutan Terlarang)",
-   "toko": "<i>Brood and Peck</i> (Ellie Peck)"
+   ]
   },
   {
    "id": "dada",
    "no": "IV",
    "name": "Defence Against the Dark Arts",
    "en": "DADA",
+   "fokus": "Pertahanan diri, duel & melawan sihir gelap",
+   "lokasi": "DADA Classroom (Kerangka Naga Hebridean Black)",
+   "toko": "<i>J. Pippin's Potions</i> & <i>Ollivanders</i>",
    "kisi": [
+    {
+     "h": "A. Dasar DADA & Etika Duel"
+    },
+    {
+     "ul": [
+      "<b>Tujuan:</b> mengenali, menangkis dan melawan <i>Dark Arts</i> (sihir untuk mencelakai, menguasai atau membunuh) demi <b>melindungi diri dan orang tak bersalah</b>, bukan memakainya.",
+      "<b>Ruang Kelas:</b> <b>kerangka naga <i>Hebridean Black</i></b>, naga asli Kepulauan Hebrides, Skotlandia, tergantung di langit-langit.",
+      "<b>Istilah:</b> <i>charm</i> menambah sifat atau efek pada sasaran (<i>Shield Charm</i>); <i>jinx</i> ringan dan mengganggu (<i>Knockback Jinx</i>); <i>hex</i> sedikit lebih gelap; <i>curse</i> golongan terberat (<i>Killing Curse</i>).",
+      "<b>Etika Duel:</b> saling <b>membungkuk</b>, ambil posisi, angkat tongkat, merapal <b>setelah hitungan ketiga</b>; menyerang sebelum aba-aba dianggap curang. <b><i>Second</i></b> = pendamping yang menggantikan bila penyihirnya tak dapat melanjutkan.",
+      "<b>Keselamatan:</b> latihan hanya diawasi <b>pengajar</b>, dengan mantra tak mematikan (<i>Expelliarmus</i>, <i>Stupefy</i>, <i>Petrificus Totalus</i>); berhenti saat lawan terlucuti atau menyerah. Sisa efek mantra diakhiri <i>Finite Incantatem</i>; yang terluka ke <b>Hospital Wing</b>."
+     ]
+    },
+    {
+     "h": "B. Rumpun Mantra (Skema Warna)"
+    },
+    {
+     "ul": [
+      "<b>Skema Warna:</b> <b>Control (kuning)</b> menahan gerak, <b>Force (ungu)</b> memindahkan lawan, <b>Damage (merah)</b> melukai atau melucuti, <b>Essential</b> untuk keperluan sehari-hari, <b>Unforgivable</b> rumpun terlarang.",
+      "<b>Memecah Perisai:</b> perisai lawan yang berpendar kuning, ungu atau merah paling cepat pecah oleh rumpun berwarna sama.",
+      "<b>Rangkaian:</b> <i>Accio</i> lalu <i>Incendio</i> (tarik, lalu sambar api); <i>Levioso</i> lalu <i>Descendo</i> (angkat, lalu banting); <i>Glacius</i>/<i>Arresto Momentum</i> menahan lawan agar mantra berikutnya kena."
+     ]
+    },
     {
      "table": [
       [
-       "<b>Warna Perisai</b>",
-       "<b>Kategori Mantra</b>",
-       "<b>Daftar Mantra Pemecah & Fungsi Utama</b>"
+       "<b>Rumpun</b>",
+       "<b>Mantra</b>",
+       "<b>Fungsi</b>"
       ],
       [
-       "<b>Kuning</b>",
        "Control",
-       "<i>Levioso</i> (angkat/gagalkan serangan), <i>Glacius</i> (bekukan), <i>Arresto Momentum</i> (perlambat), <i>Transformation</i> (ubah wujud)."
+       "<i>Levioso</i>",
+       "mengangkat lawan, menggagalkan serangannya"
       ],
       [
-       "<b>Ungu</b>",
+       "Control",
+       "<i>Glacius</i>",
+       "<i>Freezing Charm</i>; membekukan lawan"
+      ],
+      [
+       "Control",
+       "<i>Arresto Momentum</i>",
+       "memperlambat lawan atau benda jatuh"
+      ],
+      [
+       "Control",
+       "<i>Transformation</i>",
+       "mengubah lawan jadi benda sementara"
+      ],
+      [
        "Force",
-       "<i>Accio</i> (tarik), <i>Depulso</i> (dorong kuat), <i>Descendo</i> (banting ke tanah), <i>Flipendo</i> (balikkan pentungan Troll)."
+       "<i>Accio</i>",
+       "<i>Summoning Charm</i>; menarik ke perapal"
       ],
       [
-       "<b>Merah</b>",
+       "Force",
+       "<i>Depulso</i>",
+       "<i>Banishing Charm</i>; mendorong menjauh"
+      ],
+      [
+       "Force",
+       "<i>Descendo</i>",
+       "membanting lawan yang melayang"
+      ],
+      [
+       "Force",
+       "<i>Flipendo</i>",
+       "<i>Knockback Jinx</i>; menjungkirbalikkan"
+      ],
+      [
        "Damage",
-       "<i>Incendio</i> (api dekat AoE), <i>Confringo</i> (api jauh), <i>Expelliarmus</i> (lucuti), <i>Diffindo</i> (tebas), <i>Bombarda</i> (ledakan kuat)."
+       "<i>Incendio</i>",
+       "semburan api jarak dekat"
+      ],
+      [
+       "Damage",
+       "<i>Confringo</i>",
+       "<i>Blasting Curse</i>; api jarak jauh yang meledak"
+      ],
+      [
+       "Damage",
+       "<i>Diffindo</i>",
+       "<i>Severing Charm</i>; tebasan pemotong"
+      ],
+      [
+       "Damage",
+       "<i>Bombarda</i>",
+       "<i>Exploding Charm</i>; ledakan, meruntuhkan batu retak"
+      ],
+      [
+       "Damage",
+       "<i>Expelliarmus</i>",
+       "<i>Disarming Charm</i>; melepas tongkat lawan"
+      ]
+     ]
+    },
+    {
+     "h": "C. Pertahanan & Mantra Essential"
+    },
+    {
+     "ul": [
+      "<b><i>Protego</i> (<i>Shield Charm</i>):</b> perisai tak kasatmata penangkis kutukan dan proyektil; tangkisan tepat waktu disusul balasan <b><i>Stupefy</i></b>. Tak mampu menahan <i>Avada Kedavra</i>.",
+      "<b>Melumpuhkan & Melucuti:</b> <i>Stupefy</i> (<i>Stunning Spell</i>), cahaya <b>merah</b>, membuat lawan pingsan sesaat tanpa membunuh; <i>Expelliarmus</i> paling cepat menghentikan penyihir yang merapal mantra besar.",
+      "<b><i>Petrificus Totalus</i> (<i>Full Body-Bind Curse</i>):</b> tubuh kaku, lengan dan kaki merapat, lalu roboh; paling efektif pada lawan yang <b>belum menyadari</b> kehadiranmu.",
+      "<b>Penyamaran & Cahaya:</b> <i>Disillusionment Charm</i> menyatukan tubuh dengan latar; <i>Lumos</i> menyalakan cahaya tongkat, <i>Nox</i> memadamkannya; <i>Revelio</i> (<i>Revealing Charm</i>) mengungkap benda dan jejak tersembunyi.",
+      "<b>Essential Lain:</b> <i>Reparo</i> memperbaiki benda, <i>Wingardium Leviosa</i> melayangkan benda (bukan lawan seperti <i>Levioso</i>), <i>Alohomora</i> membuka kunci."
+     ]
+    },
+    {
+     "h": "D. Kutukan Tak Termaafkan"
+    },
+    {
+     "ul": [
+      "<b>Status Hukum:</b> <i>Crucio</i>, <i>Imperio</i> dan <i>Avada Kedavra</i> digolongkan <b>Tak Termaafkan</b> (<i>Unforgivable Curses</i>) pada <b>1717</b>; memakainya terhadap sesama manusia diganjar <b>penjara seumur hidup di Azkaban</b> (dijaga <i>Dementor</i>).",
+      "<b><i>Crucio</i> (<i>Cruciatus Curse</i>):</b> <b>rasa sakit luar biasa</b> tanpa luka luar; hanya bekerja bila perapal <b>sungguh-sungguh ingin menyakiti</b>.",
+      "<b><i>Imperio</i> (<i>Imperius Curse</i>):</b> menguasai kehendak korban hingga menuruti perintah, bahkan menyerang kawannya; dapat dilawan dengan <b>kemauan sangat kuat</b>.",
+      "<b><i>Avada Kedavra</i> (<i>Killing Curse</i>):</b> kilatan <b>hijau</b> yang membunuh seketika tanpa bekas luka; tanpa kontra-kutukan, hanya bisa <b>dihindari</b> atau dihalangi benda padat.",
+      "<b>Di Kelas:</b> ketiganya tak pernah dilatih; siswa hanya belajar mengenalinya lalu melapor ke <b>Auror</b>, pemburu penyihir gelap Kementerian."
+     ]
+    },
+    {
+     "h": "E. Makhluk & Lawan Berbahaya"
+    },
+    {
+     "table": [
+      [
+       "<b>Lawan</b>",
+       "<b>Ciri</b>",
+       "<b>Cara Menghadapi</b>"
+      ],
+      [
+       "<i>Inferi</i>",
+       "mayat yang dihidupkan penyihir gelap",
+       "takut <b>api dan cahaya</b>: <i>Incendio</i>, <i>Confringo</i>"
+      ],
+      [
+       "Troll",
+       "kuat, bodoh, berpentungan; jenis gunung (terbesar), hutan, sungai",
+       "jaga jarak, hindari pentungan, perlambat (<i>Arresto Momentum</i>)"
+      ],
+      [
+       "<i>Acromantula</i>",
+       "laba-laba raksasa bermata delapan, berbisa, berkoloni di gua/hutan gelap",
+       "serang dari jauh; <i>Levioso</i> menggagalkan lompatannya"
+      ],
+      [
+       "<i>Ashwinders</i>",
+       "komplotan penyihir gelap peneror Highlands",
+       "<i>Protego</i>, lalu <i>Expelliarmus</i>/<i>Stupefy</i>; jangan sendirian"
+      ],
+      [
+       "Pemburu liar",
+       "menangkap & menjual hewan sihir ilegal",
+       "lucuti, lumpuhkan, lindungi hewannya"
+      ],
+      [
+       "Goblin pemberontak",
+       "tak bertongkat; senjata, zirah tempaan dan sihir goblin",
+       "<i>Protego</i>, jaga jarak dengan rumpun Force"
       ]
      ]
     },
     {
      "ul": [
-      "<b>Pertahanan & Kombo Kunci:</b> Indikator lingkaran <b>kuning</b> = tangkis dengan <i>Protego</i> (<i>perfect parry</i> melontarkan <i>Stupefy</i>). Indikator <b>merah</b> = hindari dengan <i>Dodge Roll</i>. Kombo favorit: <i>Accio + Incendio</i> (tarik masuk ke api) dan <i>Levioso + Diffindo</i> (memotong lidah Dugbog).",
-      "<b>3 Kutukan Tak Termaafkan (Hukuman Azkaban Seumur Hidup):</b> <i>Crucio</i> (menyiksa tanpa luka luar), <i>Imperio</i> (mengendalikan pikiran agar menyerang rekan sendiri), dan <i>Avada Kedavra</i> (kilatan hijau mematikan, menembus <i>Protego</i>). Memerlukan niat tulus untuk menyakiti/membunuh.",
-      "<b>Musuh, Klub & Sihir Pendukung:</b> <i>Ashwinders</i> (Victor Rookwood & Theophilus Harlow; diselidiki Auror <i>Officer Ruth Singer</i>). <i>Inferi</i> (mayat hidup yang <b>wajib dibakar api dulu</b> agar kehilangan kekebalan). <i>Disillusionment Charm</i> (menyamarkan diri) + <i>Petrificus Totalus</i> (lumpuhkan dari belakang). <i>Lumos/Nox</i> (cahaya tongkat). Klub duel siswa: <i>Crossed Wands</i> (dipimpin Lucan Brattleby di Menara Jam)."
+      "<b>Prinsip Umum:</b> kenali lawan, pilih mantra sesuai kelemahannya, jaga jarak dari makhluk besar, dan <b>mundur</b> bila kalah jumlah.",
+      "<b>Goblin & Tongkat:</b> <i>Code of Wand Use</i> melarang makhluk bukan manusia memakai tongkat, salah satu sumber ketegangan goblin dan penyihir.",
+      "<b>Persiapan:</b> tongkat dari <i>Ollivanders</i>, ramuan penyembuh dari <i>J. Pippin's Potions</i>."
      ]
     }
    ],
    "soal": [
     [
-     "Siapakah profesor pengajar <i>Defence Against the Dark Arts</i> di era <i>Hogwarts Legacy</i>?",
-     "Profesor Dinah Hecat."
+     "Apa tujuan utama pelajaran <i>Defence Against the Dark Arts</i>?",
+     "Mengenali, menangkis dan melawan sihir gelap untuk melindungi diri dan orang tak bersalah."
     ],
     [
-     "Apa latar belakang masa lalu Profesor Hecat sebelum mengajar di Hogwarts?",
-     "Mantan <i>Unspeakable</i> di <i>Department of Mysteries</i> yang pernah memburu penyihir gelap."
+     "Apa yang dimaksud dengan <i>Dark Arts</i>?",
+     "Sihir yang dipakai untuk mencelakai, menguasai atau membunuh."
     ],
     [
-     "Pajangan ikonik apa yang menggantung di langit-langit ruang kelas DADA?",
-     "Kerangka seekor naga (<i>Hebridean Black</i>)."
+     "Apakah siswa DADA diajari memakai sihir gelap?",
+     "Tidak. Fokus pelajaran adalah melindungi diri dan orang tak bersalah, bukan memakai sihir gelap."
     ],
     [
-     "Mantra pertama apa yang diajarkan Profesor Hecat untuk melayangkan musuh?",
-     "<i>Levioso</i> (mantra kontrol kuning)."
+     "Pajangan ikonik apa yang tergantung di langit-langit ruang kelas DADA?",
+     "Kerangka naga <i>Hebridean Black</i>."
     ],
     [
-     "Mantra serangan api jarak dekat yang memecahkan perisai merah adalah?",
-     "<i>Incendio</i>."
+     "Dari mana asal naga <i>Hebridean Black</i>?",
+     "Dari Kepulauan Hebrides di Skotlandia; ia naga asli daerah itu."
     ],
     [
-     "Apa nama mantra pelucut senjata (<i>Disarming Charm</i>)?",
-     "<i>Expelliarmus</i>."
+     "Apa yang dimaksud dengan <i>charm</i>? Beri contoh.",
+     "Mantra yang menambah sifat atau efek pada sasaran, misalnya <i>Shield Charm</i> dan <i>Disarming Charm</i>."
     ],
     [
-     "Mantra perisai tak kasatmata untuk menangkis proyektil lawan disebut?",
-     "<i>Protego</i>."
+     "Apa ciri sebuah <i>jinx</i>? Beri contoh.",
+     "Efeknya ringan dan mengganggu, contohnya <i>Knockback Jinx</i> (<i>Flipendo</i>)."
     ],
     [
-     "Jika menahan <i>Protego</i> tepat waktu (<i>perfect parry</i>), serangan balasan otomatis apa yang dilontarkan?",
-     "<i>Stupefy</i>."
+     "Bagaimana tingkat kegelapan <i>hex</i> dibandingkan <i>jinx</i>?",
+     "<i>Hex</i> sedikit lebih gelap daripada <i>jinx</i>, tetapi masih di bawah <i>curse</i>, golongan terberat."
     ],
     [
-     "Siapa siswa Slytherin yang menjadi rekan duel ikonik di kelas DADA pertama?",
-     "Sebastian Sallow."
+     "Golongan mantra apa yang paling berat dan dipakai untuk sihir paling berbahaya?",
+     "<i>Curse</i> (kutukan), contohnya <i>Killing Curse</i>."
     ],
     [
-     "Apa nama klub duel rahasia siswa di Menara Jam (<i>Clock Tower</i>)?",
-     "<i>Crossed Wands</i> (dipimpin Lucan Brattleby)."
+     "Apa yang dilakukan kedua penyihir sebelum duel dimulai?",
+     "Saling membungkuk, mengambil posisi, lalu mengangkat tongkat."
     ],
     [
-     "Mantra warna apa yang memecahkan perisai sihir berwarna Kuning?",
-     "<i>Control</i> (Kuning): <i>Levioso</i>, <i>Glacius</i>, <i>Arresto Momentum</i>, <i>Transformation</i>."
+     "Kapan mantra pertama boleh dirapal dalam duel resmi?",
+     "Setelah hitungan ketiga; menyerang sebelum aba-aba dianggap curang."
     ],
     [
-     "Mantra warna apa yang memecahkan perisai sihir berwarna Ungu?",
-     "<i>Force</i> (Ungu): <i>Accio</i>, <i>Depulso</i>, <i>Descendo</i>, <i>Flipendo</i>."
+     "Apa yang disebut <i>second</i> dalam sebuah duel?",
+     "Pendamping yang menggantikan penyihirnya bila ia tak dapat melanjutkan duel."
     ],
     [
-     "Mantra warna apa yang memecahkan perisai sihir berwarna Merah?",
-     "<i>Damage</i> (Merah): <i>Incendio</i>, <i>Confringo</i>, <i>Expelliarmus</i>, <i>Diffindo</i>, <i>Bombarda</i>."
+     "Siapa yang wajib mengawasi latihan duel siswa?",
+     "Pengajar; duel latihan hanya boleh berlangsung di bawah pengawasannya."
     ],
     [
-     "Apa fungsi utama dari <i>Dodge Roll</i> saat menghadapi musuh?",
-     "Menghindari serangan tak terblokir (<i>unblockable attack</i>) yang ditandai lingkaran merah di kepala."
+     "Sebutkan tiga mantra tak mematikan yang dianjurkan untuk latihan duel!",
+     "<i>Expelliarmus</i>, <i>Stupefy</i> dan <i>Petrificus Totalus</i>."
     ],
     [
-     "Apa perbedaan antara <i>Incendio</i> dan <i>Confringo</i>?",
-     "<i>Incendio</i> jangkauan pendek namun area sebar luas; <i>Confringo</i> proyektil api jarak jauh."
+     "Kapan sebuah latihan duel harus dihentikan?",
+     "Saat lawan sudah terlucuti atau menyatakan menyerah."
     ],
     [
-     "Mantra <i>Damage</i> yang menghasilkan tebasan tajam jarak jauh disebut?",
-     "<i>Diffindo</i> (<i>Severing Charm</i>)."
+     "Mantra apa yang dipakai untuk menghentikan sisa efek mantra setelah duel?",
+     "<i>Finite Incantatem</i>, yang mengakhiri efek mantra yang masih tersisa."
     ],
     [
-     "Mantra <i>Control</i> yang membekukan musuh sehingga serangan berikutnya lebih sakit disebut?",
-     "<i>Glacius</i>."
+     "Ke mana siswa yang terluka saat latihan duel dibawa?",
+     "Ke <b>Hospital Wing</b>."
     ],
     [
-     "Mantra <i>Control</i> yang memperlambat gerakan musuh atau benda jatuh disebut?",
-     "<i>Arresto Momentum</i>."
+     "Apa warna dan fungsi rumpun mantra <b>Control</b>?",
+     "Kuning; menahan dan mengendalikan gerak lawan, misalnya dengan <i>Levioso</i> atau <i>Glacius</i>."
     ],
     [
-     "Mengapa kombinasi <i>Accio + Incendio</i> sangat efektif dalam duel?",
-     "<i>Accio</i> menarik musuh ke jarak dekat agar tepat mengenai area sebar api <i>Incendio</i>."
+     "Apa warna dan fungsi rumpun mantra <b>Force</b>?",
+     "Ungu; memindahkan lawan, misalnya menarik atau mendorongnya."
     ],
     [
-     "Mantra <i>Force</i> yang ampuh membalikkan pentungan Troll ke wajahnya sendiri adalah?",
-     "<i>Flipendo</i>."
+     "Apa warna dan fungsi rumpun mantra <b>Damage</b>?",
+     "Merah; melukai atau melucuti lawan, misalnya dengan <i>Incendio</i>, <i>Diffindo</i> atau <i>Expelliarmus</i>."
     ],
     [
-     "Sebutkan tiga Kutukan Tak Termaafkan (<i>Unforgivable Curses</i>)!",
-     "<i>Crucio</i> (menyiksa), <i>Imperio</i> (mengendalikan), dan <i>Avada Kedavra</i> (membunuh)."
+     "Untuk apa mantra rumpun <b>Essential</b> digunakan?",
+     "Untuk keperluan sehari-hari seperti penerangan, perbaikan benda dan membuka kunci."
     ],
     [
-     "Apa hukuman resmi Kementerian bagi pengguna Kutukan Tak Termaafkan terhadap sesama manusia?",
+     "Rumpun apa yang paling cepat memecah perisai lawan berpendar kuning?",
+     "Rumpun Control, misalnya <i>Levioso</i> atau <i>Glacius</i>."
+    ],
+    [
+     "Perisai lawan berpendar ungu paling cepat dipecah oleh rumpun apa?",
+     "Rumpun Force, misalnya <i>Accio</i> atau <i>Depulso</i>."
+    ],
+    [
+     "Perisai lawan berpendar merah paling cepat dipecah oleh rumpun apa?",
+     "Rumpun Damage, misalnya <i>Incendio</i> atau <i>Bombarda</i>."
+    ],
+    [
+     "Sebutkan empat mantra rumpun Control!",
+     "<i>Levioso</i>, <i>Glacius</i>, <i>Arresto Momentum</i> dan <i>Transformation</i>, semuanya berwarna kuning."
+    ],
+    [
+     "Sebutkan empat mantra rumpun Force!",
+     "<i>Accio</i>, <i>Depulso</i>, <i>Descendo</i> dan <i>Flipendo</i>, semuanya berwarna ungu."
+    ],
+    [
+     "Sebutkan lima mantra rumpun Damage!",
+     "<i>Incendio</i>, <i>Confringo</i>, <i>Diffindo</i>, <i>Bombarda</i> dan <i>Expelliarmus</i>, semuanya merah."
+    ],
+    [
+     "Apa efek mantra <i>Levioso</i> pada lawan?",
+     "Mengangkat lawan ke udara sehingga serangannya gagal."
+    ],
+    [
+     "Mantra Control apa yang membekukan lawan dalam es?",
+     "<i>Glacius</i>, yang nama resminya <i>Freezing Charm</i>."
+    ],
+    [
+     "Apa fungsi mantra <i>Arresto Momentum</i>?",
+     "Memperlambat gerak lawan atau benda yang sedang jatuh."
+    ],
+    [
+     "Apa efek mantra <i>Transformation</i> dalam duel?",
+     "Mengubah lawan menjadi benda untuk sementara; tergolong rumpun Control (kuning)."
+    ],
+    [
+     "Apa nama resmi <i>Accio</i> dan apa fungsinya?",
+     "<i>Summoning Charm</i>; menarik lawan atau benda ke arah perapal."
+    ],
+    [
+     "Apa nama resmi <i>Depulso</i> dan apa fungsinya?",
+     "<i>Banishing Charm</i>; mendorong lawan atau benda menjauh."
+    ],
+    [
+     "Apa efek <i>Flipendo</i> dan tergolong jenis mantra apa?",
+     "Menjungkirbalikkan lawan; tergolong <i>jinx</i> (<i>Knockback Jinx</i>)."
+    ],
+    [
+     "Apa perbedaan <i>Incendio</i> dan <i>Confringo</i>?",
+     "<i>Incendio</i> semburan api jarak dekat; <i>Confringo</i> proyektil api jarak jauh yang meledak."
+    ],
+    [
+     "Apa nama resmi mantra <i>Confringo</i>?",
+     "<i>Blasting Curse</i>; tergolong <i>curse</i> dan masuk rumpun Damage (merah)."
+    ],
+    [
+     "Apa nama resmi dan fungsi <i>Diffindo</i>?",
+     "<i>Severing Charm</i>; tebasan yang memotong sasaran, termasuk rumpun Damage."
+    ],
+    [
+     "Mantra Damage apa yang menghasilkan ledakan kuat dan dapat meruntuhkan batu retak?",
+     "<i>Bombarda</i> (<i>Exploding Charm</i>)."
+    ],
+    [
+     "Dalam skema warna, <i>Expelliarmus</i> termasuk rumpun apa?",
+     "Rumpun Damage (merah), yang mencakup mantra pelukai sekaligus pelucut tongkat."
+    ],
+    [
+     "Jelaskan taktik rangkaian <i>Accio</i> lalu <i>Incendio</i>!",
+     "<i>Accio</i> menarik lawan mendekat sehingga semburan api jarak dekat <i>Incendio</i> tepat mengenainya."
+    ],
+    [
+     "Mantra apa yang melengkapi <i>Levioso</i> dalam rangkaian untuk membanting lawan?",
+     "<i>Descendo</i>, yang membanting lawan yang sedang melayang ke tanah."
+    ],
+    [
+     "Mengapa <i>Arresto Momentum</i> atau <i>Glacius</i> sering dirapal lebih dulu dalam rangkaian?",
+     "Untuk menahan lawan agar mantra berikutnya tepat sasaran."
+    ],
+    [
+     "Rumpun mantra apa yang disebut rumpun terlarang dalam skema warna?",
+     "Unforgivable, yaitu Kutukan Tak Termaafkan."
+    ],
+    [
+     "Apa nama resmi <i>Protego</i> dan apa fungsinya?",
+     "<i>Shield Charm</i>; perisai tak kasatmata yang menangkis kutukan dan proyektil lawan."
+    ],
+    [
+     "Serangan balasan apa yang menyusul tangkisan <i>Protego</i> yang tepat waktu?",
+     "<i>Stupefy</i>: tangkis dulu dengan <i>Protego</i>, lalu balas seketika."
+    ],
+    [
+     "Kutukan apa yang tidak dapat ditahan oleh <i>Protego</i>?",
+     "<i>Avada Kedavra</i> (<i>Killing Curse</i>)."
+    ],
+    [
+     "Apa nama resmi <i>Stupefy</i> dan apa efeknya?",
+     "<i>Stunning Spell</i>; membuat lawan pingsan atau tak berdaya sesaat tanpa membunuhnya."
+    ],
+    [
+     "Apa warna cahaya yang dipancarkan mantra <i>Stupefy</i>?",
+     "Merah; <i>Stupefy</i> adalah pilihan standar untuk menghentikan penyerang tanpa membunuhnya."
+    ],
+    [
+     "Mantra apa yang paling cepat menghentikan penyihir yang sedang merapal mantra besar?",
+     "<i>Expelliarmus</i>, karena tongkatnya terlepas."
+    ],
+    [
+     "Apa nama resmi <i>Expelliarmus</i>?",
+     "<i>Disarming Charm</i>, yang membuat tongkat lawan terlepas."
+    ],
+    [
+     "Apa nama resmi mantra <i>Petrificus Totalus</i>?",
+     "<i>Full Body-Bind Curse</i>; tergolong <i>curse</i>, tetapi tetap dipakai sebagai mantra latihan tak mematikan."
+    ],
+    [
+     "Apa yang terjadi pada korban <i>Petrificus Totalus</i>?",
+     "Tubuhnya kaku seketika, lengan dan kaki merapat, lalu roboh."
+    ],
+    [
+     "Pada lawan seperti apa <i>Petrificus Totalus</i> paling efektif?",
+     "Pada lawan yang belum menyadari kehadiran perapal."
+    ],
+    [
+     "Apa fungsi <i>Disillusionment Charm</i>?",
+     "Membuat tubuh menyatu dengan latar sekitarnya sehingga sulit terlihat."
+    ],
+    [
+     "Apa fungsi <i>Lumos</i> dan <i>Nox</i>?",
+     "<i>Lumos</i> menyalakan cahaya di ujung tongkat; <i>Nox</i> memadamkannya."
+    ],
+    [
+     "Apa nama resmi <i>Revelio</i> dan apa fungsinya?",
+     "<i>Revealing Charm</i>; mengungkap benda dan jejak tersembunyi."
+    ],
+    [
+     "Mantra Essential apa yang memperbaiki benda rusak?",
+     "<i>Reparo</i>, salah satu mantra Essential untuk keperluan sehari-hari."
+    ],
+    [
+     "Apa fungsi <i>Wingardium Leviosa</i>?",
+     "Melayangkan dan memindahkan benda; termasuk mantra Essential."
+    ],
+    [
+     "Mantra apa yang dipakai untuk membuka kunci?",
+     "<i>Alohomora</i>, mantra Essential pembuka kunci."
+    ],
+    [
+     "Apa beda <i>Levioso</i> dan <i>Wingardium Leviosa</i>?",
+     "<i>Levioso</i> mantra Control untuk mengangkat lawan; <i>Wingardium Leviosa</i> mantra Essential untuk melayangkan benda."
+    ],
+    [
+     "Sebutkan tiga Kutukan Tak Termaafkan!",
+     "<i>Crucio</i> (menyiksa), <i>Imperio</i> (menguasai kehendak) dan <i>Avada Kedavra</i> (membunuh)."
+    ],
+    [
+     "Pada tahun berapa ketiga kutukan itu digolongkan Tak Termaafkan?",
+     "Tahun <b>1717</b>."
+    ],
+    [
+     "Apa hukuman bagi pemakai Kutukan Tak Termaafkan terhadap sesama manusia?",
      "Penjara seumur hidup di Azkaban."
     ],
     [
-     "Apa efek mantra <i>Crucio</i> pada korbannya?",
-     "Rasa sakit penyiksaan hebat tanpa meninggalkan luka luar."
+     "Makhluk apa yang menjaga penjara Azkaban?",
+     "<i>Dementor</i>."
     ],
     [
-     "Apa efek mantra <i>Imperio</i> dalam pertempuran?",
-     "Mengambil alih kendali pikiran musuh agar menyerang rekannya sendiri sementara waktu."
+     "Apa nama resmi <i>Crucio</i> dan apa efeknya?",
+     "<i>Cruciatus Curse</i>; rasa sakit luar biasa tanpa meninggalkan luka luar."
     ],
     [
-     "Apa keistimewaan <i>Avada Kedavra</i> dibandingkan mantra merah lainnya?",
-     "Tidak dapat ditangkis <i>Protego</i> dan membunuh target seketika dalam satu serangan."
+     "Syarat apa yang dibutuhkan agar <i>Crucio</i> bekerja?",
+     "Perapal harus sungguh-sungguh ingin menyakiti korbannya."
     ],
     [
-     "Siapa nama organisasi penyihir gelap yang meneror Highlands di era <i>Hogwarts Legacy</i>?",
-     "<i>Ashwinders</i> (dipimpin Victor Rookwood dan Theophilus Harlow)."
+     "Apa nama resmi <i>Imperio</i> dan apa efeknya?",
+     "<i>Imperius Curse</i>; menguasai kehendak korban sehingga ia menuruti perintah."
     ],
     [
-     "Apa nama mayat hidup yang dikendalikan sihir gelap dan menyerang di malam hari?",
-     "<i>Inferi</i>."
+     "Bagaimana korban dapat melawan <i>Imperio</i>?",
+     "Dengan kemauan yang sangat kuat untuk menolak perintah perapal."
     ],
     [
-     "Bagaimana satu-satunya cara melukai dan mengalahkan <i>Inferi</i>?",
-     "Wajib dibakar dengan mantra api (<i>Incendio</i>/<i>Confringo</i>/<i>Bombarda</i>) terlebih dahulu agar kehilangan kekebalan."
+     "Mengapa korban <i>Imperio</i> berbahaya bagi kawannya sendiri?",
+     "Karena ia bisa diperintah untuk menyerang kawannya sendiri."
     ],
     [
-     "Mantra penyamaran untuk menyembunyikan diri agar tidak terlihat musuh disebut?",
-     "<i>Disillusionment Charm</i>."
+     "Apa nama resmi <i>Avada Kedavra</i> dan apa warna kilatannya?",
+     "<i>Killing Curse</i>; kilatannya berwarna hijau."
     ],
     [
-     "Apa tujuan utama mempelajari DADA menurut Profesor Hecat?",
-     "Melatih kewaspadaan, disiplin, dan kemampuan melindungi diri serta orang tak bersalah."
+     "Apa efek <i>Avada Kedavra</i> pada korbannya?",
+     "Membunuh seketika tanpa meninggalkan bekas luka."
     ],
     [
-     "Mantra <i>Force</i> yang menarik objek atau musuh ke arah penyihir adalah?",
-     "<i>Accio</i>."
+     "Adakah kontra-kutukan <i>Avada Kedavra</i>, dan bagaimana cara selamat darinya?",
+     "Tidak ada; satu-satunya cara adalah menghindar atau berlindung di balik benda padat."
     ],
     [
-     "Mantra <i>Force</i> yang mendorong objek atau musuh menjauh dengan kuat adalah?",
-     "<i>Depulso</i>."
+     "Apakah Kutukan Tak Termaafkan dilatihkan di kelas DADA?",
+     "Tidak pernah; siswa hanya belajar mengenalinya."
     ],
     [
-     "Mantra <i>Force</i> yang membanting musuh di udara keras-keras ke tanah adalah?",
-     "<i>Descendo</i>."
+     "Kepada siapa penggunaan sihir gelap harus dilaporkan?",
+     "Kepada Auror, penyihir Kementerian yang memburu penyihir gelap."
     ],
     [
-     "Mantra <i>Damage</i> yang menciptakan ledakan kuat jarak jauh dan menghancurkan bebatuan retak adalah?",
-     "<i>Bombarda</i>."
+     "Apa itu <i>Inferi</i>?",
+     "Mayat yang dihidupkan sihir gelap untuk menuruti perintah penyihir gelap."
     ],
     [
-     "Apa nama mantra senyap untuk melumpuhkan musuh dari belakang saat mengendap-endap?",
-     "<i>Petrificus Totalus</i>."
+     "Apa yang ditakuti <i>Inferi</i>, dan mantra apa yang dipakai melawannya?",
+     "Api dan cahaya; bakar dengan <i>Incendio</i> atau <i>Confringo</i>."
     ],
     [
-     "Mantra apa yang ampuh menarik keluar lidah <i>Dugbog</i> untuk serangan fatal?",
-     "<i>Levioso</i> (diikuti <i>Diffindo</i>)."
+     "Apa ciri utama seekor troll?",
+     "Sangat kuat tetapi bodoh, dan membawa pentungan."
     ],
     [
-     "Apa nama serangan petir atau energi langka yang hanya bisa dipakai oleh karakter utama di era 1890-an?",
-     "<i>Ancient Magic</i>."
+     "Sebutkan tiga jenis troll dan mana yang terbesar!",
+     "Troll gunung, troll hutan dan troll sungai; troll gunung yang terbesar."
     ],
     [
-     "Bagaimana cara menghentikan musuh penyihir gelap yang sedang menembakkan sihir besar terus-menerus?",
-     "Menggunakan <i>Expelliarmus</i> atau <i>Stupefy</i> untuk memutus konsentrasi dan melucuti tongkatnya."
+     "Bagaimana cara aman menghadapi troll?",
+     "Jaga jarak, hindari hantaman pentungannya, dan perlambat dengan <i>Arresto Momentum</i>."
     ],
     [
-     "Mengapa <i>Protego</i> harus dilepas atau dipersiapkan ulang jika menghadapi serangan beruntun?",
-     "Untuk mengatur ritme <i>perfect parry</i> sehingga energi serangan balik <i>Stupefy</i> tetap optimal."
+     "Apa ciri <i>Acromantula</i>?",
+     "Laba-laba raksasa bermata delapan dan berbisa yang hidup berkoloni di gua dan hutan gelap."
     ],
     [
-     "Apa fungsi indikator lingkaran kuning di atas kepala karakter saat bertarung?",
-     "Menandakan serangan lawan yang dapat ditangkis dengan <i>Protego</i>."
+     "Mantra apa yang menggagalkan lompatan <i>Acromantula</i>?",
+     "<i>Levioso</i>; selain itu, serang <i>Acromantula</i> dari jauh dan jangan biarkan mendekat."
     ],
     [
-     "Apakah <i>Dementor</i> muncul sebagai musuh utama di sekitar kastil Hogwarts pada era 1890-an?",
-     "Tidak secara umum di kastil; mereka menjaga penjara Azkaban (siswa Hufflepuff sempat mengunjunginya dalam misi)."
+     "Siapakah <i>Ashwinders</i>?",
+     "Komplotan penyihir gelap yang meneror wilayah Highlands."
     ],
     [
-     "Apa mantra pelindung tingkat tinggi untuk mengusir <i>Dementor</i>?",
-     "<i>Expecto Patronum</i> (<i>Patronus Charm</i>)."
+     "Urutan mantra apa yang dianjurkan saat menghadapi penyihir gelap?",
+     "<i>Protego</i> untuk menangkis, lalu <i>Expelliarmus</i> atau <i>Stupefy</i>; jangan melawan sendirian."
     ],
     [
-     "Apa kelemahan utama dari <i>Loyalist Assassin</i> atau penyihir gelap saat mereka sedang berancang-ancang serangan merah?",
-     "Jeda sesaat sebelum/sesudah mereka menembak, ideal untuk diserang dengan mantra <i>Control</i>."
+     "Apa kejahatan para pemburu liar?",
+     "Menangkap dan menjual hewan sihir secara ilegal."
     ],
     [
-     "Apakah <i>Expelliarmus</i> efektif melawan Troll?",
-     "Tidak melucuti pentungannya secara permanen, namun tetap memberikan kerusakan perisai merah."
+     "Bagaimana cara menghadapi pemburu liar?",
+     "Lucuti dan lumpuhkan mereka sambil melindungi hewan tangkapannya."
     ],
     [
-     "Apa efek mantra <i>Levioso</i> pada musuh laba-laba (<i>Spider</i>) saat sedang menggali atau bersiap melompat?",
-     "Menggagalkan serangannya dan membuatnya rentan terhadap kombo di udara."
+     "Mengapa goblin pemberontak tidak bertongkat?",
+     "Karena <i>Code of Wand Use</i> melarang makhluk bukan manusia memakai tongkat."
     ],
     [
-     "Mengapa <i>Dark Arts</i> berbahaya secara psikologis bagi penggunanya menurut ajaran sekolah?",
-     "Karena mantra seperti <i>Crucio</i> dan <i>Avada Kedavra</i> menuntut niat tulus untuk menyakiti atau membunuh agar bekerja."
+     "Dengan apa goblin pemberontak bertarung, dan bagaimana menghadapinya?",
+     "Dengan senjata, zirah tempaan goblin dan sihir goblin; bertahan dengan <i>Protego</i> dan jaga jarak memakai rumpun Force."
     ],
     [
-     "Apa nama mantra penerang ujung tongkat untuk mengusir kegelapan atau <i>Devil's Snare</i>?",
-     "<i>Lumos</i>."
+     "Larangan tongkat dalam <i>Code of Wand Use</i> menjadi salah satu sumber apa?",
+     "Sumber ketegangan antara goblin dan penyihir."
     ],
     [
-     "Mantra apa yang digunakan untuk memadamkan cahaya dari ujung tongkat?",
-     "<i>Nox</i>."
+     "Apa prinsip umum menghadapi lawan atau makhluk berbahaya?",
+     "Kenali lawan, pilih mantra sesuai kelemahannya, jaga jarak dari makhluk besar, dan mundur bila kalah jumlah."
     ],
     [
-     "Apa warna khas efek visual dari kutukan <i>Avada Kedavra</i>?",
-     "Kilatan cahaya hijau menyilaukan."
-    ],
-    [
-     "Siapakah tokoh sekutu <i>Auror</i> yang membantu menyelidiki kasus <i>Ashwinders</i> di Hogsmeade?",
-     "Officer Ruth Singer."
+     "Di toko mana penyihir membeli tongkat dan ramuan penyembuh sebelum menghadapi bahaya?",
+     "Tongkat di <i>Ollivanders</i>, ramuan penyembuh di <i>J. Pippin's Potions</i>."
     ]
-   ],
-   "prof": "Dinah Hecat (ex-Unspeakable)",
-   "lokasi": "DADA Classroom (Kerangka Naga Hebridean Black)",
-   "toko": "<i>J. Pippin's Potions</i> & <i>Ollivanders</i>"
+   ]
   },
   {
    "id": "ramuan",
    "no": "V",
    "name": "Ramuan",
    "en": "Potions",
+   "fokus": "Racikan, bahan, teknik & keselamatan ramuan",
+   "lokasi": "Library Annex / dekat Central Hall",
+   "toko": "<i>J. Pippin's Potions</i>",
    "kisi": [
+    {
+     "h": "A. Dasar Ilmu Ramuan & Perlengkapan"
+    },
+    {
+     "ul": [
+      "<b>Hakikat:</b> meracik cairan sihir dari <b>tanaman, bagian tubuh makhluk, dan mineral</b>. Kuncinya <b>takaran, urutan bahan, suhu api, waktu, dan adukan</b>; tongkat hanya sesekali dipakai.",
+      "<b>Kuali:</b> wajib bagi tahun pertama: <b>timah (<i>pewter</i>) ukuran standar 2</b>; ada juga kuali kuningan, tembaga, dan perak.",
+      "<b>Alat:</b> <b>timbangan kuningan</b> (menakar), <b>lumpang dan alu</b> (menumbuk jadi serbuk), <b>pisau</b> (memotong, mengiris), <b><i>phial</i> kaca/kristal</b> (menyimpan hasil), <b>sarung tangan kulit naga</b> (bahan berbahaya).",
+      "<b>Istilah & Tempat:</b> peracik ahli disebut <i>Potioneer</i>, gurunya <i>Potions Master</i>. Kelas dekat <i>Library Annex</i> dan <i>Central Hall</i>; bahan, resep, dan ramuan jadi dijual di <i>J. Pippin's Potions</i>, Hogsmeade."
+     ]
+    },
+    {
+     "h": "B. Teknik Meracik & Keselamatan"
+    },
+    {
+     "ul": [
+      "<b>Menyiapkan Bahan:</b> dipotong, diiris, dicincang, ditumbuk, atau dikupas (mis. buah <i>Shrivelfig</i>). Ukuran potongan dan takaran memengaruhi kekuatan ramuan.",
+      "<b>Mengaduk:</b> resep menentukan <b>arah (searah/berlawanan jarum jam) dan jumlah adukan</b>; salah arah atau kelebihan adukan mengubah warna dan kekentalan, bahkan merusak ramuan.",
+      "<b>Api, Waktu & Urutan:</b> ikuti <b>besar api dan lama perebusan</b>; ada ramuan selesai dalam satu pelajaran, ada yang butuh berminggu-minggu atau berbulan-bulan. <b>Urutan bahan</b> dan saat kuali diangkat dari api menentukan hasil.",
+      "<b>Keselamatan:</b> jangan tinggalkan kuali mendidih, jangan mencicipi ramuan tak dikenal, beri label tiap botol. Bila kuali berasap tebal, berdesis, atau meleleh: <b>hentikan adukan, matikan api, menjauh, lapor guru</b>. Racikan gagal bisa melelehkan kuali dan melukai kulit.",
+      "<b>Penawar:</b> <i>bezoar</i> (<b>batu dari perut kambing</b>) melindungi dari sebagian besar racun. <i>Mandrake</i>, bahan pemulih kuat, menjadi bagian kebanyakan penawar dan mengembalikan korban transfigurasi atau kutukan ke wujud asal."
+     ]
+    },
+    {
+     "h": "C. Enam Ramuan Utama Highlands"
+    },
     {
      "table": [
       [
-       "<b>Nama Ramuan</b>",
-       "<b>Warna Cairan</b>",
-       "<b>Efek Utama & Kapasitas Bawa</b>",
-       "<b>Bahan Baku</b>"
+       "<b>Ramuan</b>",
+       "<b>Efek</b>",
+       "<b>Bahan</b>"
       ],
       [
-       "<b>Wiggenweld</b>",
-       "Hijau cerah",
-       "Pemulih darah/kesehatan (Maks 25)",
-       "<i>Horklump Juice, Dittany Leaves</i>"
+       "<i>Wiggenweld</i>",
+       "Menyembuhkan luka, memulihkan kesehatan",
+       "<i>Horklump Juice</i>, <i>Dittany Leaves</i>"
       ],
       [
-       "<b>Edurus</b>",
-       "Oranye cokelat",
-       "Kulit batu/pertahanan fisik (Maks 12)",
-       "<i>Ashwinder Eggs, Mongrel Fur</i>"
+       "<i>Edurus</i>",
+       "Pertahanan tubuh menguat sementara",
+       "<i>Ashwinder Eggs</i>, <i>Mongrel Fur</i>"
       ],
       [
-       "<b>Maxima</b>",
-       "Kuning emas",
-       "Penguat kerusakan mantra (Maks 12)",
-       "<i>Leech Juice, Spider Fang</i>"
+       "<i>Maxima</i>",
+       "Daya serang mantra menguat sementara",
+       "<i>Leech Juice</i>, <i>Spider Fang</i>"
       ],
       [
-       "<b>Focus</b>",
-       "Ungu terang",
-       "Percepat <i>cooldown</i> mantra (Maks 12)",
-       "<i>Lacewing Flies, Fluxweed Stem, Dugbog Tongue</i>"
+       "<i>Focus</i>",
+       "Konsentrasi tajam; mantra cepat dirapal ulang",
+       "<i>Lacewing Flies</i>, <i>Fluxweed Stem</i>, <i>Dugbog Tongue</i>"
       ],
       [
-       "<b>Thunderbrew</b>",
-       "Biru tua gelap",
-       "Badai petir otomatis sekitar tubuh (Maks 12)",
-       "<i>Leech Juice, Shrivelfig Fruit, Stench of the Dead</i>"
+       "<i>Thunderbrew</i>",
+       "Badai petir di sekitar peminum menyambar dan melumpuhkan lawan dekat",
+       "<i>Leech Juice</i>, <i>Shrivelfig Fruit</i>, <i>Stench of the Dead</i>"
       ],
       [
-       "<b>Invisibility</b>",
-       "Perak bening",
-       "Menghilang/<i>stealth</i> (Maks 12)",
-       "<i>Leaping Toadstool Caps, Knotgrass Sprig, Troll Bogeys</i>"
+       "<i>Invisibility</i>",
+       "Peminum tak terlihat sementara",
+       "<i>Leaping Toadstool Caps</i>, <i>Knotgrass Sprig</i>, <i>Troll Bogeys</i>"
       ]
      ]
     },
     {
      "ul": [
-      "<b>Ramuan Legendaris:</b> <i>Felix Felicis</i> (<i>Liquid Luck</i> — dilarang saat ujian/Quidditch/duel karena curang & berisiko toksisitas). <i>Polyjuice Potion</i> (tiruan wujud 1 jam memakai rambut target; berbahaya jika dicampur DNA hewan).",
-      "<b>Asal Bahan & Alat Khusus:</b> <i>Mongrel Fur</i> (serigala hitam liar), <i>Troll Bogeys</i> (Troll), <i>Stench of the Dead</i> (sisa Inferi), <i>Ashwinder Eggs</i> (telur ular dari sisa api sihir yang sangat panas). <i>Hopping Pot</i> di Room of Requirement menghasilkan ramuan acak otomatis tanpa bahan baku.",
-      "<b>Aturan Kuali & Keselamatan:</b> Kuali standar tahun pertama adalah timah (<i>pewter</i>) ukuran 2. Tidak mengandalkan ayunan tongkat, melainkan ketelitian takaran, suhu api, dan arah pengadukan (searah/berlawanan jarum jam). Jika kuali berasap tebal, segera menjauh, berhenti mengaduk, dan lapor Profesor Sharp."
+      "<b>Penyembuh:</b> <i>Wiggenweld</i> adalah <b>ramuan penyembuh dasar</b> yang sebaiknya selalu dibawa.",
+      "<b>Duel:</b> <i>Edurus</i> (bertahan) dan <i>Maxima</i> (menyerang) saling melengkapi; efek ramuan penguat hanya sementara.",
+      "<b>Pola Bahan:</b> <i>Leech Juice</i> dipakai di <i>Maxima</i> dan <i>Thunderbrew</i>. Nama <i>Edurus</i> dari kata Latin <i>edurus</i>, artinya sangat keras."
+     ]
+    },
+    {
+     "h": "D. Asal Bahan Ramuan"
+    },
+    {
+     "ul": [
+      "<b>Tanaman:</b> <i>Dittany</i> (herba penyembuh, sarinya menutup luka), <i>Fluxweed</i> (dipetik saat <b>bulan purnama</b> untuk <i>Polyjuice</i>), <i>Knotgrass</i>, <i>Shrivelfig</i> (buah asal <b>Abyssinia</b>), jamur <i>Leaping Toadstool</i>, <i>Mandrake</i>; ditanam di pot dan rumah kaca atau dipetik di alam Highlands.",
+      "<b>Makhluk:</b> <i>Horklump</i> (merah muda, mirip jamur) memberi sarinya; <i>Dugbog</i>, penghuni rawa <b>mirip kayu mati</b> bergigi tajam yang gemar makan <i>Mandrake</i>, memberi lidah; <i>Troll</i> memberi <i>Troll Bogeys</i>; laba-laba raksasa seperti <i>Acromantula</i> memberi taring; anjing liar (<i>mongrel</i>) memberi bulu; lintah memberi <i>Leech Juice</i>.",
+      "<b>Serangga & Tanduk:</b> <i>Lacewing Flies</i> (serangga) <b>direbus 21 hari</b> untuk <i>Polyjuice</i>. Bubuk tanduk <i>Graphorn</i> dipakai di banyak ramuan, tetapi mahal karena sulit diambil.",
+      "<b>Ashwinder:</b> ular yang lahir dari <b>api sihir yang menyala terlalu lama</b>, hidup hanya <b>satu jam</b>. Telurnya merah terang dan sangat panas, membakar sekitarnya dalam beberapa menit kecuali <b>dibekukan dengan mantra</b>; telur beku dipakai untuk ramuan cinta atau dimakan utuh sebagai obat demam (<i>ague</i>).",
+      "<b>Bahan Berbau:</b> <i>Stench of the Dead</i> sangat menyengat, jadi dipegang dengan sarung tangan dan disimpan tertutup."
+     ]
+    },
+    {
+     "h": "E. Ramuan Klasik & Legendaris"
+    },
+    {
+     "ul": [
+      "<b><i>Polyjuice Potion</i>:</b> peminum menjadi <b>serupa orang lain</b> sekitar <b>satu jam</b> per tegukan, setelah ditambah sedikit bagian tubuh orang itu (mis. rambut). Bahan: <i>Lacewing Flies</i>, lintah, <i>Fluxweed</i>, <i>Knotgrass</i>, bubuk tanduk <i>Bicorn</i>, kulit <i>Boomslang</i>; dibuat <b>sekitar sebulan</b>. Khusus wujud manusia: bulu hewan bisa membuat peminum terjebak setengah hewan.",
+      "<b><i>Felix Felicis</i>:</b> <i>Liquid Luck</i>, sewarna <b>emas cair</b>, memberi keberuntungan sementara. Diracik <b>enam bulan</b>; gagal berakibat buruk. Berlebihan membuat pusing, ceroboh, dan terlalu percaya diri; beracun dalam jumlah besar. <b>Dilarang di kompetisi resmi, ujian, dan pemilihan</b>.",
+      "<b><i>Amortentia</i>:</b> ramuan cinta <b>terkuat</b>, berkilau seperti <b>mutiara</b>, uapnya <b>berpilin</b>, <b>baunya berbeda bagi tiap orang</b> sesuai yang ia sukai. Hanya menimbulkan ketergila-gilaan atau obsesi, bukan cinta sejati.",
+      "<b><i>Draught of Living Death</i>:</b> ramuan tidur sangat kuat hingga peminum tampak mati; dari <b>bubuk akar <i>asphodel</i> dan rendaman <i>wormwood</i></b>, ditambah sari biji <i>Sopophorous</i> dan akar <i>valerian</i>."
      ]
     }
    ],
    "soal": [
     [
-     "Siapakah profesor pengajar mata pelajaran <i>Potions</i> di era <i>Hogwarts Legacy</i>?",
-     "Profesor Aesop Sharp."
+     "Bahan dasar ramuan sihir berasal dari tiga kelompok apa saja?",
+     "Dari tanaman, bagian tubuh makhluk, dan mineral."
     ],
     [
-     "Apa pekerjaan masa lalu Profesor Sharp sebelum mengajar di Hogwarts?",
-     "Mantan <i>Auror</i> Kementerian Sihir yang pensiun karena cedera kaki."
+     "Menurut dasar ilmu Ramuan, lima hal apa yang menjadi kunci keberhasilan meracik?",
+     "Takaran yang tepat, urutan bahan, suhu api, waktu, dan adukan."
     ],
     [
-     "Di mana lokasi ruang kelas Ramuan (<i>Potions Classroom</i>) berada?",
-     "Di dekat <i>Library Annex</i>, terhubung dengan lorong menuju <i>Central Hall</i>."
+     "Seberapa penting peran tongkat sihir dalam pelajaran Ramuan?",
+     "Tongkat hanya sesekali dipakai; inti pelajarannya adalah ketelitian meracik, bukan ayunan tongkat."
     ],
     [
-     "Ramuan penyembuh dasar apa yang wajib selalu dibawa setiap siswa?",
-     "<i>Wiggenweld Potion</i>."
+     "Kuali seperti apa yang menjadi perlengkapan wajib siswa tahun pertama?",
+     "Kuali timah (<i>pewter</i>) ukuran standar 2."
     ],
     [
-     "Dua ramuan pertama apa yang diminta Profesor Sharp untuk diracik di kelas pengenalan?",
-     "<i>Wiggenweld Potion</i> dan <i>Edurus Potion</i>."
+     "Selain timah, dari logam apa saja kuali biasanya dibuat?",
+     "Dari kuningan, tembaga, atau perak."
     ],
     [
-     "Di toko mana di Hogsmeade siswa dapat membeli resep dan ramuan jadi?",
-     "<i>J. Pippin's Potions</i> (milik Parry Pippin)."
+     "Alat apa yang dipakai untuk menakar berat bahan ramuan dengan tepat?",
+     "Timbangan kuningan, karena takaran yang tepat adalah kunci ramuan."
     ],
     [
-     "Siapa siswa Gryffindor pembuat ramuan eksperimental yang sering menyebabkan ledakan kuali?",
-     "Garreth Weasley."
+     "Alat apa yang digunakan untuk menumbuk bahan ramuan hingga menjadi serbuk?",
+     "Lumpang dan alu, untuk menumbuk bahan hingga halus."
     ],
     [
-     "Nama alat di <i>Room of Requirement</i> untuk meracik ramuan disebut?",
-     "<i>Potions Station</i>."
+     "Di wadah apa ramuan yang sudah jadi sebaiknya disimpan?",
+     "Di botol kecil (<i>phial</i>) dari kaca atau kristal."
     ],
     [
-     "Apa fungsi dari <i>Hopping Pot</i>?",
-     "Kuali otomatis yang menghasilkan satu ramuan acak secara berkala tanpa bahan baku."
+     "Perlengkapan apa yang melindungi tangan saat memegang bahan ramuan berbahaya?",
+     "Sarung tangan kulit naga."
     ],
     [
-     "Apa aturan paling dasar mengenai tongkat sihir saat meracik ramuan?",
-     "Tidak membutuhkan ayunan tongkat mencolok; fokus utamanya adalah takaran, suhu api, dan pengadukan."
+     "Saat menyiapkan akar atau daun yang harus dipotong dan diiris, alat apa yang digunakan?",
+     "Pisau, untuk memotong dan mengiris bahan sesuai ukuran di resep."
     ],
     [
-     "Apa fungsi utama dari <i>Edurus Potion</i>?",
-     "Melapisi tubuh dengan kulit batu yang meningkatkan pertahanan fisik (<i>armor boost</i>)."
+     "Apa sebutan bagi seorang peracik ramuan yang ahli di dunia sihir?",
+     "<i>Potioneer</i>; adapun guru ramuan bergelar <i>Potions Master</i>."
     ],
     [
-     "Ramuan apa yang mempercepat pemulihan <i>cooldown</i> seluruh mantra?",
-     "<i>Focus Potion</i>."
+     "Gelar apa yang disandang guru mata pelajaran Ramuan di sekolah sihir?",
+     "<i>Potions Master</i>."
     ],
     [
-     "Apa efek <i>Maxima Potion</i> saat diminum sebelum duel?",
-     "Meningkatkan kerusakan serangan mantra (<i>spell damage</i>) secara signifikan."
+     "Di mana letak ruang kelas Ramuan di kastel Hogwarts?",
+     "Di dekat <i>Library Annex</i> dan <i>Central Hall</i>."
     ],
     [
-     "Ramuan apa yang menciptakan awan badai petir di sekitar peminumnya?",
-     "<i>Thunderbrew Potion</i>."
+     "Toko apa di Hogsmeade yang menjual bahan, resep, dan ramuan jadi?",
+     "<i>J. Pippin's Potions</i>."
     ],
     [
-     "Ramuan apa yang membuat peminumnya tidak terlihat (<i>invisible</i>)?",
-     "<i>Invisibility Potion</i>."
+     "Sebutkan cara-cara menyiapkan bahan sebelum dimasukkan ke kuali!",
+     "Dipotong, diiris, dicincang, ditumbuk menjadi serbuk, atau dikupas sesuai resep."
     ],
     [
-     "Ramuan mana yang wajib diminum saat darah/kesehatan hampir habis?",
-     "<i>Wiggenweld Potion</i>."
+     "Buah apa yang menjadi contoh bahan yang harus dikupas dahulu sebelum dipakai?",
+     "Buah <i>Shrivelfig</i>."
     ],
     [
-     "Ramuan legendaris berjuluk <i>Liquid Luck</i> yang membawa keberuntungan disebut?",
-     "<i>Felix Felicis</i>."
+     "Mengapa ukuran potongan dan takaran bahan harus persis seperti resep?",
+     "Karena keduanya memengaruhi kekuatan ramuan yang dihasilkan."
     ],
     [
-     "Mengapa <i>Felix Felicis</i> dilarang digunakan dalam ujian, Quidditch, atau duel resmi?",
-     "Memberi keuntungan tidak adil dan memicu kecerobohan/toksisitas jika berlebihan."
+     "Dua hal apa tentang adukan yang selalu ditentukan oleh resep?",
+     "Arah adukan (searah atau berlawanan jarum jam) dan jumlah adukannya."
     ],
     [
-     "Ramuan apa yang mengubah penampilan fisik menjadi persis seperti orang lain selama sekitar satu jam?",
-     "<i>Polyjuice Potion</i>."
+     "Apa akibatnya jika siswa salah arah mengaduk atau mengaduk terlalu banyak?",
+     "Warna dan kekentalan ramuan bisa berubah, bahkan seluruh ramuan bisa rusak."
     ],
     [
-     "Bahan pribadi apa yang wajib ditambahkan ke dalam <i>Polyjuice Potion</i>?",
-     "Bagian tubuh orang yang ingin ditiru (seperti sehelai rambut)."
+     "Dua hal apa tentang pemanasan kuali yang wajib diikuti sesuai resep?",
+     "Besar api dan lama perebusan."
     ],
     [
-     "Sebutkan dua bahan utama untuk meracik <i>Wiggenweld Potion</i>!",
+     "Apakah semua ramuan bisa selesai diracik dalam satu kali pelajaran?",
+     "Tidak; sebagian ramuan butuh berminggu-minggu atau bahkan berbulan-bulan."
+    ],
+    [
+     "Selain takaran, hal apa yang sangat menentukan hasil ramuan terkait waktu memasukkan bahan?",
+     "Urutan memasukkan bahan dan saat kuali diangkat dari api."
+    ],
+    [
+     "Bolehkah kuali yang sedang mendidih ditinggalkan tanpa pengawasan?",
+     "Tidak boleh; kuali yang mendidih harus selalu diawasi."
+    ],
+    [
+     "Bolehkah siswa mencicipi ramuan yang tidak dikenal untuk menebak jenisnya?",
+     "Tidak; mencicipi ramuan tak dikenal dilarang oleh aturan keselamatan dasar."
+    ],
+    [
+     "Apa yang wajib dilakukan pada setiap botol ramuan yang sudah jadi?",
+     "Memberi label pada setiap botol agar isinya jelas."
+    ],
+    [
+     "Tanda-tanda apa yang menunjukkan racikan di dalam kuali mulai bermasalah?",
+     "Kuali berasap tebal, berdesis, atau mulai meleleh."
+    ],
+    [
+     "Apa langkah yang benar ketika kuali tiba-tiba berasap tebal dan berdesis?",
+     "Hentikan adukan, matikan api, menjauh, lalu laporkan kepada guru."
+    ],
+    [
+     "Apa saja bahaya dari racikan ramuan yang gagal?",
+     "Racikan gagal bisa melelehkan kuali dan melukai kulit."
+    ],
+    [
+     "Apa itu <i>bezoar</i> dan dari mana asalnya?",
+     "Batu yang diambil dari perut kambing."
+    ],
+    [
+     "Apa kegunaan <i>bezoar</i> dalam keadaan darurat?",
+     "Melindungi seseorang dari sebagian besar racun."
+    ],
+    [
+     "Tanaman pemulih apa yang menjadi bagian penting kebanyakan penawar?",
+     "<i>Mandrake</i>, bahan pemulih yang sangat kuat."
+    ],
+    [
+     "Untuk memulihkan siapa <i>Mandrake</i> digunakan dalam ramuan?",
+     "Untuk mengembalikan korban transfigurasi atau kutukan ke wujud asalnya."
+    ],
+    [
+     "Apa kegunaan utama <i>Wiggenweld Potion</i>?",
+     "Menyembuhkan luka dan memulihkan kesehatan peminumnya."
+    ],
+    [
+     "Sebutkan dua bahan untuk meracik <i>Wiggenweld Potion</i>!",
      "<i>Horklump Juice</i> dan <i>Dittany Leaves</i>."
     ],
     [
-     "Sebutkan dua bahan baku untuk meracik <i>Edurus Potion</i>!",
+     "Ramuan apa yang disebut ramuan penyembuh dasar dan sebaiknya selalu dibawa?",
+     "<i>Wiggenweld Potion</i>."
+    ],
+    [
+     "Apa efek <i>Edurus Potion</i> bagi peminumnya?",
+     "Menguatkan pertahanan tubuh peminumnya untuk sementara."
+    ],
+    [
+     "Sebutkan dua bahan untuk meracik <i>Edurus Potion</i>!",
      "<i>Ashwinder Eggs</i> dan <i>Mongrel Fur</i>."
     ],
     [
-     "Dari mana bahan <i>Ashwinder Eggs</i> didapatkan?",
-     "Telur ular sihir <i>Ashwinder</i> dari sisa api sihir yang dibiarkan menyala lama."
+     "Dari kata Latin apa nama <i>Edurus</i> berasal, dan apa artinya?",
+     "Dari kata <i>edurus</i>, yang berarti sangat keras."
     ],
     [
-     "Sebutkan dua bahan baku untuk membuat <i>Maxima Potion</i>!",
+     "Apa efek <i>Maxima Potion</i> bagi peminumnya?",
+     "Memperkuat daya serang mantra untuk sementara."
+    ],
+    [
+     "Sebutkan dua bahan untuk meracik <i>Maxima Potion</i>!",
      "<i>Leech Juice</i> dan <i>Spider Fang</i>."
     ],
     [
-     "Sebutkan tiga bahan baku untuk membuat <i>Focus Potion</i>!",
+     "Apa efek <i>Focus Potion</i> bagi peminumnya?",
+     "Menajamkan konsentrasi sehingga mantra bisa dirapal ulang lebih cepat."
+    ],
+    [
+     "Sebutkan tiga bahan untuk meracik <i>Focus Potion</i>!",
      "<i>Lacewing Flies</i>, <i>Fluxweed Stem</i>, dan <i>Dugbog Tongue</i>."
     ],
     [
-     "Sebutkan tiga bahan baku untuk membuat <i>Thunderbrew Potion</i>!",
+     "Apa yang terjadi ketika seseorang meminum <i>Thunderbrew Potion</i>?",
+     "Badai petir muncul di sekitarnya, menyambar dan melumpuhkan lawan terdekat."
+    ],
+    [
+     "Sebutkan tiga bahan untuk meracik <i>Thunderbrew Potion</i>!",
      "<i>Leech Juice</i>, <i>Shrivelfig Fruit</i>, dan <i>Stench of the Dead</i>."
     ],
     [
-     "Sebutkan tiga bahan baku untuk membuat <i>Invisibility Potion</i>!",
+     "Apa efek <i>Invisibility Potion</i> bagi peminumnya?",
+     "Membuat peminumnya tak terlihat untuk sementara."
+    ],
+    [
+     "Sebutkan tiga bahan untuk meracik <i>Invisibility Potion</i>!",
      "<i>Leaping Toadstool Caps</i>, <i>Knotgrass Sprig</i>, dan <i>Troll Bogeys</i>."
     ],
     [
-     "Apa tindakan pertama jika kuali salah takaran dan mulai berasap tebal?",
-     "Segera menjauh, berhenti mengaduk, lapor ke Profesor Sharp, dan bersiap dengan <i>Protego</i>."
+     "Bahan apa yang dipakai di dua ramuan utama sekaligus, dan ramuan apa saja?",
+     "<i>Leech Juice</i>, untuk <i>Maxima Potion</i> dan <i>Thunderbrew Potion</i>."
     ],
     [
-     "Mengapa <i>Ashwinder Eggs</i> berbahaya jika disimpan sembarangan?",
-     "Memancarkan panas ekstrem yang dapat memicu kebakaran besar jika tidak segera dibekukan."
+     "Dua ramuan mana yang saling melengkapi sebelum duel, satu untuk bertahan dan satu untuk menyerang?",
+     "<i>Edurus Potion</i> untuk bertahan dan <i>Maxima Potion</i> untuk menyerang."
     ],
     [
-     "Apa prinsip utama yang selalu ditekankan Profesor Aesop Sharp?",
-     "Ramuan adalah soal disiplin, ketelitian takaran, kesabaran, dan menghormati bahaya tiap bahan."
+     "Di antara enam ramuan utama, mana saja yang memakai tiga bahan?",
+     "<i>Focus</i>, <i>Thunderbrew</i>, dan <i>Invisibility Potion</i>."
     ],
     [
-     "Dari mana bahan <i>Mongrel Fur</i> diperoleh di alam liar Highlands?",
-     "Dari serigala/anjing hitam liar (<i>Dark Mongrel</i>)."
+     "Ramuan apa yang memakai <i>Dugbog Tongue</i> sebagai salah satu bahannya?",
+     "<i>Focus Potion</i>, bersama <i>Lacewing Flies</i> dan <i>Fluxweed Stem</i>."
     ],
     [
-     "Dari mana bahan <i>Troll Bogeys</i> didapatkan?",
-     "Dari makhluk raksasa <i>Troll</i> yang dikalahkan atau dibeli di Hogsmeade."
+     "Ramuan apa yang membutuhkan <i>Troll Bogeys</i> sebagai bahannya?",
+     "<i>Invisibility Potion</i>, bersama <i>Leaping Toadstool Caps</i> dan <i>Knotgrass Sprig</i>."
     ],
     [
-     "Dari mana bahan <i>Stench of the Dead</i> diperoleh?",
-     "Dari sisa-sisa <i>Inferi</i> yang dikalahkan."
+     "<i>Shrivelfig Fruit</i> dan <i>Stench of the Dead</i> sama-sama dipakai untuk meracik ramuan apa?",
+     "<i>Thunderbrew Potion</i>."
     ],
     [
-     "Apa warna cairan dari <i>Wiggenweld Potion</i>?",
-     "Hijau cerah menyegarkan."
+     "Apakah efek ramuan penguat seperti <i>Edurus</i> dan <i>Maxima</i> bertahan selamanya?",
+     "Tidak; efek ramuan penguat hanya bersifat sementara."
     ],
     [
-     "Apa warna cairan dari <i>Maxima Potion</i>?",
-     "Kuning keemasan/oranye terang."
+     "Tanaman apa yang dikenal sebagai herba penyembuh dan sarinya dapat menutup luka?",
+     "<i>Dittany</i>, yang daunnya juga menjadi bahan <i>Wiggenweld Potion</i>."
     ],
     [
-     "Apa warna cairan dari <i>Edurus Potion</i>?",
-     "Oranye kecokelatan pekat."
+     "Kapan <i>Fluxweed</i> untuk <i>Polyjuice Potion</i> harus dipetik?",
+     "Saat bulan purnama, agar siap dipakai untuk <i>Polyjuice</i>."
     ],
     [
-     "Apa warna cairan dari <i>Focus Potion</i>?",
-     "Ungu terang."
+     "Dari wilayah mana buah <i>Shrivelfig</i>, bahan <i>Thunderbrew</i>, berasal?",
+     "Dari Abyssinia."
     ],
     [
-     "Apa warna cairan dari <i>Invisibility Potion</i>?",
-     "Perak berkilau/transparan."
+     "Termasuk jenis apa <i>Leaping Toadstool</i> yang tudungnya dipakai untuk ramuan?",
+     "Jamur; tudungnya (<i>Leaping Toadstool Caps</i>) adalah bahan <i>Invisibility Potion</i>."
     ],
     [
-     "Apa warna cairan dari <i>Thunderbrew Potion</i>?",
-     "Biru tua gelap berpercik listrik."
+     "Di mana bahan-bahan ramuan dari tanaman bisa diperoleh?",
+     "Ditanam sendiri di pot dan rumah kaca, atau dipetik di alam Highlands."
     ],
     [
-     "Mengapa <i>Lacewing Flies</i> sering direbus lama dalam pembuatan ramuan kompleks?",
-     "Untuk mengekstrak sari sihir pengikat (seperti dalam <i>Polyjuice</i> dan <i>Focus Potion</i>)."
+     "Makhluk apa yang menghasilkan bahan <i>Horklump Juice</i>?",
+     "<i>Horklump</i>, makhluk berwarna merah muda yang mirip jamur."
     ],
     [
-     "Berapa jumlah maksimal botol <i>Wiggenweld Potion</i> yang dapat dibawa dalam inventaris standar siswa?",
-     "25 botol."
+     "Seperti apa rupa <i>Dugbog</i> ketika diam di rawa?",
+     "Mirip sepotong kayu mati, padahal giginya tajam."
     ],
     [
-     "Berapa jumlah maksimal masing-masing ramuan tempur (Edurus, Maxima, Focus, dll.) yang bisa dibawa?",
-     "12 botol per jenis ramuan."
+     "Apa makanan kesukaan <i>Dugbog</i>, makhluk rawa yang lidahnya menjadi bahan ramuan?",
+     "<i>Mandrake</i>, tanaman pemulih yang juga dipakai dalam penawar."
     ],
     [
-     "Ramuan apa yang dapat ditingkatkan dengan talenta agar membuat peminumnya kebal penuh dari serangan selama beberapa saat?",
-     "<i>Edurus Potion</i> (dengan talenta <i>Edurus Potion Potency</i>)."
+     "Bagian tubuh <i>Dugbog</i> mana yang dipakai sebagai bahan ramuan?",
+     "Lidahnya, yang dikenal sebagai <i>Dugbog Tongue</i>."
     ],
     [
-     "Mengapa bahan <i>Fluxweed</i> sebaiknya dicampur dalam kondisi segar?",
-     "Agar kestabilan energi sihirnya tidak menguap dan reaksi ramuan tetap akurat."
+     "Dari makhluk apa <i>Spider Fang</i> biasanya diambil?",
+     "Dari laba-laba raksasa seperti <i>Acromantula</i>."
     ],
     [
-     "Apa efek samping dari <i>Stench of the Dead</i> jika terkena kulit secara langsung tanpa sarung tangan?",
-     "Bau busuk sulit hilang dan berisiko menyebabkan iritasi/infeksi sihir gelap."
+     "Dari hewan apa bahan <i>Mongrel Fur</i> berasal?",
+     "Dari anjing liar (<i>mongrel</i>); bulunya dipakai untuk <i>Edurus Potion</i>."
     ],
     [
-     "Mengapa Profesor Sharp menolak membantu membuat obat permanen untuk cedera kakinya sendiri dengan sembarangan?",
-     "Karena cedera akibat sihir gelap tertentu sangat kompleks dan membutuhkan bahan/prosedur langka."
+     "Hewan apa yang menjadi sumber <i>Leech Juice</i> untuk <i>Maxima</i> dan <i>Thunderbrew</i>?",
+     "Lintah; sarinya disebut <i>Leech Juice</i>."
     ],
     [
-     "Apa perbedaan antara <i>Potion</i> (ramuan) dengan <i>Elixir</i>?",
-     "<i>Potion</i> adalah istilah umum cairan sihir; <i>Elixir</i> biasanya merujuk pada ramuan tingkat tinggi berkhasiat khusus (seperti <i>Elixir of Life</i>)."
+     "Bahan <i>Troll Bogeys</i> untuk <i>Invisibility Potion</i> berasal dari makhluk apa?",
+     "Dari <i>Troll</i>; bahan ini dikenal sebagai <i>Troll Bogeys</i>."
     ],
     [
-     "Apakah <i>Polyjuice Potion</i> bisa digunakan untuk mengubah manusia menjadi hewan?",
-     "Tidak; dapat menyebabkan mutasi mengerikan setengah manusia setengah hewan."
+     "<i>Lacewing Flies</i> termasuk jenis bahan apa, dan berapa lama direbus untuk <i>Polyjuice</i>?",
+     "Serangga; untuk <i>Polyjuice</i> direbus selama 21 hari."
     ],
     [
-     "Apa fungsi pengadukan searah jarum jam dan berlawanan arah jarum jam dalam teori ramuan klasik?",
-     "Mengatur distribusi energi dan kecepatan reaksi molekul sihir di dalam kuali."
+     "Mengapa bubuk tanduk <i>Graphorn</i> sangat mahal meski dipakai di banyak ramuan?",
+     "Karena tanduk <i>Graphorn</i> sangat sulit diambil."
     ],
     [
-     "Mengapa kuali berbahan timah (<i>pewter</i>) ukuran standar 2 menjadi perlengkapan wajib siswa tahun pertama?",
-     "Harganya terjangkau, cukup tahan panas standar, dan tidak mudah bereaksi negatif dengan bahan pemula."
+     "Dari mana makhluk <i>Ashwinder</i> lahir?",
+     "Dari api sihir yang dibiarkan menyala terlalu lama."
+    ],
+    [
+     "Berapa lama seekor <i>Ashwinder</i> hidup setelah lahir dari api sihir?",
+     "Hanya satu jam; telurnya merah terang dan sangat panas."
+    ],
+    [
+     "Mengapa telur <i>Ashwinder</i> harus segera ditemukan dan dibekukan dengan mantra?",
+     "Telurnya merah terang dan sangat panas, sehingga bisa membakar sekitarnya dalam beberapa menit."
+    ],
+    [
+     "Untuk apa saja telur <i>Ashwinder</i> yang sudah dibekukan digunakan?",
+     "Untuk ramuan cinta, atau dimakan utuh sebagai obat demam (<i>ague</i>)."
+    ],
+    [
+     "Bagaimana sebaiknya bahan <i>Stench of the Dead</i> ditangani?",
+     "Dipegang dengan sarung tangan dan disimpan dalam wadah tertutup karena baunya sangat menyengat."
+    ],
+    [
+     "Apa efek <i>Polyjuice Potion</i>?",
+     "Mengubah peminumnya menjadi serupa orang lain selama sekitar satu jam per tegukan."
+    ],
+    [
+     "Apa yang harus ditambahkan ke <i>Polyjuice Potion</i> agar peminum berubah menjadi orang tertentu?",
+     "Sedikit bagian tubuh orang itu, misalnya sehelai rambut."
+    ],
+    [
+     "Sebutkan setidaknya empat bahan <i>Polyjuice Potion</i>!",
+     "<i>Lacewing Flies</i>, lintah, <i>Fluxweed</i>, <i>Knotgrass</i>, bubuk tanduk <i>Bicorn</i>, dan kulit <i>Boomslang</i>."
+    ],
+    [
+     "Berapa lama waktu yang dibutuhkan untuk membuat <i>Polyjuice Potion</i>?",
+     "Sekitar satu bulan, antara lain karena <i>Lacewing Flies</i> harus direbus 21 hari."
+    ],
+    [
+     "Apa bahayanya jika <i>Polyjuice Potion</i> diberi bulu hewan?",
+     "Ramuan ini hanya untuk wujud manusia; peminum bisa terjebak setengah berwujud hewan."
+    ],
+    [
+     "Ramuan apa yang dijuluki <i>Liquid Luck</i>?",
+     "<i>Felix Felicis</i>, ramuan yang memberi keberuntungan untuk sementara."
+    ],
+    [
+     "Seperti apa warna cairan <i>Felix Felicis</i> yang diracik dengan benar?",
+     "Berwarna seperti emas cair."
+    ],
+    [
+     "Berapa lama <i>Felix Felicis</i> harus diracik?",
+     "Enam bulan; racikan yang gagal berakibat buruk."
+    ],
+    [
+     "Apa akibat meminum <i>Felix Felicis</i> secara berlebihan?",
+     "Pusing, ceroboh, dan terlalu percaya diri; dalam jumlah besar ramuan ini beracun."
+    ],
+    [
+     "Dalam acara apa saja <i>Felix Felicis</i> dilarang dipakai?",
+     "Dalam kompetisi resmi, ujian, dan pemilihan."
+    ],
+    [
+     "Ramuan cinta apa yang disebut paling kuat di dunia sihir?",
+     "<i>Amortentia</i>, yang berkilau seperti mutiara."
+    ],
+    [
+     "Bagaimana ciri khas tampilan <i>Amortentia</i>?",
+     "Berkilau seperti mutiara, dengan uap yang naik berpilin."
+    ],
+    [
+     "Mengapa bau <i>Amortentia</i> bisa berbeda bagi setiap orang?",
+     "Karena baunya menyesuaikan hal-hal yang disukai masing-masing orang."
+    ],
+    [
+     "Apakah <i>Amortentia</i> dapat menciptakan cinta sejati?",
+     "Tidak; ramuan ini hanya menimbulkan ketergila-gilaan atau obsesi yang kuat."
+    ],
+    [
+     "Apa efek <i>Draught of Living Death</i>?",
+     "Membuat peminumnya tertidur sangat lelap hingga tampak seperti mati."
+    ],
+    [
+     "Dua bahan dasar apa yang menghasilkan <i>Draught of Living Death</i>?",
+     "Bubuk akar <i>asphodel</i> dan rendaman <i>wormwood</i>."
+    ],
+    [
+     "Selain <i>asphodel</i> dan <i>wormwood</i>, bahan apa lagi yang dipakai dalam <i>Draught of Living Death</i>?",
+     "Sari biji <i>Sopophorous</i> dan akar <i>valerian</i>."
     ]
-   ],
-   "prof": "Aesop Sharp (ex-Auror)",
-   "lokasi": "Library Annex / dekat Central Hall",
-   "toko": "<i>J. Pippin's Potions</i> (Parry Pippin)"
+   ]
   },
   {
    "id": "sejarah",
    "no": "VI",
    "name": "History of Magic",
    "en": "",
+   "fokus": "Sejarah dunia sihir, goblin, hukum & sekolah sihir",
+   "lokasi": "Bell Tower Wing",
+   "toko": "—",
    "kisi": [
     {
+     "h": "A. Hogwarts: Pendiri, Asrama & Sorting Hat"
+    },
+    {
      "ul": [
-      "<b>Pemberontakan Goblin:</b> Disebabkan diskriminasi dan larangan bagi Goblin membawa tongkat sihir. Pemberontakan <b>1612</b> berpusat di penginapan Hogsmeade; abad ke-18 dipimpin <i>Urg the Unclean</i>; era <b>1890-an</b> dipimpin <b>Ranrok</b> bersama penyihir gelap <b>Victor Rookwood</b> (keturunan jauh Charles Rookwood). <i>Lodgok</i> adalah Goblin pembuat logam yang membantu siswa.",
-      "<b>Benda & Pandangan Goblin:</b> <i>Goblin Silver</i> tidak pernah berkarat dan menyerap zat yang memperkuatnya (contoh: Pedang Gryffindor tempaan <i>Ragnuk the First</i>). Goblin percaya benda buatan mereka harus kembali ke pembuatnya setelah pembeli wafat.",
-      "<b>Tanggal & Tempat Penting: 1474</b> (<i>Gringotts Wizarding Bank</i> didirikan oleh Gringott), <b>1689/1692</b> (<i>International Statute of Wizarding Secrecy</i> — menyembunyikan dunia sihir dari Muggle), <b>1707</b> (Kementerian Sihir Inggris berdiri menggantikan <i>Wizards' Council</i>). Hogsmeade didirikan <i>Hengist of Woodcroft</i> (satu-satunya desa 100% penyihir di Inggris; memiliki pub <i>Three Broomsticks</i> milik Sirona Ryan dan <i>Hog's Head</i>).",
-      "<b>Hogwarts, Pendiri & Sekolah Lain:</b> 4 Pendiri (<i>Godric Gryffindor</i> [pemilik awal <i>Sorting Hat</i>], <i>Helga Hufflepuff, Rowena Ravenclaw, Salazar Slytherin</i> [pendiri <i>Chamber of Secrets</i> & <i>Scriptorium</i>]). Hantu Asrama: <i>Nearly Headless Nick</i> (G), <i>Fat Friar</i> (H), <i>Grey Lady / Helena Ravenclaw</i> (R), <i>Bloody Baron</i> (S). Sekolah sihir lain: <i>Beauxbatons</i> (Prancis), <i>Durmstrang</i> (Eropa Utara/Timur), dan <i>Uagadou</i> (Uganda, Afrika — asal Natsai Onai, mahir <i>wandless magic</i>).",
-      "<b>The Keepers & Era 1890-an:</b> 4 <i>Keepers</i> penjaga <i>Ancient Magic</i>: <i>Percival Rackham, Charles Rookwood, Niamh Fitzgerald, San Bakar</i> (menyembunyikan sihir kuno akibat penyimpangan <i>Isidora Morganach</i>). Kepala Sekolah 1890-an: <i>Phineas Nigellus Black</i> (melarang Quidditch sementara). Dua patung yang dicari bersama Profesor Binns: <i>Grimbald Weft</i> dan <i>Sir Affpuddle</i>."
+      "<b>Pendirian:</b> sekitar <b>abad ke-10</b>, oleh <i>Godric Gryffindor</i> (dari <i>moor</i>/padang liar), <i>Helga Hufflepuff</i> (lembah luas), <i>Rowena Ravenclaw</i> (<i>glen</i>/lembah sempit), dan <i>Salazar Slytherin</i> (<i>fen</i>/rawa). Letaknya di <b>Highlands, Skotlandia</b>; Muggle hanya melihat <b>reruntuhan</b> berpapan bahaya, dan tak bisa ber-<i>Apparate</i> di halamannya.",
+      "<b>Asrama:</b> Gryffindor (<b>keberanian</b>; singa; merah tua-emas), Hufflepuff (<b>kerja keras, kesetiaan, keadilan</b>; luak; kuning-hitam), Ravenclaw (<b>kecerdasan</b>; elang; biru-perunggu), Slytherin (<b>ambisi, kecerdikan</b>; ular; hijau-perak).",
+      "<b>Sorting Hat:</b> dulu <b>milik Godric Gryffindor</b>; para pendiri menanamkan kecerdasan ke dalamnya agar bisa memilah murid setelah mereka tiada. Konon <b>pedang Gryffindor</b> bisa muncul darinya bagi Gryffindor sejati yang membutuhkan.",
+      "<b>Perpecahan & <i>Chamber of Secrets</i>:</b> Slytherin hanya mau menerima murid <b>berdarah murni</b>, bertengkar dengan Gryffindor, lalu <b>meninggalkan sekolah</b>. Legendanya, ia membuat ruang rahasia yang hanya bisa dibuka <b>pewaris sejatinya</b> untuk melepas makhluk yang \"membersihkan\" sekolah dari murid tak layak. Ia seorang <i>Parselmouth</i> (bicara dengan ular).",
+      "<b>Semboyan:</b> <i>Draco Dormiens Nunquam Titillandus</i>, \"jangan pernah menggelitik naga yang sedang tidur\"."
+     ]
+    },
+    {
+     "h": "B. Goblin: Pemberontakan, Perak & Gringotts"
+    },
+    {
+     "ul": [
+      "<b>Akar konflik:</b> Klausul 3 <i>Code of Wand Use</i> melarang <b>makhluk non-manusia membawa atau memakai tongkat</b>, padahal goblin bisa bersihir tanpa tongkat. Larangan ini dan ketimpangan hak memicu <i>Goblin Rebellions</i> <b>abad ke-17–18</b>.",
+      "<b>Pemberontakan:</b> tahun <b>1612</b> bermarkas di sebuah <b>penginapan di Hogsmeade</b>; <i>Urg the Unclean</i> adalah tokoh pemberontakan <b>abad ke-18</b>.",
+      "<b>Kepemilikan & perak goblin:</b> pemilik sejati adalah <b>pembuat</b>; pembeli hanya \"menyewa\", jadi benda harus <b>kembali ke pembuatnya</b> setelah pembeli wafat (mewariskannya dianggap <b>mencuri</b>). Perak goblin <b>tak berkarat</b>, tak perlu dibersihkan, dan hanya <b>menyerap zat yang memperkuatnya</b>.",
+      "<b>Pedang Gryffindor:</b> perak goblin bertatah rubi tempaan raja goblin <i>Ragnuk the First</i>. Goblin menuduh Gryffindor mencurinya; penyihir menyebutnya dipesan dan dibayar.",
+      "<b>Gringotts:</b> didirikan goblin <b>Gringott</b> tahun <b>1474</b> di <i>Diagon Alley</i>, London. Koin dicetak goblin: <b>1 Galleon = 17 Sickle</b>, <b>1 Sickle = 29 Knut</b>. Bahasa goblin: <i>Gobbledegook</i>."
+     ]
+    },
+    {
+     "h": "C. Kerahasiaan, ICW & Kementerian Sihir"
+    },
+    {
+     "ul": [
+      "<b>Latar Statuta:</b> pembakaran penyihir oleh Muggle nyaris sia-sia berkat <i>Flame-Freezing Charm</i>, tetapi persekusi berabad-abad mendorong dunia sihir bersembunyi.",
+      "<b><i>International Statute of Wizarding Secrecy</i>:</b> ditandatangani <b>1689</b>, berlaku <b>1692</b>. Tiap pemerintahan sihir menjaga kerahasiaan di wilayahnya, termasuk menyembunyikan makhluk sihir (<b>Klausul 73</b>); yang lalai didisiplinkan <i>International Confederation of Wizards</i> (ICW), yang dipimpin <i>Supreme Mugwump</i>.",
+      "<b>Kementerian Sihir (1707):</b> menggantikan <i>Wizards' Council</i> (dipimpin seorang <i>Chief</i>); Menteri Sihir pertama <b>Ulick Gamp</b>.",
+      "<b>Hukum:</b> <i>Werewolf Code of Conduct</i> (<b>1637</b>). <i>Unforgivable Curses</i> (diklasifikasikan <b>1717</b>): <i>Avada Kedavra</i> (membunuh), <i>Crucio</i> (menyiksa), <i>Imperio</i> (mengendalikan); memakainya pada manusia diganjar <b>penjara seumur hidup di Azkaban</b>.",
+      "<b>Definisi 1811:</b> <i>being</i> ialah makhluk yang cukup cerdas memahami hukum dunia sihir dan ikut bertanggung jawab membentuknya. Makhluk dibagi <i>Beast</i>, <i>Being</i>, <i>Spirit</i>; centaur memilih tetap berstatus <i>beast</i>."
+     ]
+    },
+    {
+     "h": "D. Turnamen, Quidditch & Hogsmeade"
+    },
+    {
+     "ul": [
+      "<b><i>Triwizard Tournament</i>:</b> didirikan sekitar <b>1294</b> antara <b>Hogwarts, Beauxbatons, dan Durmstrang</b>; satu juara per sekolah, tiap <b>lima tahun</b>, tuan rumah bergilir. Dihentikan karena korban jiwa terus bertambah; terakhir <b>1792</b>, saat <i>cockatrice</i> mengamuk melukai ketiga kepala sekolah (juri).",
+      "<b>Quidditch & Snitch:</b> lahir di <i>Queerditch Marsh</i> (abad ke-11). Sejak <b>1269</b> burung <i>Golden Snidget</i> dilepas dalam pertandingan (hadiah 150 Galleon). Snidget nyaris punah lalu dilindungi <i>Wizards' Council</i>; <i>Bowman Wright</i> dari Godric's Hollow menciptakan <i>Golden Snitch</i>, tetap bernilai <b>150 poin</b>.",
+      "<b><i>Quidditch World Cup</i>:</b> digelar sejak <b>1473</b>, tiap empat tahun.",
+      "<b>Hogsmeade:</b> didirikan <i>Hengist of Woodcroft</i> (abad pertengahan) yang lari dari persekusi Muggle; konon <i>The Three Broomsticks</i> dulunya rumahnya. <b>Satu-satunya desa yang seluruhnya penyihir</b> di Inggris; pub <i>The Hog's Head</i> terkenal remang dan tertutup."
+     ]
+    },
+    {
+     "h": "E. Sekolah Sihir Dunia"
+    },
+    {
+     "ul": [
+      "<b>Eropa:</b> <i>Beauxbatons</i> (Prancis) dan <i>Durmstrang</i> (Eropa utara, letak pastinya dirahasiakan).",
+      "<b>Afrika:</b> <i>Uagadou</i> (<i>Mountains of the Moon</i>, Uganda), <b>sekolah sihir terbesar</b>; terkenal dengan sihir tanpa tongkat, Astronomi, Alkimia, dan transfigurasi diri.",
+      "<b>Amerika:</b> <i>Ilvermorny</i> (Gunung Greylock, Massachusetts) berdiri <b>abad ke-17</b>, asramanya <i>Horned Serpent, Wampus, Thunderbird, Pukwudgie</i>. <i>Castelobruxo</i> (hutan Amazon, Brasil) tampak seperti reruntuhan bagi Muggle; unggul dalam Herbologi dan Magizoologi.",
+      "<b>Asia:</b> <i>Mahoutokoro</i> di pulau vulkanik <i>Minami Iwo Jima</i>, Jepang; jubah muridnya membesar mengikuti tubuh dan berubah warna seiring prestasi."
      ]
     }
    ],
    "soal": [
     [
-     "Siapakah profesor pengajar <i>History of Magic</i> di era <i>Hogwarts Legacy</i>?",
-     "Profesor Cuthbert Binns."
+     "Kapan kira-kira sekolah sihir Hogwarts didirikan?",
+     "Sekitar abad ke-10, oleh empat penyihir terhebat pada masanya: Gryffindor, Hufflepuff, Ravenclaw, dan Slytherin."
     ],
     [
-     "Apa keunikan paling terkenal dari Profesor Binns?",
-     "Satu-satunya profesor hantu di Hogwarts (meninggal dalam tidur dan bangkit mengajar keesokan harinya)."
+     "Sebutkan keempat pendiri Hogwarts!",
+     "<i>Godric Gryffindor</i>, <i>Helga Hufflepuff</i>, <i>Rowena Ravenclaw</i>, dan <i>Salazar Slytherin</i>."
     ],
     [
-     "Di mana lokasi ruang kelas <i>History of Magic</i>?",
-     "Di lantai atas <i>Bell Tower Wing</i> dekat <i>Transfiguration Courtyard</i>."
+     "Menurut asal-usul para pendiri, Godric Gryffindor datang dari bentang alam apa?",
+     "Dari <i>moor</i>, yaitu padang liar; tiap pendiri dikenal dari bentang alam asalnya."
     ],
     [
-     "Bagaimana suasana khas di kelas Profesor Binns?",
-     "Sangat membosankan dan sunyi karena suaranya yang datar dan monoton."
+     "Pendiri Hogwarts mana yang berasal dari <i>fen</i> (rawa)?",
+     "<i>Salazar Slytherin</i>; Gryffindor dari <i>moor</i>, Hufflepuff dari lembah luas, Ravenclaw dari <i>glen</i>."
     ],
     [
-     "Pemberontakan besar apa yang menjadi latar konflik utama di era <i>Hogwarts Legacy</i>?",
-     "Pemberontakan Goblin (<i>Goblin Rebellions</i>), terutama loyalis Ranrok di tahun 1890-an."
+     "Dari mana asal Rowena Ravenclaw dan apa arti kata <i>glen</i>?",
+     "Dari <i>glen</i>, yaitu lembah sempit (berbeda dengan Hufflepuff yang berasal dari lembah luas)."
     ],
     [
-     "Siapakah pendiri desa Hogsmeade?",
-     "Hengist of Woodcroft."
+     "Di wilayah mana kastil Hogwarts berdiri?",
+     "Di Highlands, Skotlandia, tersembunyi dari pandangan Muggle."
     ],
     [
-     "Kapan desa Hogsmeade didirikan?",
-     "Abad pertengahan (sekitar abad ke-10/11)."
+     "Apa yang terlihat oleh Muggle saat memandang kastil Hogwarts?",
+     "Hanya reruntuhan dengan papan peringatan bahaya, sehingga mereka menjauh."
     ],
     [
-     "Sebutkan empat pendiri sekolah sihir Hogwarts!",
-     "Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw, dan Salazar Slytherin."
+     "Mengapa penyihir tidak bisa tiba-tiba muncul di halaman Hogwarts dengan <i>Apparate</i>?",
+     "Karena tak seorang pun bisa ber-<i>Apparate</i> di dalam halaman Hogwarts."
     ],
     [
-     "Ruang rahasia bawah tanah yang dibangun Salazar Slytherin disebut?",
-     "<i>Chamber of Secrets</i> (Kamar Rahasia)."
+     "Sifat apa yang paling dihargai asrama Gryffindor, dan apa lambang serta warnanya?",
+     "Keberanian; lambangnya singa dengan warna merah tua dan emas."
     ],
     [
-     "Siapa empat <i>Keepers</i> yang menjaga rahasia <i>Ancient Magic</i>?",
-     "Percival Rackham, Charles Rookwood, Niamh Fitzgerald, dan San Bakar."
+     "Nilai-nilai apa yang dijunjung asrama Hufflepuff?",
+     "Kerja keras, kesetiaan, dan keadilan; Helga Hufflepuff memilih murid dengan sifat itu."
     ],
     [
-     "Apa penyebab utama rangkaian Pemberontakan Goblin dalam sejarah?",
-     "Diskriminasi hak dan larangan Kementerian Sihir bagi Goblin untuk membawa/menggunakan tongkat sihir."
+     "Apa hewan lambang dan warna asrama Hufflepuff?",
+     "Luak (<i>badger</i>), dengan warna kuning dan hitam."
     ],
     [
-     "Di mana pusat markas pemberontakan Goblin tahun 1612 terjadi?",
-     "Di sebuah penginapan di Hogsmeade."
+     "Apa lambang, warna, dan nilai utama asrama Ravenclaw?",
+     "Lambangnya elang, warnanya biru dan perunggu, dan nilai utamanya kecerdasan."
     ],
     [
-     "Siapa pemimpin pemberontakan Goblin di era 1890-an?",
-     "Ranrok."
-    ],
-    [
-     "Apa tujuan utama Ranrok mencari <i>Ancient Magic</i>?",
-     "Menghancurkan dominasi penyihir dan membalas penindasan terhadap kaum Goblin."
-    ],
-    [
-     "Siapa Goblin pembuat logam yang menentang kekerasan Ranrok dan membantu siswa?",
-     "Lodgok."
-    ],
-    [
-     "Siapa Raja Goblin legendaris yang menempa Pedang Godric Gryffindor?",
-     "Ragnuk the First."
-    ],
-    [
-     "Apa perbedaan pandangan kepemilikan benda antara Goblin dan Penyihir?",
-     "Penyihir menganggap milik pembeli selamanya; Goblin menganggap pembuat asli adalah pemilik sejati setelah pembeli wafat."
-    ],
-    [
-     "Pada tahun berapa <i>International Statute of Wizarding Secrecy</i> disahkan dan diberlakukan penuh?",
-     "Disahkan 1689, diberlakukan penuh 1692."
-    ],
-    [
-     "Apa tujuan utama <i>International Statute of Wizarding Secrecy</i>?",
-     "Menyembunyikan dunia sihir dari masyarakat Muggle demi mencegah perburuan dan perang terbuka."
-    ],
-    [
-     "Siapa Kepala Sekolah Hogwarts di era <i>Hogwarts Legacy</i> (1890-an)?",
-     "Phineas Nigellus Black."
-    ],
-    [
-     "Dua tokoh/patung apa yang dicari bersama Profesor Binns saat kelas <i>History of Magic</i>?",
-     "<i>Grimbald Weft</i> dan <i>Sir Affpuddle</i>."
-    ],
-    [
-     "Siapa salah satu pemimpin pemberontakan Goblin terkenal abad ke-18?",
-     "Urg the Unclean."
-    ],
-    [
-     "Mengapa <i>The Keepers</i> menyembunyikan pengetahuan <i>Ancient Magic</i>?",
-     "Karena kekuatannya terlalu berbahaya jika disalahgunakan (seperti kasus Isidora Morganach)."
-    ],
-    [
-     "Siapa murid Percival Rackham yang akhirnya menyimpang karena obsesi menyerap rasa sakit manusia?",
-     "Isidora Morganach."
-    ],
-    [
-     "Apa nama ruang tulis tersembunyi milik Salazar Slytherin di bawah Hogwarts?",
-     "<i>Scriptorium</i>."
-    ],
-    [
-     "Sebutkan keempat hantu pelindung asrama Hogwarts!",
-     "<i>Nearly Headless Nick</i> (Gryffindor), <i>Fat Friar</i> (Hufflepuff), <i>Grey Lady</i> (Ravenclaw), <i>Bloody Baron</i> (Slytherin)."
-    ],
-    [
-     "Apa keistimewaan <i>Goblin Silver</i> (Perak Goblin)?",
-     "Tidak pernah berkarat dan hanya menyerap substansi yang membuatnya makin kuat."
-    ],
-    [
-     "Tahun berapa Kementerian Sihir Inggris resmi didirikan menggantikan <i>Wizards' Council</i>?",
-     "Tahun 1707."
-    ],
-    [
-     "Apa manfaat mempelajari <i>History of Magic</i> dalam dunia RP?",
-     "Memahami hukum Kementerian, mencegah konflik masa lalu terulang, dan mengenal sejarah artefak."
-    ],
-    [
-     "Mengapa Profesor Binns mengajar secara kaku dan monoton?",
-     "Sebagai hantu yang terikat rutinitas, ia menganggap fakta dan tanggal adalah fondasi mutlak sejarah."
-    ],
-    [
-     "Apa nama bank terbesar dunia sihir di London yang dijalankan sepenuhnya oleh Goblin?",
-     "<i>Gringotts Wizarding Bank</i>."
-    ],
-    [
-     "Siapa pendiri <i>Gringotts Wizarding Bank</i> pada tahun 1474?",
-     "Gringott."
-    ],
-    [
-     "Di era mana <i>Hogwarts Legacy</i> mengambil latar waktu utama?",
-     "Akhir abad ke-19 (sekitar tahun 1890–1891)."
-    ],
-    [
-     "Apakah desa Hogsmeade merupakan satu-satunya desa di Inggris yang 100% dihuni penyihir?",
-     "Ya."
-    ],
-    [
-     "Apa nama sekolah sihir besar lainnya di Eropa yang dikenal sejarah bersama Hogwarts?",
-     "Beauxbatons (Prancis) dan Durmstrang (Eropa Utara/Timur)."
-    ],
-    [
-     "Dari sekolah sihir mana karakter <i>Natsai Onai</i> berasal sebelum pindah ke Hogwarts?",
-     "Uagadou (di Uganda, Afrika)."
-    ],
-    [
-     "Apa keunikan gaya sihir di Uagadou dibandingkan Hogwarts?",
-     "Penyihirnya sangat mahir merapal mantra tanpa tongkat (<i>wandless magic</i>)."
-    ],
-    [
-     "Apa nama asli dari <i>Grey Lady</i> (hantu Ravenclaw)?",
-     "Helena Ravenclaw (putri Rowena Ravenclaw)."
-    ],
-    [
-     "Apa nama asli dari <i>Nearly Headless Nick</i> (hantu Gryffindor)?",
-     "Sir Nicholas de Mimsy-Porpington."
-    ],
-    [
-     "Apa penyebab perseteruan awal antara Salazar Slytherin dengan tiga pendiri Hogwarts lainnya?",
-     "Salazar hanya ingin menerima penyihir berdarah murni (<i>pure-blood</i>), sementara pendiri lain menolak diskriminasi itu."
-    ],
-    [
-     "Apa nama topi sihir yang menentukan asrama siswa tahun pertama di Hogwarts?",
-     "<i>Sorting Hat</i> (Topi Seleksi)."
+     "Sifat apa yang dihargai Slytherin, dan apa lambang serta warnanya?",
+     "Ambisi dan kecerdikan; lambangnya ular, warnanya hijau dan perak."
     ],
     [
      "Milik pendiri siapakah <i>Sorting Hat</i> pada awalnya?",
-     "Godric Gryffindor."
+     "Milik <i>Godric Gryffindor</i>, sebelum para pendiri menanamkan kecerdasan ke dalamnya."
     ],
     [
-     "Apa nama semboyan resmi sekolah sihir Hogwarts?",
-     "<i>Draco Dormiens Nunquam Titillandus</i> (\"Jangan pernah menggelitik naga yang sedang tidur\")."
+     "Bagaimana <i>Sorting Hat</i> bisa terus memilah murid walau para pendiri sudah tiada?",
+     "Para pendiri menanamkan kecerdasan ke dalam topi itu agar ia bisa memilah murid sendiri."
     ],
     [
-     "Apakah siswa di Hogwarts pada era 1890-an sudah mengenal pertandingan Quidditch?",
-     "Ya, namun pada tahun ajaran 1890-an Quidditch dilarang sementara oleh Kepala Sekolah Phineas Nigellus Black karena alasan cedera."
+     "Benda apa yang konon dapat muncul dari <i>Sorting Hat</i> bagi Gryffindor sejati yang membutuhkannya?",
+     "Pedang Gryffindor, yang ditempa dari perak goblin bertatah rubi."
     ],
     [
-     "Apa nama kereta uap yang membawa siswa dari London ke Hogsmeade?",
-     "<i>Hogwarts Express</i> (mulai digunakan di abad ke-19 untuk menjaga kerahasiaan dari Muggle)."
+     "Murid seperti apa yang hanya ingin diterima Salazar Slytherin di Hogwarts?",
+     "Hanya murid berdarah murni; ia tidak ingin menerima murid kelahiran Muggle."
     ],
     [
-     "Siapa menteri sihir atau pendiri hukum yang berperan besar mempopulerkan perlindungan satwa gaib?",
-     "<i>Elfrida Clagg</i> (kepala <i>Wizards' Council</i> abad ke-17) dan kemudian <i>Department for the Regulation and Control of Magical Creatures</i>."
+     "Apa akibat pertengkaran Slytherin dengan Gryffindor soal penerimaan murid?",
+     "Slytherin akhirnya meninggalkan sekolah yang ikut ia dirikan."
     ],
     [
-     "Apa nama pub terkenal di Hogsmeade yang dikelola Sirona Ryan pada tahun 1890-an?",
-     "<i>The Three Broomsticks</i>."
+     "Menurut legenda, siapa yang dapat membuka <i>Chamber of Secrets</i>?",
+     "Hanya pewaris sejati Salazar Slytherin yang konon bisa membukanya."
     ],
     [
-     "Apa nama pub lain yang lebih gelap dan tertutup di Hogsmeade?",
-     "<i>Hog's Head</i>."
+     "Untuk apa <i>Chamber of Secrets</i> dibuat menurut legenda?",
+     "Untuk melepas makhluk yang \"membersihkan\" sekolah dari murid yang dianggap tak layak."
     ],
     [
-     "Siapakah tokoh penyihir jahat era 1890-an yang bersekutu dengan Ranrok?",
-     "Victor Rookwood."
+     "Apa arti <i>Parselmouth</i>, dan pendiri mana yang memiliki kemampuan itu?",
+     "Orang yang bisa bicara dengan ular; Salazar Slytherin adalah seorang <i>Parselmouth</i>."
     ],
     [
-     "Apa hubungan darah antara Victor Rookwood dengan <i>The Keeper</i> Charles Rookwood?",
-     "Victor Rookwood adalah keturunan jauh dari Charles Rookwood."
+     "Apa semboyan Hogwarts dan artinya?",
+     "<i>Draco Dormiens Nunquam Titillandus</i>: jangan pernah menggelitik naga yang sedang tidur."
+    ],
+    [
+     "Apa isi Klausul 3 <i>Code of Wand Use</i>?",
+     "Makhluk non-manusia dilarang membawa atau memakai tongkat sihir."
+    ],
+    [
+     "Apakah goblin memerlukan tongkat untuk bersihir?",
+     "Tidak, goblin mampu bersihir tanpa tongkat, meski mereka tetap dilarang membawanya."
+    ],
+    [
+     "Apa yang memicu rentetan <i>Goblin Rebellions</i>?",
+     "Larangan membawa tongkat bagi makhluk non-manusia dan ketimpangan hak antara goblin dan penyihir."
+    ],
+    [
+     "Pada abad berapa <i>Goblin Rebellions</i> terjadi?",
+     "Pada abad ke-17 hingga abad ke-18, termasuk pemberontakan tahun 1612."
+    ],
+    [
+     "Di mana markas pemberontakan goblin tahun 1612?",
+     "Di sebuah penginapan di desa Hogsmeade, satu-satunya desa penyihir di Inggris."
+    ],
+    [
+     "Siapakah <i>Urg the Unclean</i>?",
+     "Salah satu tokoh pemberontakan goblin pada abad ke-18."
+    ],
+    [
+     "Menurut pandangan goblin, siapa pemilik sejati sebuah benda buatan goblin?",
+     "Goblin pembuatnya; pembeli hanya dianggap \"menyewa\"."
+    ],
+    [
+     "Apa yang harus terjadi pada benda buatan goblin setelah pembelinya wafat, menurut goblin?",
+     "Benda itu harus kembali kepada goblin pembuatnya."
+    ],
+    [
+     "Bagaimana goblin memandang penyihir yang mewariskan benda buatan goblin kepada ahli warisnya?",
+     "Goblin menganggapnya sebagai pencurian, karena benda itu seharusnya kembali ke pembuatnya."
+    ],
+    [
+     "Sebutkan dua sifat perak goblin terkait karat dan kebersihan!",
+     "Perak goblin tidak berkarat dan tidak perlu dibersihkan."
+    ],
+    [
+     "Zat seperti apa yang mau diserap oleh perak goblin?",
+     "Hanya zat yang membuatnya semakin kuat; perak goblin juga tak perlu dibersihkan."
+    ],
+    [
+     "Siapa penempa pedang Gryffindor?",
+     "Raja goblin <i>Ragnuk the First</i>, dari perak goblin bertatah rubi."
+    ],
+    [
+     "Terbuat dari apa pedang Gryffindor?",
+     "Dari perak goblin yang tak berkarat, bertatahkan batu rubi."
+    ],
+    [
+     "Apa perbedaan klaim goblin dan penyihir atas pedang Gryffindor?",
+     "Goblin menuduh Gryffindor mencurinya, sedangkan penyihir menyebut pedang itu dipesan dan dibayar."
+    ],
+    [
+     "Kapan <i>Gringotts Wizarding Bank</i> didirikan, dan oleh siapa?",
+     "Tahun 1474, oleh goblin bernama Gringott; bank ini dijalankan para goblin."
+    ],
+    [
+     "Di mana letak bank <i>Gringotts</i>?",
+     "Di <i>Diagon Alley</i>, London; didirikan goblin Gringott pada 1474."
+    ],
+    [
+     "Berapa Sickle dalam satu Galleon?",
+     "Satu Galleon bernilai 17 Sickle; koin-koin ini dicetak oleh goblin."
+    ],
+    [
+     "Berapa Knut dalam satu Sickle?",
+     "Satu Sickle bernilai 29 Knut, satuan koin terkecil."
+    ],
+    [
+     "Apa nama bahasa kaum goblin?",
+     "<i>Gobbledegook</i>, bahasa yang dipakai goblin di antara sesamanya."
+    ],
+    [
+     "Berapa Knut dalam satu Galleon?",
+     "493 Knut, karena 1 Galleon = 17 Sickle dan 1 Sickle = 29 Knut."
+    ],
+    [
+     "Mantra apa yang membuat pembakaran penyihir oleh Muggle nyaris sia-sia?",
+     "<i>Flame-Freezing Charm</i>, sehingga api tak mampu mencelakai penyihir yang dibakar."
+    ],
+    [
+     "Jika pembakaran nyaris sia-sia, apa yang akhirnya mendorong dunia sihir bersembunyi?",
+     "Persekusi oleh Muggle yang berlangsung berabad-abad."
+    ],
+    [
+     "Kapan <i>International Statute of Wizarding Secrecy</i> ditandatangani dan kapan mulai berlaku?",
+     "Ditandatangani tahun 1689 dan mulai berlaku tahun 1692."
+    ],
+    [
+     "Siapa yang bertanggung jawab menjaga kerahasiaan sihir di suatu negara menurut Statuta?",
+     "Pemerintahan sihir negara itu sendiri, di wilayahnya masing-masing."
+    ],
+    [
+     "Apa isi Klausul 73 Statuta Kerahasiaan?",
+     "Tiap pemerintahan sihir wajib menyembunyikan makhluk sihir di wilayahnya."
+    ],
+    [
+     "Badan apa yang mendisiplinkan negara yang lalai menjaga kerahasiaan?",
+     "<i>International Confederation of Wizards</i> (ICW), badan antarbangsa penyihir."
+    ],
+    [
+     "Apa gelar pemimpin <i>International Confederation of Wizards</i>?",
+     "<i>Supreme Mugwump</i>; ICW berwenang mendisiplinkan negara yang lalai menjaga kerahasiaan."
+    ],
+    [
+     "Kapan Kementerian Sihir Inggris berdiri?",
+     "Tahun 1707, menggantikan <i>Wizards' Council</i>."
+    ],
+    [
+     "Badan apa yang digantikan Kementerian Sihir pada 1707?",
+     "<i>Wizards' Council</i>, dewan lama yang dipimpin seorang <i>Chief</i>."
+    ],
+    [
+     "Siapa Menteri Sihir pertama?",
+     "Ulick Gamp, saat Kementerian berdiri tahun 1707."
+    ],
+    [
+     "Pada tahun berapa <i>Werewolf Code of Conduct</i> dibuat?",
+     "Tahun 1637, lebih dari setengah abad sebelum Statuta Kerahasiaan berlaku."
+    ],
+    [
+     "Kapan ketiga <i>Unforgivable Curses</i> diklasifikasikan?",
+     "Tahun 1717, sepuluh tahun setelah Kementerian Sihir berdiri."
+    ],
+    [
+     "Sebutkan ketiga <i>Unforgivable Curses</i>!",
+     "<i>Avada Kedavra</i>, <i>Crucio</i>, dan <i>Imperio</i>."
+    ],
+    [
+     "Apa efek kutukan <i>Avada Kedavra</i>?",
+     "Membunuh sasarannya; inilah salah satu dari tiga <i>Unforgivable Curses</i>."
+    ],
+    [
+     "Kutukan tak termaafkan mana yang dipakai untuk menyiksa?",
+     "<i>Crucio</i>, salah satu dari tiga <i>Unforgivable Curses</i>."
+    ],
+    [
+     "Apa efek kutukan <i>Imperio</i>?",
+     "Mengendalikan orang yang terkena sehingga ia menuruti kehendak perapal."
+    ],
+    [
+     "Apa hukuman bagi penyihir yang memakai <i>Unforgivable Curse</i> pada manusia?",
+     "Penjara seumur hidup di Azkaban, baik untuk <i>Avada Kedavra</i>, <i>Crucio</i>, maupun <i>Imperio</i>."
+    ],
+    [
+     "Kapan definisi resmi <i>being</i> ditetapkan?",
+     "Tahun 1811, sekaligus membagi makhluk menjadi <i>Beast</i>, <i>Being</i>, dan <i>Spirit</i>."
+    ],
+    [
+     "Menurut definisi 1811, apa yang dimaksud dengan <i>being</i>?",
+     "Makhluk yang cukup cerdas memahami hukum dunia sihir dan ikut bertanggung jawab membentuknya."
+    ],
+    [
+     "Ke dalam tiga golongan apa makhluk sihir dibagi sejak 1811?",
+     "<i>Beast</i>, <i>Being</i>, dan <i>Spirit</i>."
+    ],
+    [
+     "Status apa yang dipilih kaum centaur setelah definisi 1811?",
+     "Mereka menolak status <i>being</i> dan memilih tetap berstatus <i>beast</i>."
+    ],
+    [
+     "Kapan <i>Triwizard Tournament</i> didirikan?",
+     "Sekitar tahun 1294, sebagai kompetisi persahabatan antara tiga sekolah sihir."
+    ],
+    [
+     "Tiga sekolah mana yang bertanding dalam <i>Triwizard Tournament</i>?",
+     "Hogwarts, Beauxbatons (Prancis), dan Durmstrang (Eropa utara)."
+    ],
+    [
+     "Berapa juara yang mewakili tiap sekolah dalam Triwizard?",
+     "Satu juara per sekolah, sehingga ada tiga juara tiap turnamen."
+    ],
+    [
+     "Seberapa sering Triwizard digelar dan bagaimana tuan rumahnya ditentukan?",
+     "Tiap lima tahun, dengan tuan rumah bergilir di antara ketiga sekolah."
+    ],
+    [
+     "Mengapa <i>Triwizard Tournament</i> dihentikan?",
+     "Karena korban jiwa terus bertambah; turnamen terakhir digelar tahun 1792."
+    ],
+    [
+     "Apa yang terjadi pada Triwizard tahun 1792?",
+     "Seekor <i>cockatrice</i> mengamuk dan melukai ketiga kepala sekolah yang menjadi juri."
+    ],
+    [
+     "Di mana dan kapan Quidditch lahir?",
+     "Di <i>Queerditch Marsh</i>, pada abad ke-11."
+    ],
+    [
+     "Burung apa yang mulai dilepas dalam pertandingan Quidditch sejak 1269?",
+     "<i>Golden Snidget</i>, dengan hadiah 150 Galleon bagi penangkapnya."
+    ],
+    [
+     "Mengapa <i>Golden Snidget</i> tidak lagi dipakai dalam Quidditch?",
+     "Karena nyaris punah, lalu dilindungi oleh <i>Wizards' Council</i>."
+    ],
+    [
+     "Siapa pencipta <i>Golden Snitch</i>, dan dari desa mana ia berasal?",
+     "<i>Bowman Wright</i> dari Godric's Hollow, sebagai pengganti Snidget yang dilindungi."
+    ],
+    [
+     "Mengapa menangkap <i>Golden Snitch</i> bernilai 150 poin?",
+     "Untuk meneruskan nilai 150 Galleon yang dulu dihadiahkan bagi penangkap <i>Golden Snidget</i>."
+    ],
+    [
+     "Sejak tahun berapa <i>Quidditch World Cup</i> digelar, dan seberapa sering?",
+     "Sejak 1473, tiap empat tahun sekali."
+    ],
+    [
+     "Siapa pendiri desa Hogsmeade?",
+     "<i>Hengist of Woodcroft</i>, penyihir abad pertengahan yang lari dari persekusi Muggle."
+    ],
+    [
+     "Mengapa Hengist of Woodcroft mendirikan Hogsmeade?",
+     "Ia melarikan diri dari persekusi Muggle dan membangun permukiman khusus penyihir."
+    ],
+    [
+     "Apa keistimewaan Hogsmeade dibanding desa lain di Inggris?",
+     "Hogsmeade satu-satunya desa di Inggris yang seluruh penduduknya penyihir."
+    ],
+    [
+     "Bangunan Hogsmeade mana yang konon dulunya rumah Hengist of Woodcroft?",
+     "<i>The Three Broomsticks</i>, menurut cerita turun-temurun."
+    ],
+    [
+     "Pub Hogsmeade mana yang terkenal remang dan tertutup?",
+     "<i>The Hog's Head</i>, berbeda dengan <i>The Three Broomsticks</i> yang konon bekas rumah Hengist."
+    ],
+    [
+     "Di negara mana sekolah sihir Beauxbatons berada?",
+     "Di Prancis; Beauxbatons adalah salah satu peserta <i>Triwizard Tournament</i>."
+    ],
+    [
+     "Apa yang diketahui tentang letak Durmstrang?",
+     "Di Eropa utara, tetapi letak pastinya dirahasiakan."
+    ],
+    [
+     "Sekolah sihir mana yang terbesar di dunia, dan di mana letaknya?",
+     "<i>Uagadou</i>, di <i>Mountains of the Moon</i>, Uganda."
+    ],
+    [
+     "Bidang apa saja yang membuat Uagadou terkenal?",
+     "Sihir tanpa tongkat, Astronomi, Alkimia, dan transfigurasi diri."
+    ],
+    [
+     "Di mana Ilvermorny berada dan kapan didirikan?",
+     "Di Gunung Greylock, Massachusetts; berdiri abad ke-17."
+    ],
+    [
+     "Sebutkan empat asrama Ilvermorny!",
+     "<i>Horned Serpent</i>, <i>Wampus</i>, <i>Thunderbird</i>, dan <i>Pukwudgie</i>."
+    ],
+    [
+     "Di mana Castelobruxo berada, dan seperti apa sekolah itu terlihat bagi Muggle?",
+     "Di hutan Amazon, Brasil; bagi Muggle sekolah itu tampak seperti reruntuhan."
+    ],
+    [
+     "Dalam bidang apa Castelobruxo unggul?",
+     "Herbologi dan Magizoologi; sekolah ini berada di hutan Amazon, Brasil."
+    ],
+    [
+     "Di mana Mahoutokoro berada?",
+     "Di pulau vulkanik <i>Minami Iwo Jima</i>, Jepang."
+    ],
+    [
+     "Apa keunikan jubah murid Mahoutokoro?",
+     "Jubahnya membesar mengikuti tubuh murid dan berubah warna seiring prestasinya."
     ]
+   ]
+  },
+  {
+   "id": "astronomi",
+   "no": "VII",
+   "name": "Astronomi",
+   "en": "Astronomy",
+   "fokus": "Benda langit, rasi bintang & pengamatan malam",
+   "lokasi": "Astronomy Tower, Astronomy Wing (malam hari)",
+   "toko": "—",
+   "kisi": [
+    {
+     "h": "A. Kelas & Alat Pengamatan"
+    },
+    {
+     "ul": [
+      "<b>Kelas di Hogwarts:</b> <b>malam hari</b> di puncak <i>Astronomy Tower</i>, menara tertinggi kastil; <b>teleskop</b> wajib sejak tahun pertama. Pelajaran inti sampai <b>O.W.L.</b>: ujian <b>teori tertulis</b> + <b>praktik malam</b> memetakan langit.",
+      "<b>Bukan ramalan:</b> membaca nasib dari bintang termasuk <i>Divination</i>, keahlian para <b>centaur</b> yang membaca gerak planet.",
+      "<b>Teleskop:</b> <b>refraktor</b> berlensa (Galileo, <b>1609</b>); <b>reflektor</b> bercermin (Newton, <b>1668</b>), tanpa pinggiran warna. Refraktor terbesar: <b>Yerkes</b>, lensa 40 inci (1897). Pelat foto merekam bintang yang terlalu redup bagi mata; sejak <b>1887</b> <i>Carte du Ciel</i> memotret seluruh langit."
+     ]
+    },
+    {
+     "h": "B. Matahari, Bumi & Bulan"
+    },
+    {
+     "ul": [
+      "<b>Matahari:</b> <b>bintang</b> pusat tata surya, ±<b>150 juta km</b> jauhnya (cahayanya ±<b>8 menit</b>), diukur ulang lewat <b>transit Venus</b> 1874 dan 1882.",
+      "<b>Gerak Bumi:</b> <b>rotasi</b> ±24 jam → siang-malam; <b>revolusi</b> ±365¼ hari → setahun (sisa ¼ hari → <b>tahun kabisat</b>). <b>Musim</b> akibat sumbu miring ±<b>23,5°</b>, bukan jarak (Bumi terdekat ke Matahari awal Januari). Solstis ±21 Juni/Desember; ekuinoks (siang = malam) ±21 Maret/23 September.",
+      "<b>Bulan:</b> memantulkan cahaya Matahari. Fase <b>baru → sabit → paruh → cembung → purnama</b> (±<b>29,5 hari</b>). Selalu menghadap <b>sisi yang sama</b> (rotasi = revolusi). <b>Manusia serigala</b> berubah wujud saat purnama.",
+      "<b>Gerhana & pasang:</b> gerhana Matahari saat bulan baru (Bulan di antara Matahari dan Bumi; saat total tampak <i>korona</i>); gerhana Bulan saat purnama (Bumi di tengah; Bulan kemerahan). Tak tiap bulan karena orbit Bulan miring ±5°. <b>Pasang surut</b> terutama oleh gravitasi Bulan: <b>pasang purnama</b> (tertinggi) saat bulan baru/purnama, <b>pasang perbani</b> (terendah) saat paruh."
+     ]
+    },
+    {
+     "h": "C. Planet & Penemuannya"
+    },
+    {
+     "ul": [
+      "<b>Delapan planet:</b> <b>Merkurius, Venus, Bumi, Mars</b> (kebumian, berbatu), <b>sabuk asteroid</b>, lalu <b>Jupiter, Saturnus, Uranus, Neptunus</b> (raksasa).",
+      "<b>Penemuan:</b> <b>Uranus</b>, William Herschel (<b>1781</b>), planet pertama yang ditemukan dengan teleskop. <b>Neptunus</b> (<b>1846</b>) diramalkan lewat hitungan gangguan orbit Uranus (Le Verrier, Adams), lalu dilihat Galle di Berlin.",
+      "<b>Kanal Mars:</b> Schiaparelli (1877) menggambar garis <i>canali</i>; Lowell (1890-an) yakin itu saluran buatan, banyak astronom ragu."
+     ]
+    },
+    {
+     "table": [
+      [
+       "<b>Planet</b>",
+       "<b>Ciri & hasil pengamatan</b>"
+      ],
+      [
+       "<b>Merkurius</b>",
+       "terkecil, terdekat; setahun 88 hari"
+      ],
+      [
+       "<b>Venus</b>",
+       "paling terang, \"Bintang Fajar/Senja\"; berawan tebal; fasenya dilihat Galileo (1610)"
+      ],
+      [
+       "<b>Mars</b>",
+       "\"Planet Merah\"; tudung es kutub; <i>Phobos</i> & <i>Deimos</i> (Asaph Hall, 1877)"
+      ],
+      [
+       "<b>Jupiter</b>",
+       "terbesar, rotasi ±10 jam; bulan <i>Io, Europa, Ganymede, Callisto</i> (Galileo, 1610), <i>Amalthea</i> (Barnard, 1892); <b>Bintik Merah Besar</b> mencolok sejak 1878"
+      ],
+      [
+       "<b>Saturnus</b>",
+       "cincin dari partikel kecil tak terhitung (Maxwell); <i>Titan</i> (Huygens, 1655)"
+      ],
+      [
+       "<b>Uranus</b>",
+       "bulan <i>Titania, Oberon, Ariel, Umbriel</i>"
+      ],
+      [
+       "<b>Neptunus</b>",
+       "terjauh; bulan <i>Triton</i> (1846)"
+      ]
+     ]
+    },
+    {
+     "h": "D. Asteroid, Komet & Meteor"
+    },
+    {
+     "ul": [
+      "<b>Asteroid:</b> planet kecil di <b>sabuk asteroid</b> (Mars–Jupiter). Pertama: <b>Ceres</b> (Piazzi, <b>1 Januari 1801</b>), lalu Pallas, Juno, Vesta.",
+      "<b>Komet:</b> <i>kepala</i> (koma) bercahaya dan <i>ekor</i> yang tumbuh saat mendekati Matahari dan <b>selalu menjauhinya</b>. Ramalan Halley (kembali 1758) terbukti: <b>Komet Halley</b>, ±<b>76 tahun</b>, terlihat 1835, kembali <b>1910</b>.",
+      "<b>Meteor:</b> <i>meteoroid</i> = batu angkasa; <i>meteor</i> (\"bintang jatuh\") = jejaknya yang terbakar di udara; <i>meteorit</i> = sisanya di tanah (<b>batu</b> atau <b>besi</b>). <b>Hujan meteor</b>: Bumi melewati jejak debu komet; meteor seolah memancar dari satu titik (<i>radian</i>): <i>Perseid</i> (Agustus), <i>Leonid</i> (November)."
+     ]
+    },
+    {
+     "h": "E. Bintang, Rasi & Nebula"
+    },
+    {
+     "ul": [
+      "<b>Bintang:</b> bola gas pijar bercahaya sendiri (planet hanya memantulkan). <b>Warna = suhu</b>: putih-kebiruan terpanas, kuning (Matahari) sedang, merah lebih dingin. <b>Magnitudo</b>: makin kecil makin terang.",
+      "<b>Jarak:</b> <b>paralaks</b> = pergeseran kecil posisi bintang saat Bumi di sisi berlawanan orbitnya; pertama diukur <b>Bessel</b> (<b>61 Cygni</b>, 1838). Terdekat yang dikenal: <b>Alpha Centauri</b> (1839), lebih dari 4 tahun cahaya. <b>Tahun cahaya</b> = jarak tempuh cahaya setahun (±9,46 triliun km).",
+      "<b>Spektrum & nebula:</b> prisma mengurai cahaya jadi spektrum bergaris (<b>garis Fraunhofer</b>), tiap garis menandai unsur kimia; <b>helium</b> ditemukan di Matahari (1868) sebelum di Bumi (1895). <b>Bima Sakti</b> = bintang tak terhitung (Galileo). Sebagian <i>nebula</i> berupa <b>gas</b> (Orion); sifat <b>nebula spiral</b> seperti Andromeda belum diketahui.",
+      "<b>Rasi:</b> <b>48 rasi klasik</b> Ptolemeus + rasi selatan dari pelaut Belanda dan Lacaille. <b>Zodiak</b> = 12 rasi di <b>ekliptika</b> (lintasan tahunan Matahari), Aries–Pisces. Dua bintang ujung <i>Big Dipper</i> menunjuk <i>Polaris</i>; tinggi Polaris = <b>lintang</b> pengamat. Akibat <b>presesi</b> (±26.000 tahun) bintang kutub berganti; kelak <i>Vega</i>."
+     ]
+    },
+    {
+     "table": [
+      [
+       "<b>Rasi</b>",
+       "<b>Arti</b>",
+       "<b>Bintang / ciri</b>"
+      ],
+      [
+       "<b>Ursa Major</b>",
+       "Beruang Besar",
+       "<i>Big Dipper</i>, yang tak pernah terbenam di Skotlandia"
+      ],
+      [
+       "<b>Ursa Minor</b>",
+       "Beruang Kecil",
+       "<i>Polaris</i> di ujung ekor"
+      ],
+      [
+       "<b>Cassiopeia</b>",
+       "Ratu",
+       "bentuk huruf W/M"
+      ],
+      [
+       "<b>Orion</b>",
+       "Pemburu",
+       "sabuk 3 bintang; <i>Betelgeuse</i> merah, <i>Rigel</i> biru"
+      ],
+      [
+       "<b>Canis Major</b>",
+       "Anjing Besar",
+       "<i>Sirius</i>, bintang paling terang"
+      ],
+      [
+       "<b>Taurus</b>",
+       "Banteng",
+       "<i>Aldebaran</i>; <i>Pleiades</i> (Bintang Tujuh)"
+      ],
+      [
+       "<b>Leo</b>",
+       "Singa",
+       "lambang Gryffindor"
+      ],
+      [
+       "<b>Scorpius</b>",
+       "Kalajengking",
+       "<i>Antares</i> merah"
+      ],
+      [
+       "<b>Cygnus</b>",
+       "Angsa",
+       "<i>Deneb</i>; \"Salib Utara\""
+      ],
+      [
+       "<b>Crux</b>",
+       "Salib Selatan",
+       "penunjuk selatan; tak terlihat dari Britania"
+      ]
+     ]
+    }
    ],
-   "prof": "Cuthbert Binns (Hantu)",
-   "lokasi": "Bell Tower Wing",
-   "toko": "— (fokus arsip sejarah & monumen kastil)"
+   "soal": [
+    [
+     "Kapan dan di mana kelas Astronomi di Hogwarts diadakan?",
+     "Pada <b>malam hari</b> di puncak <i>Astronomy Tower</i>, menara tertinggi kastil."
+    ],
+    [
+     "Alat pengamatan apa yang wajib dimiliki murid Astronomi sejak tahun pertama?",
+     "Sebuah <b>teleskop</b>; alat ini wajib dibawa sejak tahun pertama."
+    ],
+    [
+     "Sampai jenjang apa Astronomi menjadi pelajaran inti, dan apa saja bagian ujiannya?",
+     "Sampai <b>O.W.L.</b>; ujiannya terdiri atas <b>teori tertulis</b> dan <b>praktik malam</b> memetakan langit."
+    ],
+    [
+     "Seorang murid ingin membaca nasibnya dari bintang. Apakah itu termasuk pelajaran Astronomi?",
+     "Tidak. Membaca nasib dari bintang termasuk <i>Divination</i>, bukan Astronomi."
+    ],
+    [
+     "Makhluk apa yang terkenal ahli membaca gerak planet untuk menafsirkan nasib?",
+     "Para <b>centaur</b>; keahlian mereka itu termasuk <i>Divination</i>."
+    ],
+    [
+     "Apa perbedaan teleskop refraktor dan teleskop reflektor?",
+     "<b>Refraktor</b> mengumpulkan cahaya dengan lensa, sedangkan <b>reflektor</b> memakai cermin."
+    ],
+    [
+     "Siapa ilmuwan yang mengamati langit dengan teleskop refraktor pada tahun 1609?",
+     "<b>Galileo</b>, dengan teleskop berlensa (refraktor)."
+    ],
+    [
+     "Siapa pembuat teleskop reflektor pada tahun 1668, dan apa kelebihannya?",
+     "<b>Isaac Newton</b>; teleskop bercermin ini bebas dari pinggiran warna."
+    ],
+    [
+     "Di mana refraktor terbesar di dunia, dan berapa ukuran lensanya?",
+     "Di observatorium <b>Yerkes</b> (1897), dengan lensa berukuran <b>40 inci</b>."
+    ],
+    [
+     "Apa kelebihan pelat foto dibanding mata dalam mengamati bintang?",
+     "Pelat foto dapat merekam bintang yang <b>terlalu redup</b> untuk dilihat mata."
+    ],
+    [
+     "Proyek apa yang sejak tahun 1887 memotret seluruh langit?",
+     "Proyek <i>Carte du Ciel</i>, yang memotret seluruh langit sejak 1887."
+    ],
+    [
+     "Matahari tergolong benda langit apa, dan apa perannya bagi tata surya?",
+     "Matahari adalah sebuah <b>bintang</b> dan menjadi pusat tata surya."
+    ],
+    [
+     "Berapa kira-kira jarak Bumi ke Matahari, dan berapa lama cahayanya sampai ke Bumi?",
+     "Sekitar <b>150 juta km</b>; cahaya Matahari tiba dalam sekitar <b>8 menit</b>."
+    ],
+    [
+     "Peristiwa langit apa pada tahun 1874 dan 1882 yang dipakai untuk mengukur ulang jarak Matahari?",
+     "<b>Transit Venus</b> pada tahun 1874 dan 1882."
+    ],
+    [
+     "Apa akibat rotasi dan revolusi Bumi?",
+     "Rotasi (±24 jam) menimbulkan <b>siang dan malam</b>; revolusi (±365¼ hari) menandai <b>satu tahun</b>."
+    ],
+    [
+     "Dari mana asal tahun kabisat?",
+     "Dari sisa <b>¼ hari</b> pada setiap revolusi Bumi (±365¼ hari) yang dikumpulkan."
+    ],
+    [
+     "Apa penyebab terjadinya musim di Bumi?",
+     "Sumbu Bumi yang <b>miring ±23,5°</b>, bukan jarak Bumi ke Matahari."
+    ],
+    [
+     "Kapan Bumi berada paling dekat dengan Matahari, dan apa artinya bagi penyebab musim?",
+     "Pada <b>awal Januari</b>; jadi musim tidak disebabkan oleh jarak ke Matahari."
+    ],
+    [
+     "Kapan terjadinya solstis?",
+     "Sekitar <b>21 Juni</b> dan <b>21 Desember</b>."
+    ],
+    [
+     "Apa yang istimewa dari hari ekuinoks, dan kapan terjadinya?",
+     "Panjang siang sama dengan malam; terjadi sekitar <b>21 Maret</b> dan <b>23 September</b>."
+    ],
+    [
+     "Sebutkan urutan fase Bulan dari bulan baru sampai purnama, dan berapa lama satu siklusnya.",
+     "Bulan <b>baru → sabit → paruh → cembung → purnama</b>; satu siklus sekitar <b>29,5 hari</b>."
+    ],
+    [
+     "Mengapa dari Bumi kita selalu melihat sisi Bulan yang sama?",
+     "Karena lama rotasi Bulan <b>sama</b> dengan lama revolusinya mengelilingi Bumi."
+    ],
+    [
+     "Makhluk apa di dunia sihir yang berubah wujud saat bulan purnama?",
+     "<b>Manusia serigala</b>; karena itu fase purnama penting diketahui penyihir."
+    ],
+    [
+     "Kapan dan bagaimana gerhana Matahari terjadi, dan apa yang tampak saat gerhana total?",
+     "Saat <b>bulan baru</b>, Bulan di antara Matahari dan Bumi; saat total tampak <i>korona</i>."
+    ],
+    [
+     "Kapan gerhana Bulan terjadi, dan seperti apa Bulan tampak?",
+     "Saat <b>purnama</b>, ketika Bumi berada di antara Matahari dan Bulan; Bulan tampak <b>kemerahan</b>."
+    ],
+    [
+     "Mengapa gerhana tidak terjadi setiap bulan?",
+     "Karena orbit Bulan <b>miring sekitar 5°</b>, sehingga ketiganya jarang tepat sejajar."
+    ],
+    [
+     "Apa penyebab utama pasang surut air laut?",
+     "Terutama <b>gravitasi Bulan</b>."
+    ],
+    [
+     "Kapan terjadi pasang purnama dan pasang perbani?",
+     "Pasang purnama (tertinggi) saat <b>bulan baru/purnama</b>; pasang perbani (terendah) saat <b>paruh</b>."
+    ],
+    [
+     "Sebutkan urutan delapan planet dari yang terdekat dengan Matahari.",
+     "Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus."
+    ],
+    [
+     "Planet mana saja yang termasuk planet kebumian (berbatu), dan mana yang planet raksasa?",
+     "Kebumian: Merkurius, Venus, Bumi, Mars. Raksasa: Jupiter, Saturnus, Uranus, Neptunus."
+    ],
+    [
+     "Apa yang terletak di antara orbit planet kebumian dan planet raksasa?",
+     "<b>Sabuk asteroid</b>, di antara orbit Mars dan Jupiter."
+    ],
+    [
+     "Siapa penemu Uranus, kapan, dan mengapa penemuannya istimewa?",
+     "<b>William Herschel</b> (1781); Uranus adalah planet pertama yang ditemukan dengan teleskop."
+    ],
+    [
+     "Bagaimana Neptunus ditemukan pada tahun 1846?",
+     "Posisinya <b>diramalkan lewat hitungan</b> dari gangguan orbit Uranus, lalu planetnya dilihat dengan teleskop."
+    ],
+    [
+     "Siapa yang meramalkan posisi Neptunus, dan siapa yang pertama melihatnya?",
+     "Diramalkan <b>Le Verrier</b> (juga Adams), lalu dilihat <b>Galle</b> di Berlin."
+    ],
+    [
+     "Apa yang dimaksud dengan <i>canali</i> di Mars?",
+     "Garis-garis di Mars yang digambar <b>Schiaparelli</b> pada tahun <b>1877</b>."
+    ],
+    [
+     "Bagaimana Lowell menafsirkan <i>canali</i> Mars pada 1890-an?",
+     "Ia yakin <i>canali</i> adalah <b>saluran buatan</b>, meski banyak astronom meragukannya."
+    ],
+    [
+     "Planet apa yang terkecil dan terdekat dengan Matahari, dan berapa lama setahunnya?",
+     "<b>Merkurius</b>; satu tahunnya hanya <b>88 hari</b>."
+    ],
+    [
+     "Planet apa yang paling terang dan dijuluki \"Bintang Fajar\" atau \"Bintang Senja\"?",
+     "<b>Venus</b>, planet paling terang di langit."
+    ],
+    [
+     "Mengapa permukaan Venus tidak pernah terlihat melalui teleskop?",
+     "Karena Venus tertutup <b>awan tebal</b>."
+    ],
+    [
+     "Siapa yang mengamati fase-fase Venus, dan pada tahun berapa?",
+     "<b>Galileo</b>, pada tahun <b>1610</b>."
+    ],
+    [
+     "Apa julukan Mars, dan apa yang tampak putih di kutubnya?",
+     "\"<b>Planet Merah</b>\"; di kutubnya tampak <b>tudung es</b>."
+    ],
+    [
+     "Apa nama dua bulan Mars, siapa penemunya, dan kapan?",
+     "<i>Phobos</i> dan <i>Deimos</i>, ditemukan <b>Asaph Hall</b> pada tahun <b>1877</b>."
+    ],
+    [
+     "Planet apa yang terbesar di tata surya, dan berapa lama rotasinya?",
+     "<b>Jupiter</b>; ia berotasi sekali dalam sekitar <b>10 jam</b>."
+    ],
+    [
+     "Sebutkan empat bulan Jupiter yang ditemukan Galileo pada tahun 1610.",
+     "<i>Io, Europa, Ganymede</i>, dan <i>Callisto</i>."
+    ],
+    [
+     "Bulan Jupiter apa yang ditemukan Barnard pada tahun 1892?",
+     "<i>Amalthea</i>, bulan kelima Jupiter yang dikenal."
+    ],
+    [
+     "Ciri apa pada Jupiter yang tampak mencolok sejak tahun 1878?",
+     "<b>Bintik Merah Besar</b>."
+    ],
+    [
+     "Terbuat dari apakah cincin Saturnus menurut Maxwell?",
+     "Dari <b>partikel kecil</b> yang tak terhitung jumlahnya."
+    ],
+    [
+     "Apa nama bulan Saturnus yang ditemukan Huygens pada tahun 1655?",
+     "<i>Titan</i>."
+    ],
+    [
+     "Sebutkan empat bulan Uranus.",
+     "<i>Titania, Oberon, Ariel</i>, dan <i>Umbriel</i>."
+    ],
+    [
+     "Planet apa yang terjauh dari Matahari, dan apa nama bulannya?",
+     "<b>Neptunus</b>; bulannya bernama <i>Triton</i>."
+    ],
+    [
+     "Apa yang dimaksud dengan asteroid?",
+     "<b>Planet kecil</b> yang beredar di sabuk asteroid antara Mars dan Jupiter."
+    ],
+    [
+     "Asteroid apa yang pertama kali ditemukan, oleh siapa, dan kapan?",
+     "<b>Ceres</b>, oleh <b>Piazzi</b> pada <b>1 Januari 1801</b>."
+    ],
+    [
+     "Sebutkan tiga asteroid yang ditemukan sesudah Ceres.",
+     "<b>Pallas, Juno</b>, dan <b>Vesta</b>."
+    ],
+    [
+     "Apa dua bagian komet yang tampak dari Bumi?",
+     "<b>Kepala</b> bercahaya (<i>koma</i>) dan <b>ekor</b>."
+    ],
+    [
+     "Kapan ekor komet tumbuh, dan ke mana arahnya?",
+     "Saat komet <b>mendekati Matahari</b>; ekornya selalu <b>menjauhi Matahari</b>."
+    ],
+    [
+     "Ramalan apa yang membuat nama Halley dipakai untuk sebuah komet?",
+     "Halley meramalkan komet itu akan <b>kembali tahun 1758</b>, dan ramalannya terbukti."
+    ],
+    [
+     "Berapa periode Komet Halley, kapan terakhir terlihat, dan kapan diperkirakan kembali?",
+     "Sekitar <b>76 tahun</b>; terakhir terlihat <b>1835</b>, diperkirakan kembali tahun <b>1910</b>."
+    ],
+    [
+     "Apa perbedaan meteoroid, meteor, dan meteorit?",
+     "Meteoroid: batu angkasa; meteor (\"bintang jatuh\"): jejaknya yang terbakar di udara; meteorit: sisanya di tanah."
+    ],
+    [
+     "Meteorit umumnya terdiri atas bahan apa?",
+     "<b>Batu</b> atau <b>besi</b>."
+    ],
+    [
+     "Apa penyebab terjadinya hujan meteor?",
+     "Bumi melewati <b>jejak debu komet</b>."
+    ],
+    [
+     "Apa yang dimaksud dengan radian pada hujan meteor?",
+     "Satu titik di langit tempat meteor <b>seolah memancar</b>."
+    ],
+    [
+     "Kapan hujan meteor Perseid dan Leonid terjadi?",
+     "<i>Perseid</i> pada bulan <b>Agustus</b>, <i>Leonid</i> pada bulan <b>November</b>."
+    ],
+    [
+     "Apa perbedaan bintang dan planet?",
+     "Bintang adalah <b>bola gas pijar</b> yang bercahaya sendiri; planet hanya memantulkan cahaya."
+    ],
+    [
+     "Apa yang ditunjukkan oleh warna sebuah bintang?",
+     "<b>Suhunya</b>: putih-kebiruan terpanas, kuning (seperti Matahari) sedang, merah lebih dingin."
+    ],
+    [
+     "Bintang A bermagnitudo 1 dan bintang B bermagnitudo 4. Mana yang lebih terang?",
+     "Bintang A, karena makin kecil angka magnitudo, makin terang bintangnya."
+    ],
+    [
+     "Apa yang dimaksud dengan paralaks bintang?",
+     "Pergeseran kecil posisi bintang saat Bumi berada di <b>sisi berlawanan orbitnya</b>."
+    ],
+    [
+     "Siapa yang pertama berhasil mengukur jarak sebuah bintang, dan bintang apa?",
+     "<b>Bessel</b>, untuk bintang <b>61 Cygni</b> pada tahun 1838."
+    ],
+    [
+     "Bintang apa yang terdekat yang dikenal, dan berapa jauhnya?",
+     "<b>Alpha Centauri</b>, lebih dari 4 tahun cahaya."
+    ],
+    [
+     "Apa itu tahun cahaya?",
+     "Jarak yang ditempuh cahaya dalam <b>setahun</b>, sekitar 9,46 triliun km."
+    ],
+    [
+     "Apa itu garis Fraunhofer, dan apa yang ditunjukkannya?",
+     "Garis-garis pada spektrum cahaya yang diurai prisma; tiap garis menandai <b>unsur kimia</b>."
+    ],
+    [
+     "Unsur apa yang ditemukan di Matahari pada tahun 1868 sebelum ditemukan di Bumi?",
+     "<b>Helium</b>; di Bumi baru ditemukan tahun 1895."
+    ],
+    [
+     "Apa sebenarnya pita cahaya Bima Sakti?",
+     "Kumpulan <b>bintang tak terhitung</b>, seperti diamati Galileo."
+    ],
+    [
+     "Nebula apa yang terbukti berupa awan gas?",
+     "<b>Nebula Orion</b>."
+    ],
+    [
+     "Apa yang masih menjadi teka-teki tentang nebula spiral seperti Andromeda?",
+     "<b>Sifatnya</b>: apa sebenarnya nebula spiral itu belum diketahui."
+    ],
+    [
+     "Berapa rasi klasik yang dicatat Ptolemeus, dan siapa yang menambah rasi selatan?",
+     "<b>48 rasi</b>; rasi selatan ditambahkan pelaut Belanda dan Lacaille."
+    ],
+    [
+     "Apa itu zodiak dan ekliptika?",
+     "Zodiak: 12 rasi dari Aries sampai Pisces di sepanjang <b>ekliptika</b>, lintasan tahunan Matahari."
+    ],
+    [
+     "Bagaimana cara menemukan Polaris di langit?",
+     "Ikuti garis <b>dua bintang ujung</b> <i>Big Dipper</i>; garis itu menunjuk Polaris."
+    ],
+    [
+     "Apa hubungan tinggi Polaris di atas cakrawala dengan lintang pengamat?",
+     "Tinggi Polaris <b>sama dengan lintang</b> pengamat."
+    ],
+    [
+     "Mengapa bintang kutub tidak selalu Polaris, dan bintang apa yang kelak menggantikannya?",
+     "Karena <b>presesi</b> sumbu Bumi (±26.000 tahun); kelak <i>Vega</i> menjadi bintang kutub."
+    ],
+    [
+     "Rasi apa yang memuat <i>Big Dipper</i>, dan apa arti namanya?",
+     "<b>Ursa Major</b>, artinya Beruang Besar."
+    ],
+    [
+     "Mengapa <i>Big Dipper</i> di Ursa Major dapat diamati kapan saja di malam cerah dari Skotlandia?",
+     "Karena di Skotlandia <i>Big Dipper</i> <b>tak pernah terbenam</b>."
+    ],
+    [
+     "Di rasi apa Polaris berada?",
+     "Di <b>Ursa Minor</b> (Beruang Kecil), di ujung ekornya."
+    ],
+    [
+     "Rasi apa yang berbentuk huruf W atau M, dan apa arti namanya?",
+     "<b>Cassiopeia</b>, sang Ratu."
+    ],
+    [
+     "Apa ciri khas rasi Orion sang Pemburu?",
+     "Sabuk <b>3 bintang</b>, dengan <i>Betelgeuse</i> yang merah dan <i>Rigel</i> yang biru."
+    ],
+    [
+     "Bintang apa yang paling terang di langit malam, dan di rasi apa letaknya?",
+     "<i>Sirius</i>, di rasi <b>Canis Major</b> (Anjing Besar)."
+    ],
+    [
+     "Di rasi apa terdapat <i>Pleiades</i> (Bintang Tujuh) dan <i>Aldebaran</i>?",
+     "Di rasi <b>Taurus</b>, sang Banteng."
+    ],
+    [
+     "Rasi apa yang hewannya menjadi lambang Gryffindor?",
+     "<b>Leo</b>, sang Singa."
+    ],
+    [
+     "Bintang merah apa yang terkenal di rasi Scorpius (Kalajengking)?",
+     "<i>Antares</i>."
+    ],
+    [
+     "Rasi apa yang dijuluki \"Salib Utara\", dan apa bintang terangnya?",
+     "<b>Cygnus</b> (Angsa); bintang terangnya <i>Deneb</i>."
+    ],
+    [
+     "Mengapa Crux (Salib Selatan) tidak bisa dipakai murid Hogwarts sebagai penunjuk arah?",
+     "Crux memang penunjuk arah selatan, tetapi <b>tak terlihat dari Britania</b>."
+    ]
+   ]
   }
  ]
 };

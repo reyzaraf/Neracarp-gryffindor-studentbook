@@ -2,18 +2,18 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Bank 300 Soal & Kunci Jawaban — Edisi Gryffindor</title>
+<title>Bank 630 Soal & Kunci Jawaban — Edisi Gryffindor</title>
 <link rel="stylesheet" href="../assets/theme.css">
 <link rel="stylesheet" href="print.css">
 <style>
-  @page { @bottom-left { content: "Arsip Asrama Gryffindor • Bank 300 Soal & Kunci Jawaban"; } }
+  @page { @bottom-left { content: "Arsip Asrama Gryffindor • Bank 630 Soal & Kunci Jawaban"; } }
   @page :first { @bottom-left { content: none; } }
   .cover { padding-top: 14mm; }
   .cover img { height: 62mm; margin-bottom: 7mm; }
   .cover h1 { font-size: 24pt; }
   .intro { text-align: center; font-style: italic; max-width: 140mm; margin: 0 auto 8mm; }
   .intro b { color: var(--scarlet); }
-  /* sized so each subject's 50 questions fill exactly 3 pages */
+  /* sized so each subject's 90 questions take 5 pages */
   .subject { font-size: 10.5pt; }
   .qa li { margin-bottom: 2mm; }
 </style>
@@ -23,13 +23,13 @@
 <main>
   <header class="cover">
     <img src="../assets/gryffindor-badge.webp" alt="Lambang Asrama Gryffindor">
-    <h1>Bank 300 Soal &amp; Kunci Jawaban</h1>
-    <p class="subtitle">Persiapan Ujian Kelas, O.W.L.s &amp; Tes Kenaikan Tingkat — Edisi Asrama Gryffindor (6 Mata Pelajaran × 50 Soal)</p>
+    <h1>Bank 630 Soal &amp; Kunci Jawaban</h1>
+    <p class="subtitle">Persiapan Ujian Kelas, O.W.L.s &amp; Tes Kenaikan Tingkat — Edisi Asrama Gryffindor (7 Mata Pelajaran × 90 Soal)</p>
     <p class="motto">ASRAMA GRYFFINDOR • KEBERANIAN • KETEGUHAN • KEKSATRIAAN</p>
     <div class="ornament">◆</div>
   </header>
 
-  <p class="intro">Dokumen ini merangkum <b>300 soal pilihan beserta jawaban</b> berdasarkan kurikulum era 1890-an (Hogwarts Legacy). Dirancang dengan nuansa perkamen klasik agar serasi dengan Buku Kisi-Kisi &amp; Rangkuman Sihir Edisi Gryffindor.</p>
+  <p class="intro">Dokumen ini merangkum <b>630 soal pilihan beserta jawaban</b> berdasarkan kurikulum era 1890–1900-an. Dirancang dengan nuansa perkamen klasik agar serasi dengan Buku Kisi-Kisi &amp; Rangkuman Sihir Edisi Gryffindor.</p>
 
   <h2 class="section">Isi Buku</h2>
   <ol class="contents" id="contents"></ol>
@@ -47,14 +47,14 @@
 <script src="../assets/render.js"></script>
 <script>
   document.getElementById('contents').innerHTML = SUBJECTS.map(s => `
-    <li><span class="numeral">${s.no}</span><div><b>${s.name}</b><span>${s.en ? s.en + ' · ' : ''}Soal 1–50</span></div></li>`).join('');
+    <li><span class="numeral">${s.no}</span><div><b>${s.name}</b><span>${s.en ? s.en + ' · ' : ''}Soal 1–${s.soal.length}</span></div></li>`).join('');
   document.getElementById('subjects').innerHTML = SUBJECTS.map(s => `
     <section class="subject">
       <header class="subject-head">
         <span class="numeral">${s.no}</span>
         <div>
           <h2>${s.name}${s.en ? ` <small>(${s.en})</small>` : ''}</h2>
-          <p>50 Soal &amp; Kunci Jawaban — Profesor ${s.prof}</p>
+          <p>${s.soal.length} Soal &amp; Kunci Jawaban — ${s.fokus}</p>
         </div>
       </header>
       <ol class="qa">${s.soal.map(([q, a], i) => `

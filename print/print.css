@@ -55,6 +55,7 @@ h2.section { font-family: var(--display); color: var(--scarlet); font-size: 12.5
 h3.sub { break-after: avoid; }
 .notes li, .qa li, tr, .note, .colophon { break-inside: avoid; }
 .table-wrap { overflow: visible; }
+.page-break { break-before: page; }
 thead { display: table-header-group; }
 
 /* Bank soal: numbered questions */

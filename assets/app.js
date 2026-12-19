@@ -9,12 +9,12 @@ nav.innerHTML = `<a href="#beranda">Beranda</a>` +
 function homeHTML() {
   return `
     <h2 class="view-title">Peta Cepat</h2>
-    <p class="intro">Buku kisi-kisi ini disusun layaknya catatan saku di perpustakaan Hogwarts: nama profesor, lokasi kelas, teori dasar, mekanisme tempur, daftar bahan, hingga aturan etika kelas. Pilih mata pelajaran untuk membaca rangkumannya dan berlatih dengan 50 soal.</p>
+    <p class="intro">Buku kisi-kisi ini disusun layaknya catatan saku di perpustakaan Hogwarts: fokus materi, lokasi kelas, teori dasar, teknik duel, daftar bahan, hingga aturan etika kelas. Pilih mata pelajaran untuk membaca rangkumannya dan berlatih dengan ${SUBJECTS[0].soal.length} soal.</p>
     ${petaHTML(true)}
     <ol class="subject-list">${SUBJECTS.map(s => `
       <li><a href="#${s.id}">
         <span class="numeral">${s.no}</span>
-        <span><strong>${s.name}</strong><span>Profesor ${s.prof.replace(/ \(.*\)/, '')} · ${s.soal.length} soal</span></span>
+        <span><strong>${s.name}</strong><span>${s.fokus} · ${s.soal.length} soal</span></span>
       </a></li>`).join('')}
     </ol>`;
 }
@@ -27,7 +27,7 @@ function subjectHTML(s, i) {
       <h2 class="view-title">${s.name}${s.en ? ` <small>${s.en}</small>` : ''}</h2>
     </header>
     <dl class="facts">
-      <div><dt>Profesor</dt><dd>${s.prof}</dd></div>
+      <div><dt>Fokus materi</dt><dd>${s.fokus}</dd></div>
       <div><dt>Lokasi kelas</dt><dd>${s.lokasi}</dd></div>
       <div><dt>Toko di Hogsmeade</dt><dd>${s.toko}</dd></div>
     </dl>
@@ -103,7 +103,7 @@ function reveal() {
 
 // Switching subjects turns the page (View Transitions where supported, plain swap elsewhere).
 addEventListener('hashchange', () => {
-  if (document.startViewTransition && !calm.matches) document.startViewTransition(() => route(true));
+  if (document.startViewTransition && !calm.matches) document.startViewTransition(() => route(true)).ready.catch(() => {});   // skipped while the tab is hidden; the view still updates
   else route(true);
 });
 route(location.hash.length > 1 && location.hash !== '#content');
