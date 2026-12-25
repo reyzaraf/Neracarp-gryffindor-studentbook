@@ -3367,6 +3367,517 @@ window.GUIDE = {
      "Crux memang penunjuk arah selatan, tetapi <b>tak terlihat dari Britania</b>."
     ]
    ]
+  },
+  {
+   "id": "charms",
+   "no": "VIII",
+   "name": "Charms",
+   "en": "",
+   "fokus": "Mantra pengubah sifat, teknik tongkat & pelafalan",
+   "lokasi": "Charms Classroom, Astronomy Wing",
+   "toko": "<i>Tomes and Scrolls</i> & <i>Ollivanders</i>",
+   "kisi": [
+    {
+     "h": "A. Dasar Teori Charms"
+    },
+    {
+     "ul": [
+      "<b>Pengertian:</b> <i>Charms</i> <b>menambah atau mengubah sifat</b> benda atau makhluk <b>tanpa mengubah hakikatnya</b>: cangkir yang dimantrai tetap cangkir. <i>Transfiguration</i> justru mengubah benda itu sendiri.",
+      "<b>Kedudukan:</b> pelajaran inti, <b>wajib tahun pertama hingga kelima</b>, diuji di <b>O.W.L.</b> (teori dan praktik) lalu berlanjut ke <b>N.E.W.T.</b> Kelas di <i>Charms Classroom</i>, <i>Astronomy Wing</i>; buku mantra dijual di <i>Tomes and Scrolls</i>.",
+      "<b>Kunci Perapalan:</b> <b>gerakan tongkat</b> yang tepat (\"ayun dan sentil\" untuk <i>Wingardium Leviosa</i>), <b>pelafalan</b> yang jelas, <b>konsentrasi</b>, dan <b>bayangan</b> yang jelas tentang hasilnya.",
+      "<b>Salah Ucap:</b> satu huruf keliru mengubah hasil mantra; kisah lama di kelas: penyihir yang mengucap \"s\" alih-alih \"f\" mendapati <b>seekor kerbau</b> di dadanya. Lafal benar: Win-<b>GAR</b>-dium Levi-<b>O</b>-sa.",
+      "<b>Istilah:</b> <i>spell</i> sebutan umum; <i>charm</i> mengubah sifat; <i>jinx</i> ringan dan mengganggu; <i>hex</i> lebih jahat; <i>curse</i> paling berat. <i>Finite Incantatem</i> mengakhiri efek sebagian besar mantra."
+     ]
+    },
+    {
+     "h": "B. Mantra Dasar Sehari-hari"
+    },
+    {
+     "table": [
+      [
+       "<b>Mantra</b>",
+       "<b>Nama Resmi</b>",
+       "<b>Efek</b>"
+      ],
+      [
+       "<i>Lumos</i>",
+       "<i>Wand-Lighting Charm</i>",
+       "menyalakan cahaya di ujung tongkat"
+      ],
+      [
+       "<i>Nox</i>",
+       "<i>Wand-Extinguishing Charm</i>",
+       "memadamkan cahaya <i>Lumos</i>"
+      ],
+      [
+       "<i>Wingardium Leviosa</i>",
+       "<i>Levitation Charm</i>",
+       "melayangkan dan memindahkan benda"
+      ],
+      [
+       "<i>Accio</i>",
+       "<i>Summoning Charm</i>",
+       "menarik benda ke arah perapal"
+      ],
+      [
+       "<i>Depulso</i>",
+       "<i>Banishing Charm</i>",
+       "mendorong benda menjauh"
+      ],
+      [
+       "<i>Reparo</i>",
+       "<i>Mending Charm</i>",
+       "memperbaiki benda yang rusak"
+      ],
+      [
+       "<i>Alohomora</i>",
+       "<i>Unlocking Charm</i>",
+       "membuka kunci dan gembok"
+      ],
+      [
+       "<i>Colloportus</i>",
+       "<i>Locking Spell</i>",
+       "mengunci pintu secara sihir"
+      ],
+      [
+       "<i>Revelio</i>",
+       "<i>Revealing Charm</i>",
+       "mengungkap benda dan jejak tersembunyi"
+      ],
+      [
+       "<i>Incendio</i>",
+       "<i>Fire-Making Spell</i>",
+       "memunculkan api"
+      ],
+      [
+       "<i>Aguamenti</i>",
+       "<i>Water-Making Spell</i>",
+       "memancarkan air dari tongkat"
+      ],
+      [
+       "<i>Scourgify</i>",
+       "<i>Scouring Charm</i>",
+       "membersihkan kotoran"
+      ],
+      [
+       "<i>Silencio</i>",
+       "<i>Silencing Charm</i>",
+       "membungkam suara makhluk"
+      ],
+      [
+       "<i>Engorgio</i> / <i>Reducio</i>",
+       "<i>Engorgement</i> / <i>Shrinking Charm</i>",
+       "membesarkan / mengecilkan benda"
+      ]
+     ]
+    },
+    {
+     "ul": [
+      "<b>Accio:</b> butuh <b>bayangan jelas</b> akan benda yang dipanggil; benda bisa datang dari <b>jarak jauh</b>. Kebalikannya <i>Depulso</i>.",
+      "<b>Bukan Levioso:</b> <i>Wingardium Leviosa</i> memindahkan <b>benda</b>; <i>Levioso</i> mengangkat <b>lawan</b> sesaat dalam duel.",
+      "<b>Reparo:</b> memulihkan kaca, kendi, atau patung yang pecah; <b>tongkat patah</b> jarang pulih sempurna, jadi bawa ke pembuat tongkat di <i>Ollivanders</i>."
+     ]
+    },
+    {
+     "h": "C. Charms dalam Duel & Pertahanan"
+    },
+    {
+     "ul": [
+      "<b><i>Protego</i> (<i>Shield Charm</i>):</b> perisai tak kasatmata yang <b>memantulkan mantra dan proyektil</b>; tidak mampu menahan <i>Avada Kedavra</i>.",
+      "<b>Melucuti & Melumpuhkan:</b> <i>Expelliarmus</i> (<i>Disarming Charm</i>) melepas tongkat lawan; <i>Stupefy</i> (<i>Stunning Spell</i>), <b>cahaya merah</b>, membuat lawan pingsan sesaat.",
+      "<b>Pengendali:</b> <i>Glacius</i> (<i>Freezing Charm</i>) membekukan; <i>Arresto Momentum</i> memperlambat lawan atau benda jatuh; <i>Confundo</i> (<i>Confundus Charm</i>) membuat sasaran <b>bingung dan linglung</b>.",
+      "<b>Pemotong & Peledak:</b> <i>Diffindo</i> (<i>Severing Charm</i>) memotong tali, kain, atau sulur; <i>Bombarda</i> (<i>Exploding Charm</i>) meruntuhkan batu retak.",
+      "<b><i>Disillusionment Charm</i>:</b> tubuh <b>menyerupai latar</b> seperti bunglon, terasa seperti <b>telur dingin</b> mengalir dari ubun-ubun; dipakai untuk mengintai atau menghindari bahaya.",
+      "<b>Rumpun Duel:</b> <i>Accio</i>, <i>Depulso</i> = <b>Force (ungu)</b>; <i>Glacius</i>, <i>Arresto Momentum</i> = <b>Control (kuning)</b>; <i>Diffindo</i>, <i>Bombarda</i>, <i>Incendio</i>, <i>Expelliarmus</i> = <b>Damage (merah)</b>."
+     ]
+    },
+    {
+     "h": "D. Charms Tingkat Lanjut"
+    },
+    {
+     "ul": [
+      "<b>Nonverbal:</b> mantra dirapal <b>tanpa suara</b>, diajarkan mulai <b>tahun keenam</b>; lawan tak bisa menebak mantranya, tetapi perapal butuh konsentrasi lebih besar.",
+      "<b><i>Cheering Charm</i> & <i>Silencio</i>:</b> <i>Cheering Charm</i> membuat gembira, bila berlebihan membuat <b>tertawa tak terkendali</b>; <i>Silencio</i> dilatih pada <b>katak dan gagak</b>.",
+      "<b><i>Patronus Charm</i> (<i>Expecto Patronum</i>):</b> pelindung keperakan dari <b>kenangan paling bahagia</b>, satu-satunya pertahanan yang dikenal terhadap <i>Dementor</i>; bentuk sempurnanya (<i>corporeal</i>) berwujud hewan. Tingkatnya <b>jauh di atas O.W.L.</b>",
+      "<b>Rahasia & Ingatan:</b> <i>Fidelius Charm</i> menyembunyikan rahasia di dalam diri seorang <b>Penjaga Rahasia</b> (<i>Secret-Keeper</i>); <i>Obliviate</i> (<i>Memory Charm</i>) menghapus ingatan demi kerahasiaan dari Muggle.",
+      "<b>Ruang & Benda:</b> <i>Undetectable Extension Charm</i> memperluas bagian dalam tas atau tenda tanpa mengubah luarnya; <i>Protean Charm</i> (<b>N.E.W.T.</b>) menautkan beberapa benda: ubah satu, yang lain ikut berubah; <i>Permanent Sticking Charm</i> merekatkan selamanya."
+     ]
+    },
+    {
+     "h": "E. Charms dalam Sejarah & Keseharian"
+    },
+    {
+     "ul": [
+      "<b><i>Flame-Freezing Charm</i>:</b> di <b>abad pertengahan</b>, api pembakaran oleh Muggle hanya terasa <b>geli dan hangat</b>; <i>Wendelin the Weird</i> sengaja tertangkap <b>47 kali</b>.",
+      "<b><i>Muggle-Repelling Charm</i>:</b> Muggle yang mendekat mendadak <b>ingat urusan mendesak</b> lalu pergi; dipasang di tempat sihir seperti lapangan Quidditch. Bagi Muggle, Hogwarts tampak sebagai <b>reruntuhan berpapan bahaya</b>; di halamannya <b>tak bisa ber-Apparate</b>.",
+      "<b><i>Cushioning Charm</i>:</b> diciptakan <b>Elliot Smethwyck</b> pada <b>1820</b>; bantalan tak kasatmata yang membuat sapu terbang nyaman diduduki.",
+      "<b>Keseharian:</b> <i>Impervius</i> membuat benda <b>kedap air</b>; <i>Sonorus</i> memperkeras suara, <i>Quietus</i> mengembalikannya; <i>Bubble-Head Charm</i> membuat gelembung udara di kepala untuk <b>bernapas di bawah air</b>.",
+      "<b><i>Summoner's Court</i>:</b> permainan bola di kalangan murid Hogwarts untuk melatih <b>ketepatan dan kendali <i>Accio</i></b>."
+     ]
+    }
+   ],
+   "soal": [
+    [
+     "Apa yang dilakukan <i>Charms</i> terhadap sebuah benda?",
+     "Menambah atau mengubah sifat dan kemampuan benda itu <b>tanpa mengubah hakikatnya</b>."
+    ],
+    [
+     "Apa beda utama <i>Charms</i> dengan <i>Transfiguration</i>?",
+     "<i>Charms</i> hanya mengubah sifat benda, sedangkan <i>Transfiguration</i> mengubah benda itu sendiri."
+    ],
+    [
+     "Sebuah cangkir dimantrai dengan <i>Charm</i>. Menjadi apa cangkir itu?",
+     "Tetap sebuah cangkir, karena <i>Charm</i> tidak mengubah hakikat benda yang dimantrai."
+    ],
+    [
+     "Sampai tahun ke berapa Charms menjadi pelajaran wajib di Hogwarts?",
+     "Charms wajib diikuti dari tahun pertama hingga <b>tahun kelima</b>."
+    ],
+    [
+     "Di ujian apa Charms diuji pada akhir tahun kelima?",
+     "Di ujian <b>O.W.L.</b>, yang terdiri atas teori tertulis dan ujian praktik."
+    ],
+    [
+     "Setelah lulus O.W.L., Charms dapat dilanjutkan sampai tingkat apa?",
+     "Charms dapat dilanjutkan sampai tingkat <b>N.E.W.T.</b>"
+    ],
+    [
+     "Di mana kelas Charms berlangsung di kastil Hogwarts?",
+     "Di <i>Charms Classroom</i> yang terletak di <i>Astronomy Wing</i>."
+    ],
+    [
+     "Sebutkan kunci-kunci perapalan mantra yang benar.",
+     "Gerakan tongkat yang tepat, pelafalan yang jelas, konsentrasi, dan bayangan yang jelas tentang hasilnya."
+    ],
+    [
+     "Gerakan tongkat apa yang dipakai untuk <i>Wingardium Leviosa</i>?",
+     "Gerakan \"<b>ayun dan sentil</b>\" yang diajarkan sejak pelajaran awal."
+    ],
+    [
+     "Mengapa pelafalan inkantasi harus tepat?",
+     "Karena satu huruf yang keliru saja sudah bisa mengubah hasil mantra."
+    ],
+    [
+     "Menurut kisah lama di kelas Charms, apa yang dialami penyihir yang mengucap \"s\" alih-alih \"f\"?",
+     "Ia mendapati <b>seekor kerbau</b> di atas dadanya."
+    ],
+    [
+     "Bagaimana lafal yang benar untuk <i>Wingardium Leviosa</i>?",
+     "Win-<b>GAR</b>-dium Levi-<b>O</b>-sa, dengan tekanan pada suku kata \"GAR\" dan \"O\"."
+    ],
+    [
+     "Apa arti istilah <i>spell</i> dalam pelajaran sihir?",
+     "<i>Spell</i> adalah sebutan umum untuk semua jenis mantra."
+    ],
+    [
+     "Urutkan <i>jinx</i>, <i>hex</i>, dan <i>curse</i> dari yang paling ringan.",
+     "<i>Jinx</i> (ringan dan mengganggu), lalu <i>hex</i> (lebih jahat), lalu <i>curse</i> (paling berat)."
+    ],
+    [
+     "Mantra apa yang dapat mengakhiri efek sebagian besar mantra?",
+     "<i>Finite Incantatem</i>, yang mengakhiri efek sebagian besar mantra."
+    ],
+    [
+     "Apa efek mantra <i>Lumos</i>?",
+     "Menyalakan cahaya di ujung tongkat; nama resminya <i>Wand-Lighting Charm</i>."
+    ],
+    [
+     "Mantra apa yang memadamkan cahaya <i>Lumos</i>?",
+     "<i>Nox</i> (<i>Wand-Extinguishing Charm</i>), yang memadamkan cahaya di ujung tongkat."
+    ],
+    [
+     "Apa nama resmi mantra <i>Wingardium Leviosa</i>?",
+     "Nama resminya <i>Levitation Charm</i>."
+    ],
+    [
+     "Apa kegunaan mantra <i>Wingardium Leviosa</i>?",
+     "Melayangkan benda dan memindahkannya ke tempat lain."
+    ],
+    [
+     "Apa nama resmi mantra <i>Accio</i> dan apa efeknya?",
+     "<i>Summoning Charm</i>; mantra ini menarik benda ke arah perapal."
+    ],
+    [
+     "Apa yang harus dilakukan perapal agar <i>Accio</i> berhasil?",
+     "Perapal harus memiliki <b>bayangan yang jelas</b> tentang benda yang ingin dipanggil."
+    ],
+    [
+     "Apakah <i>Accio</i> hanya bekerja pada benda yang dekat dengan perapal?",
+     "Tidak, benda yang dipanggil bisa datang dari <b>jarak jauh</b>."
+    ],
+    [
+     "Mantra apa yang menjadi kebalikan dari <i>Accio</i>?",
+     "<i>Depulso</i> (<i>Banishing Charm</i>), yang mendorong benda menjauh dari perapal."
+    ],
+    [
+     "Apa beda <i>Wingardium Leviosa</i> dengan <i>Levioso</i>?",
+     "<i>Wingardium Leviosa</i> memindahkan <b>benda</b>, sedangkan <i>Levioso</i> mengangkat <b>lawan</b> sesaat dalam duel."
+    ],
+    [
+     "Apa nama resmi mantra <i>Reparo</i>?",
+     "Nama resminya <i>Mending Charm</i>, mantra untuk memperbaiki benda yang rusak."
+    ],
+    [
+     "Benda seperti apa yang bisa dipulihkan dengan <i>Reparo</i>?",
+     "Benda yang pecah atau rusak, misalnya kaca, kendi, atau patung."
+    ],
+    [
+     "Mengapa tongkat yang patah sebaiknya dibawa ke <i>Ollivanders</i>?",
+     "Karena tongkat yang patah <b>jarang pulih sempurna</b> bila hanya diperbaiki dengan <i>Reparo</i>."
+    ],
+    [
+     "Apa efek mantra <i>Alohomora</i>?",
+     "Membuka kunci dan gembok; nama resminya <i>Unlocking Charm</i>."
+    ],
+    [
+     "Mantra apa yang dipakai untuk mengunci pintu secara sihir?",
+     "<i>Colloportus</i>, yang nama resminya <i>Locking Spell</i>."
+    ],
+    [
+     "Apa fungsi mantra <i>Revelio</i>?",
+     "Mengungkap benda dan jejak yang tersembunyi; nama resminya <i>Revealing Charm</i>."
+    ],
+    [
+     "Apa efek mantra <i>Incendio</i>?",
+     "Memunculkan api; nama resminya <i>Fire-Making Spell</i>."
+    ],
+    [
+     "Mantra apa yang memancarkan air dari ujung tongkat?",
+     "<i>Aguamenti</i>, yang nama resminya <i>Water-Making Spell</i>."
+    ],
+    [
+     "Apa kegunaan mantra <i>Scourgify</i>?",
+     "Membersihkan kotoran; nama resminya <i>Scouring Charm</i>."
+    ],
+    [
+     "Apa efek mantra <i>Silencio</i>?",
+     "Membungkam suara makhluk; nama resminya <i>Silencing Charm</i>."
+    ],
+    [
+     "Apa beda mantra <i>Engorgio</i> dan <i>Reducio</i>?",
+     "<i>Engorgio</i> membesarkan benda, sedangkan <i>Reducio</i> mengecilkannya."
+    ],
+    [
+     "Apa nama resmi mantra <i>Engorgio</i>?",
+     "Nama resminya <i>Engorgement Charm</i>, untuk membesarkan benda."
+    ],
+    [
+     "Mantra apa yang tepat untuk menarik buku dari rak di seberang ruangan?",
+     "<i>Accio</i>, karena mantra pemanggil menarik benda ke arah perapal."
+    ],
+    [
+     "Apa nama resmi mantra <i>Protego</i>?",
+     "Nama resminya <i>Shield Charm</i>."
+    ],
+    [
+     "Apa fungsi mantra <i>Protego</i>?",
+     "Membentuk perisai tak kasatmata yang <b>memantulkan mantra dan proyektil</b>."
+    ],
+    [
+     "Kutukan apa yang tidak mampu ditahan oleh <i>Protego</i>?",
+     "<i>Avada Kedavra</i> tidak dapat ditahan oleh <i>Shield Charm</i>."
+    ],
+    [
+     "Apa efek mantra <i>Expelliarmus</i>?",
+     "Melepaskan tongkat dari tangan lawan; nama resminya <i>Disarming Charm</i>."
+    ],
+    [
+     "Apa nama resmi <i>Stupefy</i> dan apa warna cahayanya?",
+     "Nama resminya <i>Stunning Spell</i>, dan cahayanya berwarna <b>merah</b>."
+    ],
+    [
+     "Apa yang terjadi pada lawan yang terkena <i>Stupefy</i>?",
+     "Lawan itu <b>pingsan sesaat</b> dan tidak bisa melawan."
+    ],
+    [
+     "Apa nama resmi <i>Glacius</i> dan apa efeknya?",
+     "<i>Freezing Charm</i>; mantra ini membekukan sasaran."
+    ],
+    [
+     "Apa fungsi mantra <i>Arresto Momentum</i>?",
+     "Memperlambat gerak lawan atau benda yang sedang jatuh."
+    ],
+    [
+     "Apa efek mantra <i>Confundo</i>?",
+     "Membuat sasaran <b>bingung dan linglung</b>; nama resminya <i>Confundus Charm</i>."
+    ],
+    [
+     "Apa nama resmi <i>Diffindo</i> dan apa kegunaannya?",
+     "<i>Severing Charm</i>; dipakai untuk memotong tali, kain, atau sulur."
+    ],
+    [
+     "Mantra apa yang dipakai untuk meruntuhkan batu yang retak?",
+     "<i>Bombarda</i>, yang nama resminya <i>Exploding Charm</i>."
+    ],
+    [
+     "Apa efek <i>Disillusionment Charm</i> pada tubuh perapal?",
+     "Tubuh <b>menyerupai latar di belakangnya</b>, seperti bunglon."
+    ],
+    [
+     "Seperti apa rasanya saat terkena <i>Disillusionment Charm</i>?",
+     "Rasanya seperti <b>telur dingin</b> yang mengalir dari ubun-ubun."
+    ],
+    [
+     "Untuk keperluan apa <i>Disillusionment Charm</i> biasa dipakai?",
+     "Untuk mengintai atau menghindari bahaya tanpa terlihat jelas."
+    ],
+    [
+     "<i>Accio</i> dan <i>Depulso</i> termasuk rumpun warna apa dalam duel?",
+     "Keduanya termasuk rumpun <b>Force</b> yang berwarna ungu."
+    ],
+    [
+     "<i>Glacius</i> dan <i>Arresto Momentum</i> termasuk rumpun warna apa dalam duel?",
+     "Keduanya termasuk rumpun <b>Control</b> yang berwarna kuning."
+    ],
+    [
+     "Sebutkan dua mantra rumpun <b>Damage</b> (merah) yang dibahas di kelas Charms.",
+     "Misalnya <i>Diffindo</i> dan <i>Bombarda</i>; <i>Incendio</i> dan <i>Expelliarmus</i> juga termasuk."
+    ],
+    [
+     "Mantra pengendali mana yang mengacaukan pikiran lawan, bukan menahan tubuhnya?",
+     "<i>Confundo</i> (<i>Confundus Charm</i>), yang membuat sasaran bingung."
+    ],
+    [
+     "Apa yang dimaksud dengan mantra nonverbal?",
+     "Mantra yang dirapal <b>tanpa mengucapkan</b> inkantasinya."
+    ],
+    [
+     "Mulai tahun ke berapa mantra nonverbal diajarkan?",
+     "Mantra nonverbal diajarkan mulai <b>tahun keenam</b>."
+    ],
+    [
+     "Apa keuntungan memakai mantra nonverbal dalam duel?",
+     "Lawan tidak bisa menebak mantra apa yang sedang datang."
+    ],
+    [
+     "Apa kesulitan utama mantra nonverbal?",
+     "Perapal membutuhkan konsentrasi yang jauh lebih besar."
+    ],
+    [
+     "Apa efek <i>Cheering Charm</i> pada sasarannya?",
+     "Membuat sasaran merasa gembira."
+    ],
+    [
+     "Apa akibat <i>Cheering Charm</i> yang dirapal berlebihan?",
+     "Sasaran bisa <b>tertawa tak terkendali</b>."
+    ],
+    [
+     "Pada hewan apa mantra <i>Silencio</i> dilatih di kelas?",
+     "Pada hewan seperti <b>katak dan gagak</b>, hingga suaranya hilang."
+    ],
+    [
+     "Apa inkantasi untuk <i>Patronus Charm</i>?",
+     "Inkantasinya <i>Expecto Patronum</i>."
+    ],
+    [
+     "Dari apa kekuatan <i>Patronus</i> dipanggil?",
+     "Dari <b>kenangan paling bahagia</b> yang dimiliki perapal."
+    ],
+    [
+     "Terhadap makhluk apa <i>Patronus</i> menjadi satu-satunya pertahanan yang dikenal?",
+     "Terhadap <i>Dementor</i>."
+    ],
+    [
+     "Apa yang dimaksud dengan Patronus <i>corporeal</i>?",
+     "Patronus dalam bentuk sempurnanya, yang <b>berwujud hewan</b> keperakan."
+    ],
+    [
+     "Mengapa <i>Patronus Charm</i> dianggap sangat sulit bagi murid?",
+     "Karena tingkat kesulitannya <b>jauh di atas O.W.L.</b>"
+    ],
+    [
+     "Apa fungsi <i>Fidelius Charm</i>?",
+     "Menyembunyikan sebuah rahasia di dalam diri seorang Penjaga Rahasia."
+    ],
+    [
+     "Apa sebutan bagi orang yang menyimpan rahasia dalam <i>Fidelius Charm</i>?",
+     "Ia disebut Penjaga Rahasia (<i>Secret-Keeper</i>)."
+    ],
+    [
+     "Apa nama resmi mantra <i>Obliviate</i>?",
+     "Nama resminya <i>Memory Charm</i>, mantra penghapus ingatan."
+    ],
+    [
+     "Untuk apa <i>Obliviate</i> dipakai dalam dunia sihir?",
+     "Menghapus ingatan Muggle untuk menjaga <b>kerahasiaan dunia sihir</b>."
+    ],
+    [
+     "Apa efek <i>Undetectable Extension Charm</i>?",
+     "Memperluas bagian dalam tas atau tenda <b>tanpa mengubah ukuran luarnya</b>."
+    ],
+    [
+     "Apa fungsi <i>Protean Charm</i>?",
+     "Menautkan beberapa benda; bila satu benda diubah, benda lainnya ikut berubah."
+    ],
+    [
+     "Pada tingkat apa <i>Protean Charm</i> dipelajari?",
+     "<i>Protean Charm</i> termasuk materi tingkat <b>N.E.W.T.</b>"
+    ],
+    [
+     "Mantra apa yang merekatkan benda untuk selamanya?",
+     "<i>Permanent Sticking Charm</i>, yang membuat benda melekat selamanya."
+    ],
+    [
+     "Untuk apa <i>Flame-Freezing Charm</i> dipakai pada abad pertengahan?",
+     "Melindungi penyihir yang dibakar Muggle agar api tidak melukai mereka."
+    ],
+    [
+     "Bagaimana rasa api bagi penyihir yang memakai <i>Flame-Freezing Charm</i>?",
+     "Api itu hanya terasa <b>geli dan hangat</b>."
+    ],
+    [
+     "Siapa penyihir abad pertengahan yang sengaja tertangkap hingga 47 kali untuk dibakar?",
+     "<i>Wendelin the Weird</i>, berkat perlindungan <i>Flame-Freezing Charm</i>."
+    ],
+    [
+     "Apa efek <i>Muggle-Repelling Charm</i>?",
+     "Muggle yang mendekat mendadak <b>ingat urusan mendesak</b> lalu pergi."
+    ],
+    [
+     "Di tempat seperti apa <i>Muggle-Repelling Charm</i> biasanya dipasang?",
+     "Di tempat-tempat sihir, misalnya lapangan Quidditch."
+    ],
+    [
+     "Seperti apa Hogwarts tampak di mata Muggle?",
+     "Hogwarts tampak seperti <b>reruntuhan berpapan bahaya</b>."
+    ],
+    [
+     "Apa yang tidak bisa dilakukan di halaman Hogwarts karena perlindungan sihirnya?",
+     "Penyihir <b>tidak bisa ber-Apparate</b> di halaman Hogwarts."
+    ],
+    [
+     "Siapa pencipta <i>Cushioning Charm</i>?",
+     "<b>Elliot Smethwyck</b>, penyihir yang menciptakan bantalan sihir untuk sapu."
+    ],
+    [
+     "Pada tahun berapa <i>Cushioning Charm</i> diciptakan?",
+     "Pada tahun <b>1820</b>, oleh Elliot Smethwyck."
+    ],
+    [
+     "Apa kegunaan <i>Cushioning Charm</i>?",
+     "Memberi bantalan tak kasatmata agar <b>sapu terbang</b> nyaman diduduki."
+    ],
+    [
+     "Apa efek mantra <i>Impervius</i>?",
+     "Membuat benda <b>kedap air</b>, misalnya agar tetap kering saat hujan."
+    ],
+    [
+     "Apa beda mantra <i>Sonorus</i> dan <i>Quietus</i>?",
+     "<i>Sonorus</i> memperkeras suara, sedangkan <i>Quietus</i> mengembalikannya seperti semula."
+    ],
+    [
+     "Apa fungsi <i>Bubble-Head Charm</i>?",
+     "Membuat gelembung udara di kepala agar perapal bisa <b>bernapas di bawah air</b>."
+    ],
+    [
+     "Apa itu <i>Summoner's Court</i>?",
+     "Permainan bola di kalangan murid Hogwarts untuk melatih <b>ketepatan dan kendali <i>Accio</i></b>."
+    ],
+    [
+     "Di toko Hogsmeade mana murid bisa membeli buku mantra?",
+     "Di <i>Tomes and Scrolls</i>, toko buku di Hogsmeade."
+    ]
+   ]
   }
  ]
 };

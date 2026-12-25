@@ -55,7 +55,7 @@ a { color: var(--scarlet); text-underline-offset: .18em; }
 
 /* Subject tabs */
 .subject-nav { position: sticky; top: 0; z-index: 10; background: var(--scarlet); border-block: 2px solid var(--gold); box-shadow: 0 6px 14px -10px rgba(40, 0, 0, .8); }
-.subject-nav-inner { position: relative; display: flex; justify-content: safe center; max-width: 64rem; margin: 0 auto; overflow-x: auto; scrollbar-width: none; }
+.subject-nav-inner { position: relative; display: flex; justify-content: safe center; max-width: 72rem; margin: 0 auto; overflow-x: auto; scrollbar-width: none; }
 .subject-nav-inner::-webkit-scrollbar { display: none; }
 .subject-nav a { flex: none; display: flex; align-items: center; gap: .45rem; padding: .95rem .85rem; color: var(--gold-soft); text-decoration: none; white-space: nowrap; font-family: var(--display); font-weight: 600; font-size: .86rem; letter-spacing: .03em; }
 .subject-nav a:hover { background: rgba(0, 0, 0, .18); }

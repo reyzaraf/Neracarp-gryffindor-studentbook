@@ -9,8 +9,9 @@
   @page { @bottom-left { content: "Arsip Asrama Gryffindor • Buku Kisi-Kisi & Rangkuman Sihir"; } }
   @page :first { @bottom-left { content: none; } }
   .subject { font-size: 10.8pt; line-height: 1.4; }
-  .subject table.grid { font-size: .9em; line-height: 1.28; }
-  .subject .grid td { padding: .3em .55em; }
+  table.grid { font-size: .9em; line-height: 1.28; }
+  .grid td { padding: .3em .55em; }
+  .cover img { height: 34mm; }   /* keeps the 8-row Peta Cepat on the cover page */
   .subject .notes li { margin: .3em 0; }
   /* closing page of its own, so no subject ends with a stray colophon */
   .colophon { break-before: page; padding-top: 62mm; }
@@ -24,7 +25,7 @@
   <header class="cover">
     <img src="../assets/gryffindor-badge.webp" alt="Lambang Asrama Gryffindor">
     <h1>Buku Kisi-Kisi &amp; Rangkuman Sihir</h1>
-    <p class="subtitle">Arsip Catatan Ujian Lengkap Hogwarts Legacy RP — Kurikulum Era 1890–1900-an (7 Mata Pelajaran Utama)</p>
+    <p class="subtitle">Arsip Catatan Ujian Lengkap Hogwarts Legacy RP — Kurikulum Era 1890–1900-an (8 Mata Pelajaran Utama)</p>
     <p class="motto">ASRAMA GRYFFINDOR • KEBERANIAN • KETEGUHAN • KEKSATRIAAN</p>
     <div class="ornament">◆</div>
   </header>
